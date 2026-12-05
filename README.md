@@ -22,8 +22,8 @@ Skill phụ dùng chung: `yt-make` (cả quy trình), `yt-research`, `yt-script`
 Cần: macOS/Linux, [Node.js](https://nodejs.org/) 20+, Google Chrome (Remotion dùng để render), [Claude Code](https://claude.com/claude-code), Python 3 (để chạy script sinh storyboard).
 
 ```bash
-git clone <URL repo này>
-cd <tên thư mục>
+git clone https://github.com/pmduy/ytb.git
+cd ytb
 npm install
 cp .env.example .env        # mặc định dùng giọng Kokoro, không cần khoá API
 claude                      # mở Claude Code trong thư mục này
