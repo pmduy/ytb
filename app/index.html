@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Xưởng video</title>
+<style>
+  :root { --bg:#0e0f12; --panel:#17191e; --panel2:#1f2228; --line:#2b2f37; --text:#ece8dd; --muted:#9a9da3; --yellow:#f2c230; --red:#e0574f; --green:#56b383; --blue:#5b9be0; --ink:#0d0d0d; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--text); font:15px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  button, input, textarea, select { font:inherit; color:inherit; }
+  a { color:var(--yellow); }
+  .app { display:grid; grid-template-columns: 280px 1fr; height:100vh; }
+  aside { background:var(--panel); border-right:1px solid var(--line); display:flex; flex-direction:column; min-height:0; }
+  .brand { padding:18px 18px 14px; font-weight:800; letter-spacing:.5px; text-transform:uppercase; border-bottom:1px solid var(--line); }
+  .brand span { background:var(--yellow); color:var(--ink); padding:1px 8px; margin-left:4px; }
+  .vlist { overflow:auto; flex:1; padding:8px; }
+  .vitem { display:block; width:100%; text-align:left; background:none; border:1px solid transparent; border-radius:8px; padding:10px 12px; cursor:pointer; margin-bottom:4px; }
+  .vitem:hover { background:var(--panel2); } .vitem.on { background:var(--panel2); border-color:var(--yellow); }
+  .vitem b { display:block; font-size:14px; line-height:1.3; } .vitem small { color:var(--muted); }
+  .newbox { padding:14px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  .newbox input { width:100%; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:8px 10px; margin:6px 0; }
+  main { display:flex; flex-direction:column; min-width:0; min-height:0; }
+  header { padding:16px 24px 0; border-bottom:1px solid var(--line); background:var(--panel); }
+  h1 { margin:0 0 6px; font-size:22px; line-height:1.25; } h2 { font-size:15px; text-transform:uppercase; letter-spacing:1px; color:var(--muted); margin:22px 0 10px; } h2:first-child { margin-top:0; }
+  .badges { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+  .badge { font-size:12px; padding:2px 9px; border-radius:20px; border:1px solid var(--line); color:var(--muted); white-space:nowrap; }
+  .badge.ok { color:var(--green); border-color:var(--green); } .badge.bad { color:var(--red); border-color:var(--red); } .badge.warn { color:var(--yellow); border-color:var(--yellow); }
+  nav { display:flex; gap:2px; overflow-x:auto; } nav button { background:none; border:none; border-bottom:3px solid transparent; padding:9px 14px; cursor:pointer; color:var(--muted); white-space:nowrap; }
+  nav button.on { color:var(--text); border-bottom-color:var(--yellow); font-weight:600; }
+  .content { flex:1; overflow:auto; padding:22px 24px 120px; min-height:0; }
+  .btn { background:var(--panel2); border:1px solid var(--line); border-radius:7px; padding:7px 13px; cursor:pointer; } .btn:hover { border-color:var(--muted); }
+  .btn.pri { background:var(--yellow); color:var(--ink); border-color:var(--yellow); font-weight:700; } .btn:disabled { opacity:.45; cursor:not-allowed; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .cols { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:24px; align-items:start; }
+  video { width:100%; background:#000; border-radius:8px; display:block; }
+  .steps { display:grid; gap:6px; } .step { display:flex; gap:10px; align-items:center; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:9px 12px; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--line); flex:none; } .dot.ok { background:var(--green); } .dot.warn { background:var(--yellow); } .dot.bad { background:var(--red); }
+  .step b { flex:1; font-weight:600; } .step small { color:var(--muted); }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+  .scenes { display:grid; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
+  .scene { background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; cursor:pointer; text-align:left; padding:0; }
+  .scene.now { border-color:var(--yellow); box-shadow:0 0 0 1px var(--yellow); }
+  .scene img, .scene .noimg { width:100%; aspect-ratio:16/9; display:block; background:#000; object-fit:cover; } .scene .noimg { display:grid; place-items:center; color:var(--muted); font-size:12px; }
+  .scene .meta { padding:8px 10px; } .scene .meta div { font-size:12px; color:var(--muted); display:flex; justify-content:space-between; } .scene .meta p { margin:4px 0 0; font-size:13px; line-height:1.35; }
+  .sticky { position:sticky; top:0; }
+  .now-line { margin-top:10px; padding:10px 12px; background:var(--panel); border-left:3px solid var(--yellow); border-radius:0 6px 6px 0; min-height:62px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; } th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; } th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.5px; }
+  td.t { font-variant-numeric:tabular-nums; white-space:nowrap; color:var(--yellow); cursor:pointer; }
+  .mood { display:inline-block; padding:1px 8px; border-radius:20px; font-size:12px; background:var(--panel2); border:1px solid var(--line); }
+  .assets { display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:12px; } .asset { background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; } .asset img { width:100%; height:150px; object-fit:cover; display:block; background:#000; } .asset div { padding:8px 10px; font-size:12px; color:var(--muted); overflow-wrap:anywhere; } .asset b { color:var(--text); display:block; font-size:13px; }
+  textarea { width:100%; min-height:58vh; background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font:13px/1.55 ui-monospace, Menlo, monospace; resize:vertical; }
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; font:13px/1.55 ui-monospace, Menlo, monospace; margin:0; }
+  .md h3 { font-size:17px; margin:18px 0 6px; } .md p, .md li { margin:4px 0; } .md ul { padding-left:20px; margin:4px 0; } .md code { background:var(--panel2); padding:1px 5px; border-radius:4px; font-size:13px; }
+  .qa li { list-style:none; padding:7px 0; border-bottom:1px solid var(--line); } .qa ul { padding:0; margin:0; }
+  .jobbar { position:fixed; left:280px; right:0; bottom:0; background:var(--panel); border-top:1px solid var(--line); padding:10px 24px; z-index:5; }
+  .jobbar .log { margin-top:8px; max-height:190px; overflow:auto; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:8px 10px; }
+  .spin { display:inline-block; width:12px; height:12px; border:2px solid var(--yellow); border-top-color:transparent; border-radius:50%; animation:sp 1s linear infinite; vertical-align:-1px; margin-right:6px; } @keyframes sp { to { transform:rotate(360deg); } }
+  .empty { color:var(--muted); padding:30px 0; } .hint { color:var(--muted); font-size:13px; }
+  .toast { position:fixed; top:16px; right:20px; background:var(--panel2); border:1px solid var(--yellow); padding:9px 14px; border-radius:8px; z-index:9; }
+  @media (max-width: 900px) { .app { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .cols { grid-template-columns:1fr; } .jobbar { left:0; } .content { padding:16px 16px 140px; } header { padding:14px 16px 0; } }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div class="brand">Xưởng <span>video</span></div>
+    <div style="padding:8px 8px 0"><button class="vitem" id="voicesBtn"><b>Giọng đọc</b><small>Chọn và nghe thử giọng cho kênh</small></button></div>
+    <div class="vlist" id="vlist"></div>
+    <div class="newbox">
+      <b style="color:var(--text)">Video mới</b>
+      <input id="idea" placeholder="Ý tưởng, vd: vì sao La Mã sụp đổ" />
+      <button class="btn" id="copyIdea" style="width:100%">Chép lệnh cho Claude</button>
+      <div style="margin-top:6px">Dán lệnh vào Claude để nghiên cứu, viết kịch bản và dựng storyboard. Ứng dụng này lo phần xem, sửa và render.</div>
+    </div>
+  </aside>
+  <main>
+    <header>
+      <h1 id="title">Chọn một video</h1>
+      <div class="badges" id="badges"></div>
+      <nav id="tabs"></nav>
+    </header>
+    <div class="content" id="content"><div class="empty">Chọn một video ở cột bên trái.</div></div>
+  </main>
+</div>
+<div class="jobbar" id="jobbar" hidden></div>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = (t) => { t = Math.max(0, t || 0); return Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0"); };
+const api = async (p, opt) => { const r = await fetch("/api/" + p, opt); const j = await r.json(); if (!r.ok || j?.error) throw new Error(j?.error ?? r.statusText); return j?.data ?? j; };
+const toast = (m) => { const d = document.createElement("div"); d.className = "toast"; d.textContent = m; document.body.append(d); setTimeout(() => d.remove(), 2600); };
+const TABS = [["overview", "Tổng quan"], ["scenes", "Cảnh"], ["script", "Kịch bản"], ["music", "Nhạc"], ["assets", "Tư liệu"], ["qa", "Kiểm tra"], ["upload", "Đăng"], ["files", "Sửa file"]];
+const TYPE = { map: "Bản đồ", photo: "Ảnh", portrait: "Chân dung", quote: "Trích dẫn", stat: "Số liệu", timeline: "Dòng thời gian", chapter: "Thẻ chương", clip: "Clip" };
+const MOOD = { neutral: "trung tính", intrigue: "bí ẩn", tension: "căng thẳng", war: "chiến trận", dark: "u tối", sad: "buồn", epic: "hùng tráng", hopeful: "hy vọng", reflective: "suy ngẫm", period: "màu thời đại" };
+let S = { list: [], slug: location.hash.slice(1).split("/")[0] || null, tab: location.hash.split("/")[1] || "overview", v: null, job: null, seek: null, wasRunning: false };
+
+const md = (t) => { // markdown tối giản: tiêu đề, danh sách, code, đậm, link
+  let out = "", inCode = false, inList = false;
+  const inline = (s) => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/(https?:\/\/[^\s)<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+  for (const line of String(t ?? "").split("\n")) {
+    if (line.startsWith("```")) { out += inCode ? "</pre>" : '<pre class="card">'; inCode = !inCode; continue; }
+    if (inCode) { out += esc(line) + "\n"; continue; }
+    const li = /^\s*[-*] (.*)/.exec(line) ?? /^\s*\d+\. (.*)/.exec(line);
+    if (li) { if (!inList) { out += "<ul>"; inList = true; } out += "<li>" + inline(li[1]) + "</li>"; continue; }
+    if (inList) { out += "</ul>"; inList = false; }
+    const h = /^(#{1,4}) (.*)/.exec(line);
+    out += h ? "<h3>" + inline(h[2]) + "</h3>" : line.trim() ? "<p>" + inline(line) + "</p>" : "";
+  }
+  return '<div class="md">' + out + (inList ? "</ul>" : "") + (inCode ? "</pre>" : "") + "</div>";
+};
+
+async function loadList() {
+  try { S.list = await api("videos"); } catch (e) { $("#vlist").innerHTML = '<div class="empty">' + esc(e.message) + "</div>"; return; }
+  $("#vlist").innerHTML = S.list.map((v) => `<button class="vitem ${v.slug === S.slug ? "on" : ""}" data-slug="${v.slug}"><b>${esc(v.title)}</b><small>${v.duration ? fmt(v.duration) + " · " : ""}${v.scenes} cảnh · ${status(v).text}</small></button>`).join("") || '<div class="empty">Chưa có video nào.</div>';
+  document.querySelectorAll(".vitem[data-slug]").forEach((b) => (b.onclick = () => open(b.dataset.slug)));
+  if (!S.slug && S.list[0] && location.hash !== "#voices") open(S.list[0].slug);
+}
+const status = (v) => !v.steps.render ? { text: "chưa render", cls: "" } : v.voice?.draft ? { text: "giọng nháp", cls: "warn" } : v.qa?.final && v.qa.errors === 0 ? { text: "sẵn sàng đăng", cls: "ok" } : v.qa?.errors ? { text: v.qa.errors + " lỗi", cls: "bad" } : { text: "đã render", cls: "" };
+
+async function open(slug, tab) {
+  S.slug = slug; if (tab) S.tab = tab; location.hash = slug + "/" + S.tab;
+  document.querySelectorAll(".vitem").forEach((b) => b.classList.toggle("on", !!b.dataset.slug && b.dataset.slug === slug));
+  $("#content").innerHTML = '<div class="empty"><span class="spin"></span>Đang tải…</div>';
+  try { S.v = await api("video/" + slug); } catch (e) { $("#title").textContent = slug; $("#badges").innerHTML = ""; $("#content").innerHTML = '<div class="card"><b>Không đọc được video này</b><pre style="margin-top:8px">' + esc(e.message) + "</pre></div>"; return; }
+  draw();
+}
+function draw() {
+  const v = S.v, st = status(v);
+  $("#title").textContent = v.title;
+  $("#badges").innerHTML = [
+    `<span class="badge ${st.cls}">${st.text}</span>`, v.total ? `<span class="badge">${fmt(v.total)}</span>` : "", `<span class="badge">${v.scenes} cảnh</span>`,
+    v.voice ? `<span class="badge ${v.voice.draft ? "warn" : "ok"}">giọng: ${v.voice.draft ? "nháp macOS" : "ElevenLabs" + (v.voice.tier ? " " + v.voice.tier : "")}</span>` : '<span class="badge">chưa có giọng</span>',
+    v.steps.music ? `<span class="badge ok">${v.steps.music} đoạn nhạc</span>` : '<span class="badge warn">chưa có nhạc</span>',
+    v.qa ? `<span class="badge ${v.qa.errors ? "bad" : "ok"}">QA: ${v.qa.errors} lỗi, ${v.qa.warnings} cảnh báo</span>` : "",
+  ].join("");
+  $("#tabs").innerHTML = TABS.map(([k, l]) => `<button class="${k === S.tab ? "on" : ""}" data-tab="${k}">${l}</button>`).join("");
+  document.querySelectorAll("#tabs button").forEach((b) => (b.onclick = () => { S.tab = b.dataset.tab; location.hash = S.slug + "/" + S.tab; draw(); }));
+  (VIEW[S.tab] ?? VIEW.overview)(v);
+}
+const player = (v) => v.master ? `<video id="vid" controls preload="metadata" src="/files/${v.slug}/out/master.mp4?t=${Math.round(v.master.mtime)}"></video>` : '<div class="card empty">Chưa có video — bấm "Render bản chính" ở tab Tổng quan.</div>';
+const runBtn = (a, label, cls = "") => `<button class="btn ${cls}" data-run="${a}">${label}</button>`;
+function bindRun() {
+  document.querySelectorAll("[data-run]").forEach((b) => (b.onclick = async () => {
+    const a = b.dataset.run;
+    if (a === "voice" && !confirm("Tạo giọng đọc sẽ trừ credit ElevenLabs cho những đoạn chưa có trong cache. Nên bấm \"Kiểm tra credit\" trước.\n\nTiếp tục?")) return;
+    if (a === "render" && !confirm("Render bản chính mất khoảng 2 phút cho mỗi phút video (cảnh không đổi lấy từ cache). Tiếp tục?")) return;
+    try { await api(`run/${S.slug}/${a}`, { method: "POST" }); pollJob(); } catch (e) { toast(e.message); }
+  }));
+}
+function bindSeek() {
+  document.querySelectorAll("[data-t]").forEach((el) => (el.onclick = () => { const vid = $("#vid"); if (!vid) { S.seek = +el.dataset.t; S.tab = "scenes"; location.hash = S.slug + "/scenes"; draw(); return; } vid.currentTime = +el.dataset.t + 0.05; vid.play(); }));
+}
+
+const VIEW = {
+  overview(v) {
+    const s = v.steps, step = (ok, name, note, cls) => `<div class="step"><span class="dot ${cls ?? (ok ? "ok" : "")}"></span><b>${name}</b><small>${note}</small></div>`;
+    $("#content").innerHTML = `<div class="cols"><div>${player(v)}
+      <h2>Thao tác</h2>
+      <div class="row">${runBtn("render", "Render bản chính", "pri")}${runBtn("stills", "Ảnh xem trước")}${runBtn("draft", "Render nháp")}${runBtn("qa", "Kiểm tra thành phẩm")}</div>
+      <div class="row" style="margin-top:10px">${runBtn("voice-dry", "Kiểm tra credit")}${runBtn("voice", "Tạo giọng đọc")}${runBtn("qa-pre", "Kiểm tra storyboard")}${runBtn("music-plan", "Kế hoạch nhạc")}</div>
+      <p class="hint">Kết quả hiện ở thanh dưới cùng. Mỗi lúc chỉ chạy một việc.</p>
+      ${v.master ? `<h2>Tệp xuất</h2><div class="row"><a class="btn" href="/files/${v.slug}/out/master.mp4" download>Tải master.mp4 (${v.master.mb} MB)</a><a class="btn" href="/files/${v.slug}/out/captions.srt" download>Phụ đề .srt</a><a class="btn" href="/files/${v.slug}/capcut-pack/music.mp3" download>Nhạc nền riêng</a><a class="btn" href="/files/${v.slug}/public/audio/voice.mp3" download>Giọng đọc riêng</a></div><p class="hint">Gói CapCut nằm ở thư mục <code>videos/${v.slug}/capcut-pack/</code>.</p>` : ""}
+      </div><div><h2>Tiến độ</h2><div class="steps">
+      ${step(s.research, "1. Nghiên cứu", s.research ? "01-research.md" : "chưa có")}
+      ${step(s.script, "2. Kịch bản", s.script ? "voice.txt" : "chưa có")}
+      ${step(s.voice, "3. Giọng đọc", v.voice ? (v.voice.draft ? "giọng nháp, chưa đăng được" : "ElevenLabs · " + fmt(v.duration)) : "chưa có", v.voice?.draft ? "warn" : undefined)}
+      ${step(s.assets > 0, "4. Tư liệu", s.assets + " ảnh có giấy phép")}
+      ${step(s.storyboard, "5. Storyboard", v.scenes + " cảnh" + (s.stills ? " · " + s.stills + " ảnh xem trước" : ""))}
+      ${step(s.music > 0, "5b. Nhạc nền", s.music ? s.music + " đoạn" : "chưa có", s.music ? undefined : "warn")}
+      ${step(s.render, "6. Render", v.master ? new Date(v.master.mtime).toLocaleString("vi-VN") : "chưa render")}
+      ${step(v.qa?.final && !v.qa.errors, "7. Kiểm tra", v.qa ? v.qa.errors + " lỗi · " + v.qa.warnings + " cảnh báo" : "chưa chạy", v.qa?.errors ? "bad" : undefined)}
+      ${step(s.upload, "8. Thông tin đăng", s.upload ? "upload.md" : "chưa có")}
+      </div></div></div>`;
+    bindRun();
+  },
+  scenes(v) {
+    const list = v.sceneList ?? [];
+    $("#content").innerHTML = `<div class="cols"><div class="sticky">${player(v)}<div class="now-line" id="nowline"><span class="hint">Bấm một cảnh để nhảy tới đó trong video.</span></div></div>
+      <div><div class="row" style="margin-bottom:12px">${runBtn("stills", "Cập nhật ảnh xem trước")}<span class="hint">${list.length} cảnh · trung bình ${(v.total / Math.max(1, list.length)).toFixed(1)} giây</span></div>
+      <div class="scenes">${list.map((s, i) => `<button class="scene" data-i="${i}" data-t="${s.start}">${s.still ? `<img loading="lazy" src="/files/${v.slug}/out/stills/${encodeURIComponent(s.still)}?t=${Math.round(v.master?.mtime ?? 0)}" alt="">` : '<div class="noimg">chưa có ảnh xem trước</div>'}
+        <div class="meta"><div><span>${esc(s.id)} · ${TYPE[s.type] ?? s.type}</span><span>${fmt(s.start)} · ${(s.end - s.start).toFixed(1)}s</span></div><p>${esc(s.text || s.narration).slice(0, 110)}</p></div></button>`).join("")}</div></div></div>`;
+    bindRun(); bindSeek();
+    const vid = $("#vid"); if (!vid) return;
+    const tick = () => { if (!document.querySelector("#nowline")) return; const t = vid.currentTime, i = list.findIndex((s) => t >= s.start && t < s.end); document.querySelectorAll(".scene").forEach((el) => el.classList.toggle("now", +el.dataset.i === i));
+      const sent = (v.sentences ?? []).find((x) => t - (v.offset ?? 0) >= x.start - 0.2 && t - (v.offset ?? 0) < x.end + 0.3);
+      if (i >= 0) $("#nowline").innerHTML = `<small class="hint">${esc(list[i].id)} · ${TYPE[list[i].type] ?? list[i].type} · ${fmt(list[i].start)}</small><div>${esc(sent?.text ?? list[i].narration ?? "")}</div>`; };
+    vid.ontimeupdate = tick;
+    if (S.seek != null) { vid.currentTime = S.seek + 0.05; S.seek = null; }
+  },
+  async script(v) {
+    $("#content").innerHTML = `<div class="cols"><div><h2>Lời đọc theo từng câu</h2><table><tbody>${(v.sentences ?? []).map((s) => `<tr><td class="t" data-t="${s.start + (v.offset ?? 0)}">${fmt(s.start + (v.offset ?? 0))}</td><td>${esc(s.text)}</td></tr>`).join("") || '<tr><td class="hint">Chưa có giọng đọc.</td></tr>'}</tbody></table></div>
+      <div><h2>Nghiên cứu và nguồn</h2><div class="card" id="research"><span class="spin"></span></div></div></div>`;
+    bindSeek();
+    const r = await api(`file/${v.slug}/01-research.md`).catch(() => ({})); if ($("#research")) $("#research").innerHTML = r.text ? md(r.text) : '<span class="hint">Chưa có 01-research.md</span>';
+  },
+  music(v) {
+    const plan = v.musicPlan?.length ? v.musicPlan : (v.musicList ?? []).map((m) => ({ ...m, title: m.track }));
+    $("#content").innerHTML = `<div class="cols"><div><h2>Nhạc trong video này</h2>${plan.length ? `<table><thead><tr><th>Từ</th><th>Dài</th><th>Tâm trạng</th><th>Bài</th></tr></thead><tbody>${plan.map((m) => `<tr><td class="t" data-t="${m.start}">${fmt(m.start)}</td><td>${Math.round(m.end - m.start)}s</td><td><span class="mood">${MOOD[m.mood] ?? esc(m.mood ?? "")}</span></td><td>${esc(m.title)}</td></tr>`).join("")}</tbody></table>` : '<div class="card hint">Video chưa khai báo nhạc. Nhờ Claude: "thêm nhạc nền cho video này".</div>'}
+      ${v.master && v.steps.music ? `<h2>Nghe riêng nhạc nền</h2><audio controls preload="none" style="width:100%" src="/files/${v.slug}/capcut-pack/music.mp3?t=${Math.round(v.master.mtime)}"></audio><p class="hint">Bản này đã được hạ âm lượng ở những chỗ có lời đọc.</p>` : ""}
+      <p class="hint">Đổi bài hoặc chỗ chuyển nhạc: sửa mục <code>"music"</code> ở tab Sửa file → storyboard.json, rồi bấm Render (hình lấy từ cache, chỉ 1–2 phút).</p></div>
+      <div><h2>Thư viện nhạc (${(v.library ?? []).length} bài)</h2><table><tbody>${(v.library ?? []).map((t) => `<tr><td><b>${esc(t.title)}</b><br><small class="hint">${esc(t.note ?? "")} · ${esc(t.license)}</small><br><audio controls preload="none" style="width:100%;height:32px;margin-top:4px" src="/music/${encodeURIComponent(t.file)}"></audio></td><td>${t.moods.map((m) => `<span class="mood">${MOOD[m] ?? m}</span>`).join(" ")}</td></tr>`).join("")}</tbody></table></div></div>`;
+    bindSeek();
+  },
+  assets(v) {
+    $("#content").innerHTML = `<h2>${v.credits.length} ảnh tư liệu</h2><div class="assets">${v.credits.map((c) => `<div class="asset"><a href="/files/${v.slug}/public/${c.file}" target="_blank"><img loading="lazy" src="/files/${v.slug}/public/${c.file}" alt=""></a><div><b>${esc(c.file.replace("assets/", ""))}${c.ai ? " · AI" : ""}</b>${esc(c.license)} · ${esc(String(c.author).slice(0, 60))}<br>${c.attributionRequired ? '<span style="color:var(--yellow)">bắt buộc ghi công</span><br>' : ""}${c.source ? `<a href="${esc(c.source)}" target="_blank" rel="noopener">trang nguồn</a>` : ""}</div></div>`).join("") || '<div class="empty">Chưa có ảnh.</div>'}</div>`;
+  },
+  async qa(v) {
+    $("#content").innerHTML = `<div class="row" style="margin-bottom:14px">${runBtn("qa", "Chạy kiểm tra thành phẩm", "pri")}${runBtn("qa-pre", "Chỉ kiểm tra storyboard")}</div><div class="card qa" id="qabox"><span class="spin"></span></div>`;
+    bindRun();
+    const r = await api(`file/${v.slug}/qa-report.md`).catch(() => ({})); if ($("#qabox")) $("#qabox").innerHTML = r.text ? md(r.text) : '<span class="hint">Chưa chạy kiểm tra.</span>';
+  },
+  async upload(v) {
+    $("#content").innerHTML = '<div class="card" id="upbox"><span class="spin"></span></div>';
+    const r = await api(`file/${v.slug}/upload.md`).catch(() => ({})); if (!$("#upbox")) return;
+    if (!r.text) { $("#upbox").innerHTML = '<span class="hint">Chưa có upload.md.</span>'; return; }
+    const title = (/## Title\s+\*\*(.+?)\*\*/.exec(r.text) ?? [])[1], desc = (/## Description\s+```\n([\s\S]*?)```/.exec(r.text) ?? [])[1], tags = (/## Tags\s+([^\n]+)/.exec(r.text) ?? [])[1];
+    const block = (label, text, id) => text ? `<h2>${label}</h2><div class="card"><div class="row" style="justify-content:space-between;align-items:flex-start"><pre style="flex:1">${esc(text)}</pre><button class="btn" data-copy="${id}">Chép</button></div></div>` : "";
+    $("#content").innerHTML = `<h2>Thumbnail</h2><div class="card"><img src="/files/${v.slug}/out/thumbnail.jpg?t=${Date.now()}" style="max-width:520px;width:100%;border-radius:6px;display:block" onerror="this.parentNode.innerHTML='<span class=hint>Chưa có thumbnail (npm run thumb -- ${v.slug})</span>'"><p class="hint" style="margin:8px 0 0">File: videos/${v.slug}/out/thumbnail.jpg</p></div>` + block("Tiêu đề", title, "t") + block("Mô tả", desc, "d") + block("Tag", tags, "g") + `<h2>Toàn bộ ghi chú đăng</h2><div class="card">${md(r.text)}</div>`;
+    const src = { t: title, d: desc, g: tags };
+    document.querySelectorAll("[data-copy]").forEach((b) => (b.onclick = async () => { await navigator.clipboard.writeText(src[b.dataset.copy]); toast("Đã chép"); }));
+  },
+  async files(v) {
+    const names = ["voice.txt", "storyboard.json", "upload.md", "02-script.md", "01-research.md"], cur = S.file && names.includes(S.file) ? S.file : names[0];
+    $("#content").innerHTML = `<div class="row" style="margin-bottom:12px"><select id="fsel" class="btn">${names.map((n) => `<option ${n === cur ? "selected" : ""}>${n}</option>`).join("")}</select><button class="btn pri" id="fsave">Lưu</button><span class="hint" id="fhint"></span></div><textarea id="fed" spellcheck="false"></textarea>
+      <p class="hint">Mỗi lần lưu, bản cũ được giữ lại thành file <code>.bak</code>. Sửa <b>voice.txt</b> → tạo lại giọng (chỉ đoạn sửa tốn credit) → render. Sửa <b>storyboard.json</b> → Kiểm tra storyboard → Ảnh xem trước → render.</p>`;
+    const load = async (n) => { S.file = n; const r = await api(`file/${v.slug}/${n}`).catch((e) => ({ text: "", err: e.message })); $("#fed").value = r.text ?? ""; $("#fhint").textContent = r.text == null ? "File chưa tồn tại — lưu sẽ tạo mới." : n === "voice.txt" ? `${r.text.split(/\s+/).filter(Boolean).length} từ · ${r.text.length} ký tự` : ""; };
+    $("#fsel").onchange = (e) => load(e.target.value);
+    $("#fsave").onclick = async () => { try { await api(`file/${v.slug}/${S.file}`, { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ text: $("#fed").value }) }); toast("Đã lưu " + S.file); } catch (e) { toast(e.message); } };
+    load(cur);
+  },
+};
+
+// ── Trang Giọng đọc (chung cho cả kênh, không thuộc video nào)
+const ACCENT = { "en-gb": "Anh – Anh", "en-us": "Anh – Mỹ" }, GENDER = { Male: "Nam", Female: "Nữ" };
+const gradeCls = (g) => (/^A/.test(g ?? "") ? "ok" : /^B/.test(g ?? "") ? "" : "warn");
+let VF = "all";
+async function openVoices() {
+  S.slug = null; location.hash = "voices";
+  document.querySelectorAll(".vitem").forEach((b) => b.classList.toggle("on", b.id === "voicesBtn"));
+  $("#title").textContent = "Giọng đọc"; $("#tabs").innerHTML = ""; $("#badges").innerHTML = "";
+  $("#content").innerHTML = '<div class="empty"><span class="spin"></span>Đang tải…</div>';
+  let d; try { d = await api("voices"); } catch (e) { $("#content").innerHTML = '<div class="card">' + esc(e.message) + "</div>"; return; }
+  const cur = d.current, curV = d.kokoro.find((v) => v.id === cur.voice);
+  $("#badges").innerHTML = `<span class="badge ok">nguồn: ${cur.provider === "kokoro" ? "Kokoro (trên máy)" : cur.provider === "elevenlabs" ? "ElevenLabs" : "giọng nháp macOS"}</span><span class="badge">giọng: ${esc(curV?.name ?? cur.voice)}</span><span class="badge">tốc độ ×${cur.speed}</span>`;
+  const shown = d.kokoro.filter((v) => VF === "all" || v.language === VF || v.gender === VF);
+  const missing = d.kokoro.filter((v) => !v.sample).length;
+  const filt = [["all", "Tất cả"], ["en-us", "Anh – Mỹ"], ["en-gb", "Anh – Anh"], ["Male", "Nam"], ["Female", "Nữ"]];
+  $("#content").innerHTML = `
+    <div class="cols"><div>
+      <h2>Giọng đang dùng cho kênh</h2>
+      <div class="card"><div class="row" style="justify-content:space-between">
+        <div><b style="font-size:18px">${esc(curV?.name ?? cur.voice)}</b> <span class="hint">${esc(cur.voice)} · ${ACCENT[curV?.language] ?? ""} · ${GENDER[curV?.gender] ?? ""}</span></div>
+        ${cur.provider !== "kokoro" ? '<button class="btn pri" id="useKokoro">Chuyển sang Kokoro</button>' : ""}</div>
+        ${curV?.sample ? `<audio controls preload="none" style="width:100%;margin-top:10px" src="/voice-samples/${curV.id}.mp3"></audio>` : ""}
+        <div class="row" style="margin-top:12px"><span>Tốc độ đọc</span><input type="range" id="spd" min="0.8" max="1.25" step="0.01" value="${cur.speed}" style="flex:1"><b id="spdv">×${cur.speed}</b><button class="btn" id="spdSave">Lưu tốc độ</button></div>
+        <p class="hint" style="margin:8px 0 0">Đổi giọng hoặc tốc độ chỉ áp dụng khi <b>tạo giọng lần sau</b>. Video đã làm giữ nguyên tiếng cũ cho tới khi bạn bấm "Tạo giọng đọc" rồi "Render" lại video đó.</p>
+      </div>
+      <h2>Nghe thử câu của bạn</h2>
+      <div class="card">
+        <textarea id="tryText" style="min-height:90px">${esc("The river he was sent to find does not exist. And the man who sent him is the president of the United States.")}</textarea>
+        <div class="row" style="margin-top:8px"><select id="tryVoice" class="btn">${d.kokoro.map((v) => `<option value="${v.id}" ${v.id === cur.voice ? "selected" : ""}>${esc(v.name)} · ${ACCENT[v.language] ?? v.language} · ${GENDER[v.gender] ?? ""}</option>`).join("")}</select>
+        <button class="btn pri" id="tryBtn">Đọc thử</button><span class="hint" id="tryHint">Mất khoảng 5–15 giây.</span></div>
+        <div id="tryOut"></div>
+      </div>
+      <h2>Về VoiceStudio</h2>
+      <div class="card md">
+        <p><b>Không chọn được giọng VoiceStudio trên máy này.</b> Hướng dẫn cài đặt của VoiceStudio ghi rõ Mac chip Intel chỉ chạy được giao diện, không chạy được phần tạo giọng (máy này là Intel i7).</p>
+        <p>VoiceStudio cũng không có danh sách giọng cố định như Kokoro: giọng mặc định (OmniVoice) tạo bằng <b>nhân bản giọng</b> từ một bản ghi âm mẫu hoặc <b>mô tả giọng bằng chữ</b>, và trọng số của nó chỉ cho phép dùng <b>phi thương mại</b> (CC-BY-NC).</p>
+        <p>Muốn dùng VoiceStudio thì cần một máy Mac Apple Silicon, Windows hoặc Linux chạy phần backend, rồi nối vào máy này. Cho tới lúc đó, các giọng Kokoro bên cạnh là lựa chọn miễn phí, chạy ngay trên máy và dùng thương mại được.</p>
+      </div>
+      ${cur.elevenlabs ? `<h2>ElevenLabs</h2><div class="card"><p class="hint" style="margin:0 0 8px">Đã có API key (gói Free: 10.000 ký tự/tháng, phi thương mại). Video Louisiana dùng nguồn này.</p>${cur.provider === "elevenlabs" ? '<span class="badge ok">đang dùng</span>' : '<button class="btn" id="useEleven">Chuyển sang ElevenLabs</button>'}</div>` : ""}
+    </div><div>
+      <h2>${d.kokoro.length} giọng Kokoro tiếng Anh</h2>
+      <div class="row" style="margin-bottom:10px">${filt.map(([k, l]) => `<button class="btn ${VF === k ? "pri" : ""}" data-vf="${k}">${l}</button>`).join("")}</div>
+      ${missing ? `<p class="hint">Đang tạo mẫu nghe cho ${missing} giọng… tải lại trang sau ít phút.</p>` : ""}
+      <p class="hint">Điểm A–F là điểm chất lượng do nhóm làm Kokoro tự chấm; A/B nghe tự nhiên nhất. Mẫu đọc cùng một đoạn của video Louisiana.</p>
+      <div class="steps">${shown.map((v) => `<div class="card" style="padding:10px 12px">
+        <div class="row" style="justify-content:space-between"><div><b>${esc(v.name)}</b> <span class="hint">${v.id} · ${ACCENT[v.language] ?? v.language} · ${GENDER[v.gender] ?? ""}</span></div>
+        <div class="row"><span class="badge ${gradeCls(v.grade)}">điểm ${esc(v.grade ?? "?")}</span>${v.id === cur.voice ? '<span class="badge ok">đang dùng</span>' : `<button class="btn" data-use="${v.id}">Dùng giọng này</button>`}</div></div>
+        ${v.sample ? `<audio controls preload="none" style="width:100%;height:34px;margin-top:6px" src="/voice-samples/${v.id}.mp3"></audio>` : '<p class="hint" style="margin:6px 0 0">chưa có mẫu nghe</p>'}
+      </div>`).join("")}</div>
+    </div></div>`;
+  const save = async (body, msg) => { try { await api("voices/select", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }); toast(msg); openVoices(); } catch (e) { toast(e.message); } };
+  document.querySelectorAll("[data-vf]").forEach((b) => (b.onclick = () => { VF = b.dataset.vf; openVoices(); }));
+  document.querySelectorAll("[data-use]").forEach((b) => (b.onclick = () => save({ voice: b.dataset.use, provider: "kokoro" }, "Đã chọn giọng " + b.dataset.use)));
+  $("#spd").oninput = (e) => ($("#spdv").textContent = "×" + (+e.target.value).toFixed(2));
+  $("#spdSave").onclick = () => save({ speed: +$("#spd").value }, "Đã lưu tốc độ ×" + (+$("#spd").value).toFixed(2));
+  if ($("#useKokoro")) $("#useKokoro").onclick = () => save({ provider: "kokoro" }, "Đã chuyển sang Kokoro");
+  if ($("#useEleven")) $("#useEleven").onclick = () => { if (confirm("ElevenLabs gói Free: phi thương mại và chỉ 10.000 ký tự/tháng. Vẫn chuyển?")) save({ provider: "elevenlabs" }, "Đã chuyển sang ElevenLabs"); };
+  $("#tryBtn").onclick = async () => {
+    const b = $("#tryBtn"); b.disabled = true; $("#tryHint").innerHTML = '<span class="spin"></span>Đang tạo…';
+    try { const r = await api("voices/try", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ voice: $("#tryVoice").value, text: $("#tryText").value, speed: +$("#spd").value }) });
+      $("#tryOut").innerHTML = `<audio controls autoplay style="width:100%;margin-top:10px" src="${r.url}"></audio>`; $("#tryHint").textContent = "Xong (tốc độ theo thanh trượt bên trên).";
+    } catch (e) { $("#tryHint").textContent = e.message; } finally { b.disabled = false; }
+  };
+}
+
+async function pollJob() {
+  let j; try { j = await api("job"); } catch { return; }
+  S.job = j; const bar = $("#jobbar");
+  if (!j) { bar.hidden = true; return; }
+  bar.hidden = false;
+  const secs = Math.round(((j.endedAt ?? Date.now()) - j.startedAt) / 1000), shown = bar.dataset.open !== "0";
+  bar.innerHTML = `<div class="row" style="justify-content:space-between"><div>${j.running ? '<span class="spin"></span>' : j.code === 0 ? "✅ " : "❌ "}<b>${esc(j.label)}</b> <span class="hint">· ${esc(j.slug)} · ${fmt(secs)}${j.running ? "" : j.code === 0 ? " · xong" : " · lỗi (mã " + j.code + ")"}</span></div><button class="btn" id="jtoggle">${shown ? "Ẩn log" : "Hiện log"}</button></div>${shown ? `<div class="log"><pre id="jlog">${esc(j.log.trim().split("\n").slice(-40).join("\n"))}</pre></div>` : ""}`;
+  $("#jtoggle").onclick = () => { bar.dataset.open = shown ? "0" : "1"; pollJob(); };
+  const lg = bar.querySelector(".log"); if (lg) lg.scrollTop = lg.scrollHeight;
+  document.querySelectorAll("[data-run]").forEach((b) => (b.disabled = j.running));
+  if (j.running) { S.wasRunning = true; setTimeout(pollJob, 1200); }
+  else if (S.wasRunning) { S.wasRunning = false; await loadList(); if (S.slug === j.slug) open(S.slug); }
+}
+$("#copyIdea").onclick = async () => { const idea = $("#idea").value.trim(); if (!idea) return toast("Gõ ý tưởng trước"); await navigator.clipboard.writeText("/yt-make " + idea); toast("Đã chép: /yt-make " + idea); };
+$("#voicesBtn").onclick = openVoices;
+if (location.hash === "#voices") { S.slug = null; loadList().then(() => { openVoices(); pollJob(); }); }
+else loadList().then(() => { if (S.slug) open(S.slug); pollJob(); });
+</script>
+</body>
+</html>

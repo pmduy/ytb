@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "xuong-video", "runtimeExecutable": "npm", "runtimeArgs": ["run", "app"], "port": 4600 }
+  ]
+}

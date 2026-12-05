@@ -1,0 +1,2012 @@
+{
+ "title": "America Bought Alaska at 4 A.M.",
+ "style": "short",
+ "width": 1080,
+ "height": 1920,
+ "thumbnail": {
+  "style": "short",
+  "map": {
+   "basemap": "1815",
+   "view": [
+    [
+     -172,
+     51
+    ],
+    [
+     -128,
+     72
+    ]
+   ],
+   "highlights": [
+    {
+     "names": [
+      "Russian Empire"
+     ],
+     "color": "#d32f2f"
+    }
+   ]
+  },
+  "text": "AMERICA BOUGHT\nALASKA AT\n4 A.M.",
+  "highlight": "4 A.M.",
+  "size": 150,
+  "textTop": 230,
+  "cast": [
+   {
+    "color": "#3d6b45",
+    "hat": "officer",
+    "hatColor": "#2a2a2a",
+    "sash": "#ffffff",
+    "glow": true,
+    "x": 28,
+    "y": 97,
+    "scale": 0.95,
+    "mood": "smug",
+    "prop": "paper"
+   },
+   {
+    "preset": "diplomat",
+    "color": "#2a2d33",
+    "glow": true,
+    "x": 74,
+    "y": 97,
+    "scale": 0.95,
+    "mood": "shock",
+    "pose": "up",
+    "flip": true
+   }
+  ],
+  "props": [
+   {
+    "kind": "calendar",
+    "x": 50,
+    "y": 62,
+    "text": "MAR",
+    "text2": "30",
+    "scale": 1.3
+   },
+   {
+    "kind": "text",
+    "x": 50,
+    "y": 49,
+    "text": "$7.2M",
+    "size": 150,
+    "color": "#ffd23a"
+   }
+  ]
+ },
+ "music": [
+  {
+   "cue": "America bought",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "March 29th",
+   "mood": "intrigue",
+   "track": "Tempting Secrets"
+  },
+  {
+   "cue": "October 18th",
+   "mood": "epic",
+   "track": "Lost Frontier"
+  },
+  {
+   "cue": "Thirty years later",
+   "mood": "hopeful",
+   "track": "Ascending the Vale"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "cue": "America bought Alaska",
+   "type": "map",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -172,
+      28
+     ],
+     [
+      -62,
+      74
+     ]
+    ],
+    "viewTo": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ],
+    "flags": [
+     {
+      "lon": -152,
+      "lat": 60,
+      "flag": [
+       "#b22234",
+       "#ffffff",
+       "#b22234",
+       "#ffffff",
+       "#3c3b6e"
+      ],
+      "size": 1.6,
+      "at": 1.0
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "diplomat",
+     "color": "#2a2d33",
+     "glow": true,
+     "x": 72,
+     "y": 60,
+     "scale": 0.65,
+     "mood": "smug"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "America bought\nAlaska at\n4 A.M.",
+     "pos": "top",
+     "highlight": "4 A.M.",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "cue": "Russia handed over",
+   "type": "map",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Russian\nAlaska",
+      "lon": -155,
+      "lat": 66,
+      "at": 0.3,
+      "size": 90
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#3d6b45",
+     "hat": "officer",
+     "hatColor": "#2a2a2a",
+     "sash": "#ffffff",
+     "glow": true,
+     "x": 80,
+     "y": 62,
+     "scale": 0.55,
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "cue": "twice the size of Texas",
+   "type": "stat",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "value": 586412,
+   "label": "square miles"
+  },
+  {
+   "id": "s04",
+   "cue": "for about two cents",
+   "type": "stat",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "value": 2,
+   "suffix": "¢",
+   "label": "per acre"
+  },
+  {
+   "id": "s05",
+   "cue": "Why would anyone sell",
+   "type": "card",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "Why *sell* it?",
+   "noCaptions": true
+  },
+  {
+   "id": "s06",
+   "cue": "And why in the middle",
+   "type": "card",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "And why\nat *night?*",
+   "noCaptions": true
+  },
+  {
+   "id": "s07",
+   "cue": "Rewind to the 1850s",
+   "type": "map",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      8,
+      36
+     ],
+     [
+      50,
+      64
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Russia",
+      "lon": 38,
+      "lat": 56,
+      "at": 0.3,
+      "size": 90
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1850s",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "cue": "Russia has just fought",
+   "type": "toon",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      25,
+      40
+     ],
+     [
+      42,
+      50
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Sevastopol",
+      "lon": 33.53,
+      "lat": 44.62
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "soldier",
+     "color": "#3d6b45",
+     "hat": "officer",
+     "hatColor": "#2a2a2a",
+     "glow": true,
+     "x": 28,
+     "y": 60,
+     "scale": 0.72,
+     "mood": "angry",
+     "prop": "rifle"
+    },
+    {
+     "preset": "soldier",
+     "color": "#c8322b",
+     "hat": "helmet",
+     "hatColor": "#1f1f22",
+     "glow": true,
+     "x": 72,
+     "y": 60,
+     "scale": 0.72,
+     "mood": "angry",
+     "prop": "rifle",
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Crimean War",
+     "pos": "top-left",
+     "cue": "Crimean"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "cue": "And right next to",
+   "type": "map",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      28
+     ],
+     [
+      -62,
+      74
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923",
+      "at": 0.8
+     }
+    ],
+    "labels": [
+     {
+      "text": "Russian\nAlaska",
+      "lon": -152,
+      "lat": 64,
+      "at": 0.3,
+      "size": 70
+     },
+     {
+      "text": "British\nCanada",
+      "lon": -108,
+      "lat": 58,
+      "cue": "British",
+      "size": 70
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "cue": "The colony is losing",
+   "type": "toon",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#3d6b45",
+     "glow": true,
+     "x": 50,
+     "y": 60,
+     "scale": 0.72,
+     "mood": "sad",
+     "pose": "shrug"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Losing money",
+     "pos": "top",
+     "cue": "losing"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "cue": "If another war comes",
+   "type": "map",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      28
+     ],
+     [
+      -62,
+      74
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -110,
+       58
+      ],
+      "to": [
+       -145,
+       62
+      ],
+      "color": "#c8322b",
+      "at": 0.4,
+      "dur": 1.0
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "soldier",
+     "color": "#c8322b",
+     "hat": "helmet",
+     "hatColor": "#1f1f22",
+     "glow": true,
+     "x": 70,
+     "y": 60,
+     "scale": 0.6,
+     "mood": "smug",
+     "cue": "Britain could"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "cue": "So Russia decides to sell",
+   "type": "toon",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#3d6b45",
+     "glow": true,
+     "x": 30,
+     "y": 60,
+     "scale": 0.72,
+     "prop": "sign",
+     "propText": "SALE",
+     "mood": "happy"
+    },
+    {
+     "preset": "diplomat",
+     "color": "#2a2d33",
+     "glow": true,
+     "x": 72,
+     "y": 60,
+     "scale": 0.72,
+     "mood": "happy",
+     "flip": true,
+     "cue": "United States"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "→ to Britain's rival",
+     "pos": "top",
+     "cue": "rival"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "cue": "Then the American Civil War",
+   "type": "card",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -100,
+      25
+     ],
+     [
+      -66,
+      50
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ]
+   },
+   "text": "Civil War:\n*on hold*",
+   "noCaptions": true
+  },
+  {
+   "id": "s14",
+   "cue": "March 29th",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -90,
+      25
+     ],
+     [
+      45,
+      66
+     ]
+    ],
+    "viewTo": [
+     [
+      -84,
+      33
+     ],
+     [
+      -70,
+      45
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Mar 29, 1867",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "cue": "The Russian minister",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -84,
+      33
+     ],
+     [
+      -70,
+      45
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#3d6b45",
+     "hat": "officer",
+     "hatColor": "#2a2a2a",
+     "sash": "#ffffff",
+     "glow": true,
+     "x": 50,
+     "y": 60,
+     "scale": 0.8,
+     "mood": "happy",
+     "label": "Stoeckl"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "cue": "gets the Tsar's approval",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -90,
+      25
+     ],
+     [
+      45,
+      66
+     ]
+    ],
+    "pins": [
+     {
+      "label": "St Petersburg",
+      "lon": 30.31,
+      "lat": 59.94
+     },
+     {
+      "label": "Washington",
+      "lon": -77.04,
+      "lat": 38.9
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       30.31,
+       59.94
+      ],
+      "to": [
+       -77.04,
+       38.9
+      ],
+      "color": "#ffd23a",
+      "at": 0.2,
+      "dur": 1.2,
+      "bend": -0.25
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "⚡ telegraph",
+     "pos": "top",
+     "cue": "telegraph"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "cue": "That evening he goes",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -84,
+      33
+     ],
+     [
+      -70,
+      45
+     ]
+    ]
+   },
+   "props": [
+    {
+     "kind": "house",
+     "x": 68,
+     "y": 46,
+     "scale": 1.4
+    }
+   ],
+   "cast": [
+    {
+     "color": "#3d6b45",
+     "hat": "officer",
+     "hatColor": "#2a2a2a",
+     "sash": "#ffffff",
+     "glow": true,
+     "x": 28,
+     "y": 60,
+     "scale": 0.72,
+     "mood": "neutral",
+     "label": "Stoeckl",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "cue": "Seward is playing cards",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -84,
+      33
+     ],
+     [
+      -70,
+      45
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "preset": "diplomat",
+     "color": "#2a2d33",
+     "glow": true,
+     "x": 50,
+     "y": 60,
+     "scale": 0.8,
+     "mood": "happy",
+     "label": "Seward"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "♠ playing cards",
+     "pos": "top",
+     "cue": "playing"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "cue": "And, as his son remembered",
+   "type": "card",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -84,
+      33
+     ],
+     [
+      -70,
+      45
+     ]
+    ]
+   },
+   "text": "“Why wait until tomorrow?\nLet us make the treaty\n*tonight.*”",
+   "size": 92,
+   "noCaptions": true
+  },
+  {
+   "id": "s20",
+   "cue": "They work through the night",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -84,
+      33
+     ],
+     [
+      -70,
+      45
+     ]
+    ]
+   },
+   "props": [
+    {
+     "kind": "document",
+     "x": 50,
+     "y": 40,
+     "scale": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "color": "#3d6b45",
+     "hat": "officer",
+     "hatColor": "#2a2a2a",
+     "sash": "#ffffff",
+     "glow": true,
+     "x": 22,
+     "y": 60,
+     "scale": 0.65,
+     "mood": "neutral",
+     "prop": "paper"
+    },
+    {
+     "preset": "diplomat",
+     "color": "#2a2d33",
+     "glow": true,
+     "x": 78,
+     "y": 60,
+     "scale": 0.65,
+     "mood": "neutral",
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "all night",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "cue": "Russia's minimum price",
+   "type": "stat",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "value": 5,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "Russia's minimum"
+  },
+  {
+   "id": "s22",
+   "cue": "The final price was",
+   "type": "stat",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "value": 7.2,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "in gold"
+  },
+  {
+   "id": "s23",
+   "cue": "Two hundred thousand",
+   "type": "toon",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "document",
+     "x": 62,
+     "y": 40,
+     "text": "COMPANY DEBTS",
+     "scale": 1.2
+    },
+    {
+     "kind": "x",
+     "x": 62,
+     "y": 40,
+     "cue": "would not",
+     "scale": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "preset": "diplomat",
+     "color": "#2a2d33",
+     "glow": true,
+     "x": 24,
+     "y": 60,
+     "scale": 0.65,
+     "mood": "smug"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "+ $200,000",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "cue": "At four in the morning",
+   "type": "card",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -84,
+      33
+     ],
+     [
+      -70,
+      45
+     ]
+    ]
+   },
+   "text": "Signed at\n*4:00 A.M.*",
+   "noCaptions": true,
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 50,
+     "y": 72,
+     "text": "MAR",
+     "text2": "30"
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "cue": "Ten days later",
+   "type": "card",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -100,
+      25
+     ],
+     [
+      -66,
+      50
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ]
+   },
+   "text": "Senate:\n*37* – 2",
+   "noCaptions": true
+  },
+  {
+   "id": "s26",
+   "cue": "Senator Charles Sumner",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -84,
+      33
+     ],
+     [
+      -70,
+      45
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "glow": true,
+     "x": 50,
+     "y": 60,
+     "scale": 0.8,
+     "label": "Sumner",
+     "talking": true,
+     "mood": "happy"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "3-hour speech",
+     "pos": "top"
+    },
+    {
+     "kind": "headline",
+     "text": "“ALASKA”",
+     "pos": "top",
+     "highlight": "ALASKA",
+     "cue": "the name Alaska"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "cue": "But the strangest part",
+   "type": "card",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -142,
+      54
+     ],
+     [
+      -128,
+      62
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "The *strangest* part…",
+   "noCaptions": true
+  },
+  {
+   "id": "s28",
+   "cue": "October 18th",
+   "type": "map",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "viewTo": [
+     [
+      -142,
+      54
+     ],
+     [
+      -128,
+      62
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Sitka",
+      "lon": -135.34,
+      "lat": 57.05,
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Oct 18, 1867",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "cue": "Russian and American soldiers",
+   "type": "toon",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -142,
+      54
+     ],
+     [
+      -128,
+      62
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "soldier",
+     "color": "#3d6b45",
+     "hat": "officer",
+     "hatColor": "#2a2a2a",
+     "glow": true,
+     "x": 26,
+     "y": 60,
+     "scale": 0.72,
+     "mood": "sad"
+    },
+    {
+     "preset": "soldier",
+     "color": "#2e4a7a",
+     "hat": "cap",
+     "hatColor": "#2e4a7a",
+     "glow": true,
+     "x": 74,
+     "y": 60,
+     "scale": 0.72,
+     "mood": "neutral",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "cue": "The Russian flag comes down",
+   "type": "toon",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -142,
+      54
+     ],
+     [
+      -128,
+      62
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "flag",
+     "x": 50,
+     "y": 40,
+     "flag": [
+      "#ffffff",
+      "#0039a6",
+      "#d52b1e"
+     ],
+     "scale": 1.3
+    }
+   ],
+   "cast": [
+    {
+     "preset": "soldier",
+     "color": "#3d6b45",
+     "hat": "officer",
+     "hatColor": "#2a2a2a",
+     "glow": true,
+     "x": 22,
+     "y": 60,
+     "scale": 0.62,
+     "mood": "shock"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "STUCK!",
+     "pos": "top",
+     "highlight": "STUCK!",
+     "cue": "stuck",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "cue": "Soldiers have to climb",
+   "type": "toon",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -142,
+      54
+     ],
+     [
+      -128,
+      62
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "flag",
+     "x": 62,
+     "y": 40,
+     "flag": [
+      "#ffffff",
+      "#0039a6",
+      "#d52b1e"
+     ],
+     "scale": 1.3
+    }
+   ],
+   "cast": [
+    {
+     "preset": "soldier",
+     "color": "#3d6b45",
+     "hat": "officer",
+     "hatColor": "#2a2a2a",
+     "glow": true,
+     "x": 40,
+     "y": 52,
+     "scale": 0.6,
+     "mood": "angry",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "cue": "Then the House of Representatives",
+   "type": "toon",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -100,
+      25
+     ],
+     [
+      -66,
+      50
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "glow": true,
+     "x": 26,
+     "y": 60,
+     "scale": 0.65,
+     "mood": "angry",
+     "prop": "sign",
+     "propText": "PAY?"
+    },
+    {
+     "preset": "civilian",
+     "glow": true,
+     "x": 74,
+     "y": 60,
+     "scale": 0.65,
+     "mood": "angry",
+     "prop": "sign",
+     "propText": "NO!",
+     "flip": true,
+     "color": "#5a5d60"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "months of arguing",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "cue": "It only voted to pay",
+   "type": "card",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -100,
+      25
+     ],
+     [
+      -66,
+      50
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ]
+   },
+   "text": "House:\n*113* – 43",
+   "noCaptions": true
+  },
+  {
+   "id": "s34",
+   "cue": "Russia got its check",
+   "type": "toon",
+   "map": {
+    "basemap": "1815",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "document",
+     "x": 64,
+     "y": 40,
+     "text": "$7,200,000",
+     "scale": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "color": "#3d6b45",
+     "hat": "officer",
+     "hatColor": "#2a2a2a",
+     "sash": "#ffffff",
+     "glow": true,
+     "x": 26,
+     "y": 60,
+     "scale": 0.65,
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Aug 1868",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "cue": "You may have heard",
+   "type": "toon",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -172,
+      28
+     ],
+     [
+      -62,
+      74
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "glow": true,
+     "x": 50,
+     "y": 60,
+     "scale": 0.8,
+     "mood": "smug",
+     "prop": "sign",
+     "propText": "FOLLY"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "“Seward's Folly”",
+     "pos": "top",
+     "highlight": "Folly"
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "cue": "But most newspapers",
+   "type": "toon",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -172,
+      28
+     ],
+     [
+      -62,
+      74
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "document",
+     "x": 64,
+     "y": 40,
+     "text": "GOOD DEAL!",
+     "scale": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "preset": "pip",
+     "glow": true,
+     "x": 26,
+     "y": 60,
+     "scale": 0.65,
+     "mood": "smug",
+     "pose": "point"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "most papers: in favor",
+     "pos": "top",
+     "cue": "most newspapers"
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "cue": "Thirty years later",
+   "type": "map",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -150,
+      56
+     ],
+     [
+      -126,
+      68
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Dawson (Yukon)",
+      "lon": -139.43,
+      "lat": 64.06,
+      "at": 0.6
+     },
+     {
+      "label": "Skagway",
+      "lon": -135.31,
+      "lat": 59.46,
+      "cue": "landing"
+     }
+    ],
+    "labels": [
+     {
+      "text": "CANADA",
+      "lon": -133,
+      "lat": 63.5,
+      "at": 0.4,
+      "size": 80
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1896",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "cue": "About a hundred thousand",
+   "type": "stat",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -150,
+      56
+     ],
+     [
+      -126,
+      68
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "value": 100000,
+   "label": "gold seekers",
+   "props": [
+    {
+     "kind": "crowd",
+     "x": 50,
+     "y": 80,
+     "count": 90,
+     "cols": 18,
+     "size": 40,
+     "color": "#e8b923"
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "cue": "Then gold turns up at Nome",
+   "type": "map",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Nome",
+      "lon": -165.41,
+      "lat": 64.5,
+      "at": 0.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "GOLD",
+     "pos": "top",
+     "highlight": "GOLD",
+     "cue": "Nome",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "cue": "And in 1968",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Prudhoe Bay",
+      "lon": -148.34,
+      "lat": 70.26,
+      "at": 0.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1968",
+     "pos": "top-left"
+    },
+    {
+     "kind": "headline",
+     "text": "OIL",
+     "pos": "top",
+     "highlight": "OIL",
+     "cue": "oil",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "cue": "Late in life",
+   "type": "toon",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "diplomat",
+     "color": "#2a2d33",
+     "glow": true,
+     "x": 50,
+     "y": 60,
+     "scale": 0.8,
+     "mood": "neutral",
+     "label": "Seward"
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "cue": "The purchase of Alaska",
+   "type": "card",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ]
+   },
+   "text": "“The purchase of Alaska.\nBut it will take\nanother generation\nto *find out.*”",
+   "size": 88,
+   "noCaptions": true
+  },
+  {
+   "id": "s43",
+   "cue": "He was right",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -172,
+      28
+     ],
+     [
+      -62,
+      74
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "He was\nright.",
+     "pos": "top",
+     "highlight": "right.",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "cue": "Subscribe for more",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -172,
+      51
+     ],
+     [
+      -128,
+      72
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "preset": "pip",
+     "glow": true,
+     "x": 50,
+     "y": 60,
+     "scale": 0.8,
+     "pose": "wave",
+     "mood": "happy",
+     "say": "Subscribe!"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Would you have\nsold Alaska?",
+     "pos": "top",
+     "highlight": "sold Alaska?",
+     "cue": "Would you",
+     "size": 110
+    }
+   ]
+  }
+ ]
+}

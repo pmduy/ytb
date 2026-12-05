@@ -1,0 +1,2024 @@
+{
+ "title": "America and Britain Almost Went to War Over a Pig",
+ "style": "short",
+ "width": 1080,
+ "height": 1920,
+ "thumbnail": {
+  "style": "short",
+  "map": {
+   "basemap": "modern",
+   "view": [
+    [
+     -123.55,
+     48.25
+    ],
+    [
+     -122.45,
+     49.0
+    ]
+   ],
+   "highlights": [
+    {
+     "names": [
+      "United States of America"
+     ],
+     "color": "#1f5fbf"
+    },
+    {
+     "names": [
+      "Canada"
+     ],
+     "color": "#e8b923"
+    }
+   ]
+  },
+  "text": "ALMOST WAR\nOVER A PIG",
+  "highlight": "PIG",
+  "size": 150,
+  "textTop": 230,
+  "cast": [
+   {
+    "preset": "soldier",
+    "color": "#2e4a7a",
+    "hat": "cap",
+    "hatColor": "#2e4a7a",
+    "x": 22,
+    "y": 97,
+    "scale": 0.85,
+    "glow": true,
+    "mood": "angry",
+    "prop": "rifle"
+   },
+   {
+    "preset": "soldier",
+    "color": "#c8322b",
+    "hat": "helmet",
+    "hatColor": "#1f1f22",
+    "x": 78,
+    "y": 97,
+    "scale": 0.85,
+    "glow": true,
+    "mood": "angry",
+    "prop": "rifle",
+    "flip": true
+   }
+  ],
+  "props": [
+   {
+    "kind": "pig",
+    "x": 50,
+    "y": 62,
+    "scale": 1.4
+   },
+   {
+    "kind": "ring",
+    "x": 50,
+    "y": 62,
+    "scale": 1.4
+   },
+   {
+    "kind": "text",
+    "x": 50,
+    "y": 45,
+    "text": "1859",
+    "size": 110,
+    "color": "#ffd23a"
+   }
+  ]
+ },
+ "music": [
+  {
+   "cue": "America and Britain",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "June 15th",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "President Buchanan",
+   "mood": "period",
+   "track": "Virtutes Instrumenti"
+  },
+  {
+   "cue": "Not one shot",
+   "mood": "hopeful",
+   "track": "Ascending the Vale"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "cue": "America and Britain almost",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -127,
+      45
+     ],
+     [
+      -118,
+      51.5
+     ]
+    ],
+    "viewTo": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "pig",
+     "x": -10,
+     "y": 56,
+     "to": {
+      "x": 110,
+      "y": 56
+     },
+     "dur": 2.6,
+     "scale": 0.8
+    }
+   ],
+   "cast": [
+    {
+     "preset": "soldier",
+     "color": "#2e4a7a",
+     "hat": "cap",
+     "hatColor": "#2e4a7a",
+     "x": 16,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "angry",
+     "pose": "fists"
+    },
+    {
+     "preset": "soldier",
+     "color": "#c8322b",
+     "hat": "helmet",
+     "hatColor": "#1f1f22",
+     "x": 84,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "angry",
+     "pose": "fists",
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "ALMOST WAR\nOVER A PIG",
+     "pos": "top",
+     "highlight": "PIG",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "cue": "Warships",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "ship",
+     "x": 120,
+     "y": 44,
+     "to": {
+      "x": 62,
+      "y": 44
+     },
+     "dur": 1.4,
+     "scale": 0.9,
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "⚓ warships",
+     "pos": "top-left"
+    },
+    {
+     "kind": "yellow",
+     "text": "💥 cannons",
+     "pos": "top-left",
+     "cue": "Cannons"
+    },
+    {
+     "kind": "yellow",
+     "text": "🪖 hundreds of soldiers",
+     "pos": "top-left",
+     "cue": "Hundreds"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "cue": "And the only casualty",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "pig",
+     "x": 50,
+     "y": 52,
+     "text": "dead",
+     "scale": 1.2
+    },
+    {
+     "kind": "ring",
+     "x": 50,
+     "y": 52,
+     "scale": 1.1,
+     "at": 0.3
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Only casualty:\na PIG",
+     "pos": "top",
+     "highlight": "a PIG",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "cue": "So how did one dead pig",
+   "type": "card",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "text": "How did a *pig*\nalmost start\na war?",
+   "noCaptions": true
+  },
+  {
+   "id": "s05",
+   "cue": "It starts with a treaty",
+   "type": "map",
+   "map": {
+    "basemap": "1880",
+    "view": [
+     [
+      -127,
+      45
+     ],
+     [
+      -118,
+      51.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923",
+      "at": 0.4
+     }
+    ],
+    "labels": [
+     {
+      "text": "BRITISH",
+      "lon": -122.5,
+      "lat": 50.4,
+      "at": 0.5,
+      "size": 70
+     },
+     {
+      "text": "AMERICAN",
+      "lon": -121.5,
+      "lat": 46.5,
+      "at": 0.8,
+      "size": 70
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1846",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "cue": "The line would run through",
+   "type": "photo",
+   "image": "assets/boundary-chart.jpg",
+   "credit": "Public domain · Wikimedia Commons",
+   "name": "Admiralty chart, 1859",
+   "side": "center",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "cue": "But there were two channels",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ],
+    "labels": [
+     {
+      "text": "HARO\nSTRAIT",
+      "lon": -123.28,
+      "lat": 48.52,
+      "cue": "Haro",
+      "size": 62
+     },
+     {
+      "text": "ROSARIO\nSTRAIT",
+      "lon": -122.72,
+      "lat": 48.62,
+      "cue": "Rosario",
+      "size": 62
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "2 channels?!",
+     "pos": "top",
+     "highlight": "2",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "cue": "And between them sit",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "viewTo": [
+     [
+      -123.3,
+      48.38
+     ],
+     [
+      -122.85,
+      48.72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ],
+    "pins": [
+     {
+      "label": "San Juan Island",
+      "lon": -123.07,
+      "lat": 48.53,
+      "at": 0.4
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "ring",
+     "x": 50,
+     "y": 50,
+     "scale": 1.0,
+     "cue": "San Juan"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Both claimed it",
+     "pos": "top",
+     "highlight": "Both",
+     "cue": "Both countries"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "cue": "On San Juan Island, Britain's",
+   "type": "photo",
+   "image": "assets/belle-vue.jpg",
+   "credit": "NPS illustration · Public domain · Wikimedia Commons",
+   "name": "HBC sheep farm",
+   "side": "center",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "cue": "A few American settlers",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "house",
+     "x": 70,
+     "y": 46,
+     "scale": 1.3
+    }
+   ],
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#8a6a3a",
+     "hat": "none",
+     "x": 30,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "happy",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "cue": "June 15th, 1859",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "pig",
+     "x": 110,
+     "y": 58,
+     "to": {
+      "x": 68,
+      "y": 58
+     },
+     "dur": 1.6,
+     "scale": 0.75,
+     "flip": true,
+     "cue": "pig"
+    }
+   ],
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#8a6a3a",
+     "hat": "none",
+     "x": 26,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "angry",
+     "label": "Lyman Cutlar"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "June 15, 1859",
+     "pos": "top-left"
+    },
+    {
+     "kind": "yellow",
+     "text": "🥔 his potatoes",
+     "pos": "top-right",
+     "cue": "potatoes"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "cue": "He shoots it",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "pig",
+     "x": 68,
+     "y": 58,
+     "text": "dead",
+     "scale": 0.75,
+     "flip": true
+    }
+   ],
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#8a6a3a",
+     "hat": "none",
+     "x": 26,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "shock",
+     "prop": "rifle"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "BANG.",
+     "pos": "top",
+     "highlight": "BANG.",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "cue": "The pig belongs to the British company",
+   "type": "photo",
+   "image": "assets/pig.jpg",
+   "credit": "Wellcome Collection via Wikimedia Commons, CC BY 4.0",
+   "name": "A Berkshire pig, 1847",
+   "color": true,
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "cue": "It demands one hundred dollars",
+   "type": "stat",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "value": 100,
+   "prefix": "$",
+   "label": "for one pig"
+  },
+  {
+   "id": "s15",
+   "cue": "British officials threaten",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "diplomat",
+     "color": "#c8322b",
+     "x": 72,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "angry",
+     "pose": "point",
+     "flip": true,
+     "label": "HBC"
+    },
+    {
+     "preset": "civilian",
+     "color": "#8a6a3a",
+     "hat": "none",
+     "x": 26,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "sad"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "ARREST?",
+     "pos": "top",
+     "highlight": "ARREST?",
+     "cue": "arrest",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "cue": "The Americans ask the army",
+   "type": "photo",
+   "image": "assets/pickett.jpg",
+   "credit": "Public domain · Wikimedia Commons",
+   "name": "Capt. George Pickett",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "cue": "In July, Captain George Pickett",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.3,
+      48.38
+     ],
+     [
+      -122.85,
+      48.72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pickett's camp",
+      "lon": -123.0,
+      "lat": 48.48,
+      "at": 0.3
+     }
+    ],
+    "flags": [
+     {
+      "lon": -123.0,
+      "lat": 48.48,
+      "flag": [
+       "#b22234",
+       "#ffffff",
+       "#b22234",
+       "#ffffff",
+       "#b22234"
+      ],
+      "size": 1.8,
+      "at": 0.6
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "soldier",
+     "color": "#2e4a7a",
+     "hat": "cap",
+     "hatColor": "#2e4a7a",
+     "x": 20,
+     "y": 64,
+     "scale": 0.55,
+     "glow": true,
+     "walkTo": 36,
+     "walkDur": 1.6,
+     "mood": "smug"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "64 soldiers",
+     "pos": "top",
+     "highlight": "64",
+     "cue": "sixty-four"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "cue": "Britain answers with warships",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "ship",
+     "x": 120,
+     "y": 42,
+     "to": {
+      "x": 55,
+      "y": 42
+     },
+     "dur": 1.6,
+     "scale": 0.85,
+     "flip": true
+    },
+    {
+     "kind": "ship",
+     "x": 125,
+     "y": 52,
+     "to": {
+      "x": 72,
+      "y": 52
+     },
+     "dur": 1.9,
+     "scale": 0.7,
+     "flip": true,
+     "at": 0.4
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "WARSHIPS",
+     "pos": "top",
+     "highlight": "WARSHIPS",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "cue": "By the end of August",
+   "type": "stat",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "value": 461,
+   "label": "Americans · 14 cannons",
+   "props": [
+    {
+     "kind": "crowd",
+     "x": 50,
+     "y": 80,
+     "count": 60,
+     "cols": 15,
+     "size": 40,
+     "color": "#1f5fbf"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "cue": "five British warships",
+   "type": "stat",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "value": 2140,
+   "label": "British · 5 ships · 167 guns",
+   "props": [
+    {
+     "kind": "crowd",
+     "x": 50,
+     "y": 80,
+     "count": 150,
+     "cols": 25,
+     "size": 30,
+     "color": "#d32f2f"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "cue": "The governor of British Columbia",
+   "type": "photo",
+   "image": "assets/douglas.jpg",
+   "credit": "Public domain · Wikimedia Commons",
+   "name": "Gov. James Douglas",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s22",
+   "cue": "But Rear Admiral Robert Baynes",
+   "type": "photo",
+   "image": "assets/baynes.png",
+   "credit": "Public domain · Wikimedia Commons",
+   "name": "Adm. Robert Baynes",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s23",
+   "cue": "He reportedly says",
+   "type": "card",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "text": "“…a war over\na squabble\nabout a *pig.*”",
+   "noCaptions": true,
+   "props": [
+    {
+     "kind": "pig",
+     "x": 50,
+     "y": 74,
+     "scale": 0.6,
+     "run": true
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "cue": "President Buchanan sends",
+   "type": "photo",
+   "image": "assets/scott.jpg",
+   "credit": "Public domain · Wikimedia Commons",
+   "name": "Gen. Winfield Scott",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s25",
+   "cue": "His deal",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "soldier",
+     "color": "#2e4a7a",
+     "hat": "cap",
+     "hatColor": "#2e4a7a",
+     "x": 28,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "neutral",
+     "prop": "flag",
+     "flag": [
+      "#b22234",
+      "#ffffff",
+      "#b22234",
+      "#ffffff",
+      "#b22234"
+     ]
+    },
+    {
+     "preset": "soldier",
+     "color": "#c8322b",
+     "hat": "helmet",
+     "hatColor": "#1f1f22",
+     "x": 72,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "neutral",
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Share the island",
+     "pos": "top",
+     "highlight": "Share",
+     "cue": "both sides"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "cue": "And so, for twelve years",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.3,
+      48.38
+     ],
+     [
+      -122.85,
+      48.72
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ],
+    "pins": [
+     {
+      "label": "English Camp",
+      "lon": -123.15,
+      "lat": 48.585,
+      "at": 0.5
+     },
+     {
+      "label": "American Camp",
+      "lon": -123.02,
+      "lat": 48.46,
+      "at": 0.9
+     }
+    ],
+    "flags": [
+     {
+      "lon": -123.15,
+      "lat": 48.585,
+      "flag": [
+       "#012169",
+       "#c8102e"
+      ],
+      "cross": true,
+      "size": 1.8,
+      "at": 0.5
+     },
+     {
+      "lon": -123.02,
+      "lat": 48.46,
+      "flag": [
+       "#b22234",
+       "#ffffff",
+       "#b22234",
+       "#ffffff",
+       "#b22234"
+      ],
+      "size": 1.8,
+      "at": 0.9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "12 YEARS",
+     "pos": "top",
+     "highlight": "12",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "cue": "Royal Marines at English Camp",
+   "type": "photo",
+   "images": [
+    {
+     "src": "assets/royal-marines-camp.jpg",
+     "name": "English Camp, 1866",
+     "credit": "Public domain · Wikimedia Commons"
+    },
+    {
+     "src": "assets/english-camp-1867.jpg",
+     "name": "c. 1867",
+     "credit": "Public domain · Wikimedia Commons"
+    }
+   ],
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s28",
+   "cue": "American soldiers at American Camp",
+   "type": "photo",
+   "image": "assets/american-camp-1867.jpg",
+   "credit": "NPS illustration · Public domain · Wikimedia Commons",
+   "name": "American Camp",
+   "side": "center",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s29",
+   "cue": "In 1871, both countries ask",
+   "type": "photo",
+   "image": "assets/wilhelm.jpg",
+   "credit": "Public domain · Wikimedia Commons",
+   "name": "Kaiser Wilhelm I",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s30",
+   "cue": "On October 21st, 1872",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -123.25,
+        48.25
+       ],
+       [
+        -123.22,
+        48.42
+       ],
+       [
+        -123.2,
+        48.6
+       ],
+       [
+        -123.12,
+        48.74
+       ],
+       [
+        -123.0,
+        48.82
+       ],
+       [
+        -123.05,
+        49.0
+       ]
+      ],
+      "color": "#ffd23a",
+      "at": 0.5,
+      "dur": 2.0
+     }
+    ],
+    "labels": [
+     {
+      "text": "HARO\nSTRAIT",
+      "lon": -123.32,
+      "lat": 48.62,
+      "at": 0.8,
+      "size": 56
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Oct 21, 1872 · Berlin",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "cue": "The islands go to the United States",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ],
+    "flags": [
+     {
+      "lon": -123.05,
+      "lat": 48.55,
+      "flag": [
+       "#b22234",
+       "#ffffff",
+       "#b22234",
+       "#ffffff",
+       "#b22234"
+      ],
+      "size": 2,
+      "at": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "USA",
+     "pos": "top",
+     "highlight": "USA",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "cue": "About a month later",
+   "type": "photo",
+   "image": "assets/british-leave-1872.jpg",
+   "credit": "Public domain · Wikimedia Commons",
+   "name": "British leave, 1872",
+   "side": "center",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s33",
+   "cue": "Not one shot",
+   "type": "card",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "text": "*0* shots fired",
+   "noCaptions": true
+  },
+  {
+   "id": "s34",
+   "cue": "The only casualty was the pig",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "pig",
+     "x": 50,
+     "y": 50,
+     "text": "dead",
+     "scale": 1.2
+    },
+    {
+     "kind": "text",
+     "x": 50,
+     "y": 30,
+     "text": "R.I.P.",
+     "size": 120,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "cue": "And Captain Pickett",
+   "type": "photo",
+   "image": "assets/pickett.jpg",
+   "credit": "Public domain · Wikimedia Commons",
+   "name": "Same Pickett",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s36",
+   "cue": "Two years later, at Gettysburg",
+   "type": "photo",
+   "image": "assets/picketts-charge.jpg",
+   "credit": "Public domain · Wikimedia Commons",
+   "name": "Pickett's Charge, 1863",
+   "side": "center",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -123.55,
+      48.25
+     ],
+     [
+      -122.45,
+      49.0
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s37",
+   "cue": "Subscribe for more",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -127,
+      45
+     ],
+     [
+      -118,
+      51.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Canada"
+      ],
+      "color": "#e8b923"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "pig",
+     "x": -10,
+     "y": 72,
+     "to": {
+      "x": 110,
+      "y": 72
+     },
+     "dur": 3,
+     "scale": 0.6
+    }
+   ],
+   "cast": [
+    {
+     "preset": "pip",
+     "x": 50,
+     "y": 60,
+     "scale": 0.8,
+     "glow": true,
+     "pose": "wave",
+     "mood": "happy",
+     "say": "Subscribe!"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Silliest\nnear-war?",
+     "pos": "top",
+     "highlight": "near-war?",
+     "cue": "What is",
+     "size": 120
+    }
+   ]
+  }
+ ]
+}

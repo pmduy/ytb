@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Special+Elite&display=block" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* Intro kênh 3 giây — cùng bảng màu với studio/src/theme.ts. Đổi tên kênh ở #name và #tag. */
+      :root { --ground: #0a0b0d; --ink: #ffffff; --paper: #f1ede2; --yellow: #f2c230; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { width: 100%; height: 100%; position: relative; background: radial-gradient(ellipse at center, #1b1d21 0%, #0a0b0d 62%, #000 100%); }
+      .stack { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 30px; }
+      #tag { font-family: "Special Elite", monospace; font-size: 44px; letter-spacing: 14px; color: var(--yellow); text-transform: uppercase; }
+      #name { font-family: "Oswald", sans-serif; font-weight: 700; font-size: 150px; line-height: 1.05; white-space: nowrap; color: var(--ink); text-transform: uppercase; letter-spacing: 2px; }
+      #name .hl { position: relative; display: inline-block; padding: 0 22px; }
+      #name .hl .bg { position: absolute; inset: 0; background: var(--yellow); transform-origin: left center; }
+      #name .hl .tx { position: relative; }
+      #rule { width: 520px; height: 9px; background: var(--paper); transform-origin: center; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="1920" data-height="1080" data-fps="30">
+      <div class="stack clip" data-start="0" data-duration="3" data-track-index="0">
+        <div id="tag">History, mapped</div>
+        <div id="name">The Shifting <span class="hl"><span class="bg"></span><span class="tx">Map</span></span></div>
+        <div id="rule"></div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#tag", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.1)
+        .fromTo("#name", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" }, 0.3)
+        .fromTo("#name .bg", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.inOut" }, 0.75)
+        .to("#name .tx", { color: "#0d0d0d", duration: 0.2 }, 0.95)
+        .fromTo("#rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.9)
+        .to(".stack", { opacity: 0, duration: 0.3, ease: "power2.in" }, 2.7);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

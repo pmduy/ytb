@@ -1,0 +1,5009 @@
+{
+ "title": "6 of These 8 Countries Were Voted Out of Existence",
+ "intro": "inserts/channel-intro/out/channel-intro.mp4",
+ "thumbnail": {
+  "map": {
+   "basemap": "1938",
+   "view": [
+    [
+     -16,
+     33
+    ],
+    [
+     60,
+     66
+    ]
+   ],
+   "highlights": [
+    {
+     "names": [
+      "USSR",
+      "Czechoslovakia",
+      "Yugoslavia"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  "dim": 0.2,
+  "text": "Voted out.",
+  "highlight": "out.",
+  "size": 270,
+  "textPos": {
+   "left": 70,
+   "top": 40,
+   "width": 820
+  },
+  "cast": [
+   {
+    "x": 63,
+    "y": 101,
+    "scale": 1.35,
+    "hat": "crown",
+    "color": "#d9a81c",
+    "mood": "shock"
+   },
+   {
+    "x": 87,
+    "y": 101,
+    "scale": 1.2,
+    "hat": "ushanka",
+    "color": "#c8322b",
+    "mood": "dead",
+    "ghost": true,
+    "flip": true
+   }
+  ],
+  "stamp": "8 gone",
+  "stampAt": [
+   27,
+   78
+  ]
+ },
+ "music": [
+  {
+   "cue": "Moscow",
+   "mood": "intrigue",
+   "track": "Tempting Secrets"
+  },
+  {
+   "cue": "Number one",
+   "mood": "period",
+   "track": "Virtutes Instrumenti"
+  },
+  {
+   "cue": "Number two",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "Number three",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "Number four",
+   "mood": "neutral",
+   "track": "Deliberate Thought"
+  },
+  {
+   "cue": "Number five",
+   "mood": "hopeful",
+   "track": "Ascending the Vale"
+  },
+  {
+   "cue": "Number six",
+   "mood": "dark",
+   "track": "Long Note Two"
+  },
+  {
+   "cue": "Number seven",
+   "mood": "epic",
+   "track": "Lost Frontier"
+  },
+  {
+   "cue": "Number eight",
+   "mood": "sad",
+   "track": "Wounded"
+  },
+  {
+   "cue": "So count them",
+   "mood": "reflective",
+   "track": "Ascending the Vale"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s001",
+   "cue": "Moscow",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      10,
+      40
+     ],
+     [
+      75,
+      68
+     ]
+    ],
+    "viewTo": [
+     [
+      24,
+      48
+     ],
+     [
+      52,
+      62
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red",
+      "at": 0.3
+     }
+    ],
+    "pins": [
+     {
+      "label": "Moscow",
+      "lon": 37.62,
+      "lat": 55.75,
+      "at": 0.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Moscow · 25 December 1991",
+     "pos": "top-left",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "The day a country ended",
+     "pos": "bottom-left",
+     "highlight": "ended",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s002",
+   "cue": "At about half past",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      24,
+      48
+     ],
+     [
+      52,
+      62
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Moscow",
+      "lon": 37.62,
+      "lat": 55.75
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "ushanka",
+     "color": "#c8322b",
+     "x": 80,
+     "scale": 0.8,
+     "prop": "flag",
+     "flag": [
+      "#c8322b"
+     ],
+     "mood": "sad",
+     "flip": true,
+     "enter": "right"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "About 7:30 pm · the Kremlin",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s003",
+   "cue": "And a country that covered",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      -10,
+      25
+     ],
+     [
+      180,
+      80
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "ushanka",
+     "color": "#c8322b",
+     "x": 14,
+     "scale": 0.7,
+     "prop": "flag",
+     "flag": [
+      "#c8322b"
+     ],
+     "mood": "shock",
+     "enter": "fade",
+     "outCue": "is gone"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "1/6 of the land on Earth",
+     "pos": "bottom-right",
+     "highlight": "1/6",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s004",
+   "cue": "It was not the first",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "It was not the first",
+     "pos": "center",
+     "highlight": "not the first",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s005",
+   "cue": "Since 1918",
+   "type": "toon",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "hat": "crown",
+     "color": "#d9a81c",
+     "x": 20,
+     "scale": 0.8,
+     "at": 0.1
+    },
+    {
+     "hat": "fez",
+     "color": "#3d8b5f",
+     "x": 40,
+     "scale": 0.8,
+     "at": 0.35
+    },
+    {
+     "hat": "cap",
+     "color": "#77808a",
+     "x": 60,
+     "scale": 0.8,
+     "at": 0.6,
+     "flip": true
+    },
+    {
+     "color": "#7a4fa3",
+     "sash": "#e9e6dc",
+     "x": 80,
+     "scale": 0.8,
+     "at": 0.85,
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "8 countries. Gone.",
+     "pos": "top",
+     "highlight": "Gone.",
+     "cue": "vanished"
+    }
+   ]
+  },
+  {
+   "id": "s006",
+   "cue": "Almost none of them",
+   "type": "map",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ],
+    "viewTo": [
+     [
+      -4,
+      38
+     ],
+     [
+      38,
+      58
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Almost none died in battle",
+     "pos": "bottom-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s007",
+   "cue": "Most of them ended",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#8a8d90",
+     "x": 32,
+     "prop": "sign",
+     "propText": "YES",
+     "mood": "happy"
+    },
+    {
+     "color": "#8a8d90",
+     "x": 66,
+     "prop": "paper",
+     "mood": "neutral",
+     "flip": true,
+     "at": 0.5,
+     "hat": "tophat"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "In a room. With a vote.",
+     "pos": "top",
+     "highlight": "With a vote.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s008",
+   "cue": "Here is the last day",
+   "type": "chapter",
+   "number": "8 countries",
+   "title": "The last day of each one",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s009",
+   "cue": "One rule",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#e9e6dc",
+     "sash": "#f2c230",
+     "x": 24,
+     "prop": "sign",
+     "propText": "RULE",
+     "mood": "happy",
+     "say": "Just one."
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Its own government",
+     "pos": "right",
+     "cue": "its own government"
+    },
+    {
+     "kind": "caption",
+     "text": "Its own borders",
+     "pos": "right",
+     "cue": "its own borders"
+    }
+   ]
+  },
+  {
+   "id": "s010",
+   "cue": "And today",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ],
+    "viewTo": [
+     [
+      -6,
+      36
+     ],
+     [
+      40,
+      60
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Its name is off the map",
+     "pos": "bottom-left",
+     "highlight": "off the map",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s011",
+   "cue": "Number one",
+   "type": "chapter",
+   "number": "#1 · 1918",
+   "title": "Austria-Hungary",
+   "subtitle": "11 November 1918",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      5,
+      41
+     ],
+     [
+      32,
+      54
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Austro-Hungarian Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s012",
+   "cue": "In 1910 it holds",
+   "type": "stat",
+   "value": 51,
+   "suffix": " MILLION",
+   "label": "people · census of 1910",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      5,
+      41
+     ],
+     [
+      32,
+      54
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Austro-Hungarian Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s013",
+   "cue": "It stretches",
+   "type": "map",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      2,
+      40
+     ],
+     [
+      36,
+      56
+     ]
+    ],
+    "viewTo": [
+     [
+      5,
+      41
+     ],
+     [
+      32,
+      54
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Austro-Hungarian Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "The Alps",
+      "lon": 11.5,
+      "lat": 47,
+      "at": 0.4
+     },
+     {
+      "text": "Russian Empire",
+      "lon": 28.5,
+      "lat": 51.5,
+      "cue": "border of Russia"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "crown",
+     "color": "#d9a81c",
+     "x": 86,
+     "scale": 0.72,
+     "mood": "smug",
+     "flip": true,
+     "say": "All mine."
+    }
+   ]
+  },
+  {
+   "id": "s014",
+   "cue": "By November 1918",
+   "type": "map",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      5,
+      41
+     ],
+     [
+      32,
+      54
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Austro-Hungarian Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "crown",
+     "color": "#d9a81c",
+     "x": 86,
+     "scale": 0.72,
+     "mood": "shock",
+     "flip": true,
+     "enter": "fade"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "November 1918 · the war is lost",
+     "pos": "top-left",
+     "at": 0.4
+    },
+    {
+     "kind": "yellow",
+     "text": "Its peoples are leaving",
+     "pos": "bottom-left",
+     "cue": "its peoples"
+    }
+   ]
+  },
+  {
+   "id": "s015",
+   "cue": "On November eleventh",
+   "type": "map",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      5,
+      41
+     ],
+     [
+      32,
+      54
+     ]
+    ],
+    "viewTo": [
+     [
+      9,
+      44.5
+     ],
+     [
+      24,
+      51.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Austro-Hungarian Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Vienna",
+      "lon": 16.37,
+      "lat": 48.21,
+      "cue": "in Vienna"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "crown",
+     "color": "#d9a81c",
+     "x": 84,
+     "scale": 0.75,
+     "mood": "sad",
+     "prop": "paper",
+     "flip": true,
+     "enter": "fade"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Schönbrunn Palace · 11 Nov 1918",
+     "pos": "top-left",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s016",
+   "cue": "He gives up",
+   "type": "toon",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      9,
+      44.5
+     ],
+     [
+      24,
+      51.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Austro-Hungarian Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "crown",
+     "color": "#d9a81c",
+     "x": 50,
+     "mood": "sad",
+     "prop": "paper",
+     "say": "I never said\n'abdicate'.",
+     "sayCue": "He never uses"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Gives up running the state",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s017",
+   "cue": "He writes",
+   "type": "quote",
+   "text": "I do not wish to make my person a hindrance to their free development",
+   "highlight": "hindrance",
+   "author": "Emperor Charles I, 11 Nov 1918 (translated)",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      5,
+      41
+     ],
+     [
+      32,
+      54
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Austro-Hungarian Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s018",
+   "cue": "The peace treaties",
+   "type": "map",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      5,
+      41
+     ],
+     [
+      32,
+      54
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Austria"
+      ],
+      "color": "yellow",
+      "at": 0.3
+     },
+     {
+      "names": [
+       "Hungary"
+      ],
+      "color": "red",
+      "at": 0.7
+     },
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "blue",
+      "cue": "split between"
+     },
+     {
+      "names": [
+       "Poland"
+      ],
+      "color": "white",
+      "cue": "split between"
+     },
+     {
+      "names": [
+       "Romania"
+      ],
+      "color": "green",
+      "cue": "seven states"
+     },
+     {
+      "names": [
+       "Yugoslavia"
+      ],
+      "color": "blue",
+      "cue": "seven states"
+     },
+     {
+      "names": [
+       "Italy"
+      ],
+      "color": "gray",
+      "cue": "seven states"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Treaties of 1919–1920",
+     "pos": "top-left",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "Split between 7 states",
+     "pos": "bottom-left",
+     "highlight": "7 states",
+     "cue": "seven states"
+    }
+   ]
+  },
+  {
+   "id": "s019",
+   "cue": "Hungary alone",
+   "type": "map",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      5,
+      41
+     ],
+     [
+      32,
+      54
+     ]
+    ],
+    "viewTo": [
+     [
+      12,
+      43.5
+     ],
+     [
+      28,
+      50.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Hungary"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Hungary: two thirds lost",
+     "pos": "top-left",
+     "highlight": "two thirds",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s020",
+   "cue": "Nobody voted",
+   "type": "toon",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      5,
+      41
+     ],
+     [
+      32,
+      54
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "hat": "crown",
+     "color": "#d9a81c",
+     "x": 50,
+     "mood": "dead",
+     "outCue": "simply came apart"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "No vote. It came apart.",
+     "pos": "top",
+     "highlight": "came apart.",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s021",
+   "cue": "Number two",
+   "type": "chapter",
+   "number": "#2 · 1922",
+   "title": "The Ottoman Empire",
+   "subtitle": "1 November 1922",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      14,
+      26
+     ],
+     [
+      52,
+      46
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Ottoman Empire"
+      ],
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s022",
+   "cue": "Its dynasty",
+   "type": "map",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      14,
+      26
+     ],
+     [
+      52,
+      46
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Ottoman Empire"
+      ],
+      "color": "green"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "fez",
+     "color": "#3d8b5f",
+     "x": 86,
+     "scale": 0.75,
+     "mood": "smug",
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "600+ years of rule",
+     "pos": "top-left",
+     "highlight": "600+ years",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s023",
+   "cue": "But by 1913",
+   "type": "map",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      14,
+      26
+     ],
+     [
+      52,
+      46
+     ]
+    ],
+    "viewTo": [
+     [
+      18,
+      36.5
+     ],
+     [
+      34,
+      45
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Ottoman Empire"
+      ],
+      "color": "green"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Thrace",
+      "lon": 27,
+      "lat": 41.4,
+      "cue": "Thrace"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1913 · almost no land left in Europe",
+     "pos": "top-left",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s024",
+   "cue": "After the First World War, a rival",
+   "type": "map",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      22,
+      34
+     ],
+     [
+      46,
+      44
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Ottoman Sultanate"
+      ],
+      "color": "green"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01,
+      "at": 0.3
+     },
+     {
+      "label": "Ankara",
+      "lon": 32.86,
+      "lat": 39.93,
+      "cue": "in Ankara"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       32.86,
+       39.93
+      ],
+      "to": [
+       28.98,
+       41.01
+      ],
+      "color": "red",
+      "cue": "in Ankara",
+      "dur": 1.2,
+      "bend": 0.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "A rival government",
+     "pos": "bottom-left",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s025",
+   "cue": "On November first, 1922",
+   "type": "toon",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      22,
+      34
+     ],
+     [
+      46,
+      44
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#8a8d90",
+     "x": 30,
+     "prop": "sign",
+     "propText": "YES",
+     "mood": "happy",
+     "label": "Ankara"
+    },
+    {
+     "hat": "fez",
+     "color": "#3d8b5f",
+     "x": 70,
+     "mood": "shock",
+     "flip": true,
+     "at": 0.8
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Ankara · 1 November 1922",
+     "pos": "bottom-left",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "Sultanate abolished",
+     "pos": "top",
+     "highlight": "abolished",
+     "cue": "abolish"
+    }
+   ]
+  },
+  {
+   "id": "s026",
+   "cue": "Six centuries end",
+   "type": "stat",
+   "value": 600,
+   "suffix": " YEARS",
+   "label": "ended with one vote",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      22,
+      34
+     ],
+     [
+      46,
+      44
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s027",
+   "cue": "Sixteen days later",
+   "type": "map",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      24,
+      38.5
+     ],
+     [
+      34,
+      43
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "fez",
+     "color": "#3d8b5f",
+     "x": 82,
+     "scale": 0.75,
+     "prop": "suitcase",
+     "mood": "sad",
+     "flip": true,
+     "enter": "right"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "17 Nov 1922 · before dawn",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s028",
+   "cue": "He leaves in a British ambulance",
+   "type": "toon",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      24,
+      38.5
+     ],
+     [
+      34,
+      43
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "hat": "fez",
+     "color": "#3d8b5f",
+     "x": 44,
+     "prop": "suitcase",
+     "mood": "sad",
+     "say": "Drive."
+    },
+    {
+     "hat": "fez",
+     "color": "#3d8b5f",
+     "x": 64,
+     "scale": 0.55,
+     "mood": "shock",
+     "at": 0.6
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A British ambulance",
+     "pos": "top",
+     "highlight": "ambulance",
+     "at": 0.4
+    },
+    {
+     "kind": "caption",
+     "text": "With his ten-year-old son",
+     "pos": "bottom-right",
+     "cue": "ten-year-old"
+    }
+   ]
+  },
+  {
+   "id": "s029",
+   "cue": "A British battleship",
+   "type": "map",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      4,
+      32
+     ],
+     [
+      34,
+      47
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     },
+     {
+      "label": "Malta",
+      "lon": 14.51,
+      "lat": 35.9,
+      "cue": "to Malta"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        28.98,
+        41.01
+       ],
+       [
+        26.2,
+        40.0
+       ],
+       [
+        24.5,
+        36.5
+       ],
+       [
+        14.51,
+        35.9
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.3,
+      "dur": 2.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "HMS Malaya",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s030",
+   "cue": "He dies four years later",
+   "type": "map",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      4,
+      32
+     ],
+     [
+      34,
+      47
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Malta",
+      "lon": 14.51,
+      "lat": 35.9
+     },
+     {
+      "label": "San Remo",
+      "lon": 7.78,
+      "lat": 43.82,
+      "at": 0.6
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        28.98,
+        41.01
+       ],
+       [
+        26.2,
+        40.0
+       ],
+       [
+        24.5,
+        36.5
+       ],
+       [
+        14.51,
+        35.9
+       ]
+      ],
+      "color": "yellow",
+      "dur": 0.01
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       14.51,
+       35.9
+      ],
+      "to": [
+       7.78,
+       43.82
+      ],
+      "color": "white",
+      "at": 0.4,
+      "dur": 1.2,
+      "bend": 0.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "San Remo, Italy · 1926",
+     "pos": "top-left",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s031",
+   "cue": "The next year",
+   "type": "map",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      22,
+      34
+     ],
+     [
+      46,
+      44
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Turkey",
+       "Republic of Turkey"
+      ],
+      "color": "red",
+      "cue": "Turkey"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "fez",
+     "color": "#3d8b5f",
+     "x": 14,
+     "scale": 0.7,
+     "ghost": true,
+     "mood": "dead",
+     "enter": "fade",
+     "outCue": "Turkey"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "1923: Turkey",
+     "pos": "bottom-right",
+     "highlight": "Turkey",
+     "cue": "Turkey"
+    }
+   ]
+  },
+  {
+   "id": "s032",
+   "cue": "Number three",
+   "type": "chapter",
+   "number": "#3 · 1939",
+   "title": "The Free City of Danzig",
+   "subtitle": "1 September 1939",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      12,
+      50
+     ],
+     [
+      26,
+      57
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Danzig"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s033",
+   "cue": "It is not quite a country",
+   "type": "map",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      4,
+      47
+     ],
+     [
+      30,
+      59
+     ]
+    ],
+    "viewTo": [
+     [
+      12,
+      50
+     ],
+     [
+      26,
+      57
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Danzig"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Danzig",
+      "lon": 18.65,
+      "lat": 54.35,
+      "at": 0.5
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "tophat",
+     "color": "#c9ced3",
+     "x": 84,
+     "scale": 0.72,
+     "mood": "happy",
+     "flip": true,
+     "say": "Almost a country!"
+    }
+   ]
+  },
+  {
+   "id": "s034",
+   "cue": "A constitution",
+   "type": "toon",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      12,
+      50
+     ],
+     [
+      26,
+      57
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Danzig"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "tophat",
+     "color": "#c9ced3",
+     "x": 26,
+     "mood": "smug",
+     "prop": "paper"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "✓ A constitution",
+     "pos": "right",
+     "at": 0.1
+    },
+    {
+     "kind": "caption",
+     "text": "✓ Borders",
+     "pos": "right",
+     "cue": "borders"
+    },
+    {
+     "kind": "caption",
+     "text": "✓ League of Nations protection",
+     "pos": "right",
+     "cue": "the protection"
+    }
+   ]
+  },
+  {
+   "id": "s035",
+   "cue": "It was created in 1920",
+   "type": "map",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      -6,
+      42
+     ],
+     [
+      30,
+      60
+     ]
+    ],
+    "viewTo": [
+     [
+      6,
+      47
+     ],
+     [
+      28,
+      58
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Danzig"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Danzig",
+      "lon": 18.65,
+      "lat": 54.35
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Treaty of Versailles · 1920",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s036",
+   "cue": "About four hundred thousand",
+   "type": "stat",
+   "value": 400000,
+   "label": "people · 9 in 10 German",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      12,
+      50
+     ],
+     [
+      26,
+      57
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Danzig"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s037",
+   "cue": "At a quarter to five",
+   "type": "map",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      14.5,
+      52.4
+     ],
+     [
+      23,
+      56.4
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Danzig"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Westerplatte",
+      "lon": 18.67,
+      "lat": 54.41,
+      "at": 0.6
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       19.6,
+       55.3
+      ],
+      "to": [
+       18.72,
+       54.46
+      ],
+      "color": "red",
+      "cue": "opens fire",
+      "dur": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1 Sep 1939 · 4:45 am",
+     "pos": "top-left",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "A battleship opens fire",
+     "pos": "bottom-left",
+     "cue": "opens fire"
+    }
+   ]
+  },
+  {
+   "id": "s038",
+   "cue": "These are among",
+   "type": "map",
+   "map": {
+    "basemap": "1938",
+    "view": [
+     [
+      -6,
+      42
+     ],
+     [
+      34,
+      60
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Germany"
+      ],
+      "color": "red",
+      "at": 0.2
+     },
+     {
+      "names": [
+       "Poland"
+      ],
+      "color": "blue",
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "World War II begins",
+     "pos": "bottom-left",
+     "highlight": "begins",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s039",
+   "cue": "The same day, the local",
+   "type": "stat",
+   "value": 4,
+   "suffix": " ARTICLES",
+   "label": "the law that ended Danzig",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      12,
+      50
+     ],
+     [
+      26,
+      57
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Danzig"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s040",
+   "cue": "Article one reads",
+   "type": "quote",
+   "text": "The Constitution of the Free City of Danzig is cancelled with immediate effect",
+   "highlight": "cancelled",
+   "author": "Annexation law, 1 Sep 1939 (translated)",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      12,
+      50
+     ],
+     [
+      26,
+      57
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Danzig"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s041",
+   "cue": "That same day, Danzig",
+   "type": "map",
+   "map": {
+    "basemap": "1930",
+    "view": [
+     [
+      12,
+      50
+     ],
+     [
+      26,
+      57
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Germany"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Danzig"
+      ],
+      "color": "red",
+      "cue": "part of Germany"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "tophat",
+     "color": "#c9ced3",
+     "x": 84,
+     "scale": 0.72,
+     "mood": "shock",
+     "flip": true,
+     "enter": "fade",
+     "outCue": "part of Germany"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Annexed by Nazi Germany",
+     "pos": "bottom-left",
+     "cue": "declared"
+    }
+   ]
+  },
+  {
+   "id": "s042",
+   "cue": "After the war it becomes",
+   "type": "map",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      12,
+      50
+     ],
+     [
+      26,
+      57
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Poland"
+      ],
+      "color": "blue",
+      "at": 0.3
+     }
+    ],
+    "pins": [
+     {
+      "label": "Gdańsk",
+      "lon": 18.65,
+      "lat": 54.35,
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Today: Gdańsk, Poland",
+     "pos": "top-left",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s043",
+   "cue": "Number four",
+   "type": "chapter",
+   "number": "#4 · 1957",
+   "title": "The Saar",
+   "subtitle": "1 January 1957",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      -1,
+      45
+     ],
+     [
+      15,
+      53.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Saar Protectorate"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s044",
+   "cue": "After the Second World War, France",
+   "type": "map",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      -4,
+      43
+     ],
+     [
+      18,
+      55
+     ]
+    ],
+    "viewTo": [
+     [
+      0,
+      46
+     ],
+     [
+      14,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "blue",
+      "at": 0.3
+     },
+     {
+      "names": [
+       "Saar Protectorate"
+      ],
+      "color": "yellow",
+      "cue": "cuts this small"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Saarbrücken",
+      "lon": 6.99,
+      "lat": 49.24,
+      "cue": "cuts this small"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "beret",
+     "color": "#3c7fb5",
+     "x": 86,
+     "scale": 0.72,
+     "flip": true,
+     "mood": "neutral",
+     "at": 2.2
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "After 1945 · French control",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s045",
+   "cue": "It gets its own",
+   "type": "toon",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      0,
+      46
+     ],
+     [
+      14,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Saar Protectorate"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "beret",
+     "color": "#3c7fb5",
+     "x": 26,
+     "mood": "happy",
+     "prop": "paper"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "✓ Own constitution",
+     "pos": "right",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "✓ Own citizenship",
+     "pos": "right",
+     "cue": "its own citizenship"
+    }
+   ]
+  },
+  {
+   "id": "s046",
+   "cue": "In 1952",
+   "type": "map",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      -4,
+      44
+     ],
+     [
+      34,
+      65
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Saar Protectorate"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Saarbrücken",
+      "lon": 6.99,
+      "lat": 49.24
+     },
+     {
+      "label": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "cue": "Helsinki"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       6.99,
+       49.24
+      ],
+      "to": [
+       24.94,
+       60.17
+      ],
+      "color": "yellow",
+      "at": 0.6,
+      "dur": 1.8,
+      "bend": -0.15
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "36 Olympic athletes",
+     "pos": "bottom-left",
+     "highlight": "36",
+     "cue": "thirty-six"
+    }
+   ]
+  },
+  {
+   "id": "s047",
+   "cue": "Then it gets stranger",
+   "type": "toon",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      0,
+      46
+     ],
+     [
+      14,
+      52.5
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "hat": "beret",
+     "color": "#3c7fb5",
+     "x": 30,
+     "mood": "shock",
+     "label": "Saar"
+    },
+    {
+     "color": "#2a2d33",
+     "sash": "#ffce00",
+     "x": 70,
+     "mood": "smug",
+     "flip": true,
+     "label": "West Germany",
+     "cue": "against West Germany"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1954 World Cup qualifying",
+     "pos": "top",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s048",
+   "cue": "It loses both",
+   "type": "toon",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      0,
+      46
+     ],
+     [
+      14,
+      52.5
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "hat": "beret",
+     "color": "#3c7fb5",
+     "x": 30,
+     "mood": "sad",
+     "prop": "sign",
+     "propText": "1–3"
+    },
+    {
+     "color": "#2a2d33",
+     "sash": "#ffce00",
+     "x": 70,
+     "mood": "happy",
+     "flip": true,
+     "prop": "sign",
+     "propText": "3–0"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Stuttgart 0–3 · Saarbrücken 1–3",
+     "pos": "top",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s049",
+   "cue": "West Germany goes on",
+   "type": "toon",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "West Germany"
+      ],
+      "color": "blue"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#2a2d33",
+     "sash": "#ffce00",
+     "x": 50,
+     "mood": "happy",
+     "pose": "up",
+     "say": "Champions!"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "1954 world champions",
+     "pos": "top",
+     "highlight": "champions",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s050",
+   "cue": "And the Saar's coach",
+   "type": "toon",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      0,
+      46
+     ],
+     [
+      14,
+      52.5
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "hat": "none",
+     "color": "#3c7fb5",
+     "x": 34,
+     "mood": "smug",
+     "label": "Helmut Schön"
+    },
+    {
+     "color": "#2a2d33",
+     "sash": "#ffce00",
+     "x": 68,
+     "flip": true,
+     "mood": "happy",
+     "prop": "flag",
+     "flag": [
+      "#000000",
+      "#dd0000",
+      "#ffce00"
+     ],
+     "cue": "As the coach"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Later: coach of West Germany",
+     "pos": "top",
+     "highlight": "West Germany",
+     "cue": "As the coach"
+    }
+   ]
+  },
+  {
+   "id": "s051",
+   "cue": "In October 1955",
+   "type": "map",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      0,
+      46
+     ],
+     [
+      14,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Saar Protectorate"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Saarbrücken",
+      "lon": 6.99,
+      "lat": 49.24
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "beret",
+     "color": "#3c7fb5",
+     "x": 86,
+     "scale": 0.72,
+     "flip": true,
+     "prop": "paper",
+     "mood": "neutral"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Referendum · 23 October 1955",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s052",
+   "cue": "Sixty-seven point seven",
+   "type": "stat",
+   "value": 67.7,
+   "suffix": "%",
+   "label": "vote NO to staying separate",
+   "map": {
+    "basemap": "1945",
+    "view": [
+     [
+      0,
+      46
+     ],
+     [
+      14,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Saar Protectorate"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s053",
+   "cue": "On January first, 1957",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "West Germany"
+      ],
+      "color": "blue",
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "label": "Saarbrücken",
+      "lon": 6.99,
+      "lat": 49.24
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "beret",
+     "color": "#3c7fb5",
+     "x": 86,
+     "scale": 0.72,
+     "flip": true,
+     "mood": "happy",
+     "pose": "wave",
+     "outCue": "tenth state"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "10th state of West Germany",
+     "pos": "bottom-left",
+     "highlight": "10th state",
+     "cue": "tenth state"
+    }
+   ]
+  },
+  {
+   "id": "s054",
+   "cue": "Number five",
+   "type": "chapter",
+   "number": "#5 · 1990",
+   "title": "East Germany",
+   "subtitle": "3 October 1990",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s055",
+   "cue": "Founded in 1949",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      0,
+      44
+     ],
+     [
+      22,
+      57
+     ]
+    ],
+    "viewTo": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "West Germany"
+      ],
+      "color": "blue",
+      "at": 0.8
+     }
+    ],
+    "pins": [
+     {
+      "label": "East Berlin",
+      "lon": 13.4,
+      "lat": 52.52,
+      "at": 0.5
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "cap",
+     "color": "#77808a",
+     "x": 88,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Founded 7 October 1949",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s056",
+   "cue": "By 1989",
+   "type": "stat",
+   "value": 16.4,
+   "suffix": " MILLION",
+   "label": "people in 1989",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s057",
+   "cue": "In March 1990",
+   "type": "toon",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#8a8d90",
+     "x": 30,
+     "mood": "happy",
+     "prop": "paper"
+    },
+    {
+     "color": "#3c7fb5",
+     "x": 52,
+     "mood": "happy",
+     "prop": "paper",
+     "at": 0.4
+    },
+    {
+     "hat": "cap",
+     "color": "#77808a",
+     "x": 76,
+     "mood": "shock",
+     "flip": true,
+     "at": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "18 March 1990 · first free election",
+     "pos": "top",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s058",
+   "cue": "The parliament they elect",
+   "type": "toon",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "cap",
+     "color": "#77808a",
+     "x": 50,
+     "mood": "neutral",
+     "prop": "sign",
+     "propText": "END"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Votes to end itself",
+     "pos": "top",
+     "highlight": "end itself",
+     "cue": "It votes to end"
+    }
+   ]
+  },
+  {
+   "id": "s059",
+   "cue": "On the night of August",
+   "type": "toon",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#8a8d90",
+     "x": 26,
+     "scale": 0.8,
+     "prop": "sign",
+     "propText": "YES",
+     "mood": "happy",
+     "cue": "two hundred"
+    },
+    {
+     "color": "#8a8d90",
+     "x": 74,
+     "scale": 0.8,
+     "prop": "sign",
+     "propText": "NO",
+     "mood": "angry",
+     "flip": true,
+     "cue": "to sixty-two"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Night of 22–23 August 1990",
+     "pos": "bottom-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "294 – 62",
+     "pos": "top",
+     "highlight": "294",
+     "size": 190,
+     "cue": "two hundred"
+    }
+   ]
+  },
+  {
+   "id": "s060",
+   "cue": "East Germany will join",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "West Germany"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "blue",
+      "at": 1.0
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "East joins West",
+     "pos": "bottom-left",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s061",
+   "cue": "The treaty runs",
+   "type": "stat",
+   "value": 1000,
+   "suffix": " PAGES",
+   "label": "the Unification Treaty",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s062",
+   "cue": "On October third, 1990",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Germany"
+      ],
+      "color": "blue",
+      "at": 0.3
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "cap",
+     "color": "#77808a",
+     "x": 88,
+     "scale": 0.72,
+     "flip": true,
+     "mood": "dead",
+     "outCue": "is gone"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "3 October 1990: gone",
+     "pos": "bottom-left",
+     "highlight": "gone",
+     "cue": "is gone"
+    }
+   ]
+  },
+  {
+   "id": "s063",
+   "cue": "Its only freely",
+   "type": "timeline",
+   "events": [
+    {
+     "year": "Mar 1990",
+     "label": "elected",
+     "at": 0.3
+    },
+    {
+     "year": "Oct 1990",
+     "label": "dissolved",
+     "cue": "six months"
+    }
+   ],
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      4,
+      46.5
+     ],
+     [
+      17,
+      55.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s064",
+   "cue": "Number six",
+   "type": "chapter",
+   "number": "#6 · 1991",
+   "title": "The Soviet Union",
+   "subtitle": "26 December 1991",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      10,
+      30
+     ],
+     [
+      180,
+      80
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s065",
+   "cue": "Fifteen republics",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      10,
+      30
+     ],
+     [
+      180,
+      80
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "ushanka",
+     "color": "#c8322b",
+     "x": 12,
+     "scale": 0.7,
+     "mood": "smug"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "15 republics",
+     "pos": "top-right",
+     "highlight": "15",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "11 time zones",
+     "pos": "top-right",
+     "cue": "Eleven time zones"
+    }
+   ]
+  },
+  {
+   "id": "s066",
+   "cue": "On December eighth",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      10,
+      42
+     ],
+     [
+      60,
+      64
+     ]
+    ],
+    "viewTo": [
+     [
+      14,
+      45
+     ],
+     [
+      44,
+      61
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Viskuli",
+      "lon": 23.94,
+      "lat": 52.6,
+      "cue": "hunting lodge"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "8 December 1991 · a hunting lodge",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s067",
+   "cue": "They are the leaders",
+   "type": "toon",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      14,
+      45
+     ],
+     [
+      44,
+      61
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russia"
+      ],
+      "color": "white"
+     },
+     {
+      "names": [
+       "Ukraine"
+      ],
+      "color": "yellow"
+     },
+     {
+      "names": [
+       "Byelarus"
+      ],
+      "color": "green"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#e9e6dc",
+     "x": 20,
+     "scale": 0.85,
+     "label": "Russia",
+     "prop": "flag",
+     "flag": [
+      "#ffffff",
+      "#0039a6",
+      "#d52b1e"
+     ]
+    },
+    {
+     "color": "#f2c230",
+     "x": 48,
+     "scale": 0.85,
+     "label": "Ukraine",
+     "prop": "flag",
+     "flag": [
+      "#0057b7",
+      "#ffd700"
+     ],
+     "at": 0.3
+    },
+    {
+     "color": "#3d8b5f",
+     "x": 76,
+     "scale": 0.85,
+     "label": "Belarus",
+     "prop": "flag",
+     "flag": [
+      "#ffffff",
+      "#d22730",
+      "#ffffff"
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s068",
+   "cue": "They sign an agreement",
+   "type": "toon",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      14,
+      45
+     ],
+     [
+      44,
+      61
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#e9e6dc",
+     "x": 24,
+     "scale": 0.85,
+     "prop": "paper",
+     "mood": "neutral"
+    },
+    {
+     "color": "#f2c230",
+     "x": 50,
+     "scale": 0.85,
+     "prop": "paper",
+     "mood": "neutral"
+    },
+    {
+     "color": "#3d8b5f",
+     "x": 76,
+     "scale": 0.85,
+     "prop": "paper",
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "\"The USSR is at an end\"",
+     "pos": "top",
+     "highlight": "at an end",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s069",
+   "cue": "Seventeen days later",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      26,
+      49
+     ],
+     [
+      50,
+      61
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Moscow",
+      "lon": 37.62,
+      "lat": 55.75
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#4a4f57",
+     "x": 84,
+     "scale": 0.75,
+     "flip": true,
+     "label": "Gorbachev"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "25 Dec 1991 · live on television",
+     "pos": "top-left",
+     "at": 0.4
+    },
+    {
+     "kind": "yellow",
+     "text": "About ten minutes",
+     "pos": "bottom-left",
+     "cue": "about ten minutes"
+    }
+   ]
+  },
+  {
+   "id": "s070",
+   "cue": "He says: The old",
+   "type": "quote",
+   "text": "The old system collapsed before the new one had time to begin working",
+   "highlight": "collapsed",
+   "author": "Mikhail Gorbachev, 25 Dec 1991 (AP translation)",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      26,
+      49
+     ],
+     [
+      50,
+      61
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s071",
+   "cue": "He resigns",
+   "type": "toon",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      26,
+      49
+     ],
+     [
+      50,
+      61
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#4a4f57",
+     "x": 36,
+     "prop": "suitcase",
+     "mood": "neutral",
+     "label": "Gorbachev"
+    },
+    {
+     "color": "#e9e6dc",
+     "x": 66,
+     "flip": true,
+     "mood": "neutral",
+     "label": "Yeltsin",
+     "at": 0.8
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Hands over the nuclear codes",
+     "pos": "top",
+     "highlight": "nuclear codes",
+     "cue": "hands over"
+    }
+   ]
+  },
+  {
+   "id": "s072",
+   "cue": "That evening the red flag",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      26,
+      49
+     ],
+     [
+      50,
+      61
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Moscow",
+      "lon": 37.62,
+      "lat": 55.75
+     }
+    ]
+   },
+   "cast": [
+    {
+     "hat": "ushanka",
+     "color": "#c8322b",
+     "x": 82,
+     "scale": 0.78,
+     "prop": "flag",
+     "flag": [
+      "#c8322b"
+     ],
+     "mood": "sad",
+     "flip": true,
+     "outCue": "comes down"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The Kremlin · that evening",
+     "pos": "top-left",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s073",
+   "cue": "The next day, the upper",
+   "type": "toon",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      10,
+      30
+     ],
+     [
+      180,
+      80
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Russia"
+      ],
+      "color": "white"
+     },
+     {
+      "names": [
+       "Ukraine",
+       "Kazakhstan"
+      ],
+      "color": "yellow"
+     },
+     {
+      "names": [
+       "Byelarus",
+       "Lithuania",
+       "Estonia"
+      ],
+      "color": "green"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#8a8d90",
+     "x": 30,
+     "prop": "sign",
+     "propText": "YES",
+     "mood": "neutral"
+    },
+    {
+     "color": "#4a4f57",
+     "x": 56,
+     "prop": "sign",
+     "propText": "YES",
+     "mood": "neutral",
+     "at": 0.4
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "26 Dec 1991 · the upper chamber votes",
+     "pos": "bottom-right",
+     "at": 0.4
+    },
+    {
+     "kind": "headline",
+     "text": "\"No longer exists\"",
+     "pos": "top",
+     "highlight": "No longer",
+     "cue": "no longer exists"
+    }
+   ]
+  },
+  {
+   "id": "s074",
+   "cue": "The lower chamber",
+   "type": "toon",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      10,
+      30
+     ],
+     [
+      180,
+      80
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#8a8d90",
+     "x": 50,
+     "pose": "shrug",
+     "mood": "sad",
+     "say": "Where is everyone?"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Not enough members to vote",
+     "pos": "top",
+     "cue": "It no longer has"
+    }
+   ]
+  },
+  {
+   "id": "s075",
+   "cue": "Number seven",
+   "type": "chapter",
+   "number": "#7 · 1993",
+   "title": "Czechoslovakia",
+   "subtitle": "1 January 1993",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s076",
+   "cue": "It was born in 1918",
+   "type": "map",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      4,
+      43
+     ],
+     [
+      30,
+      55
+     ]
+    ],
+    "viewTo": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#2f6fb3",
+     "sash": "#d7141a",
+     "x": 88,
+     "scale": 0.72,
+     "flip": true,
+     "mood": "happy"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Born 1918 · out of Austria-Hungary",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s077",
+   "cue": "It lasts",
+   "type": "stat",
+   "value": 74,
+   "suffix": " YEARS",
+   "label": "1918 – 1992",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s078",
+   "cue": "In August 1992",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Brno",
+      "lon": 16.62,
+      "lat": 49.21,
+      "cue": "in Brno"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Villa Tugendhat · 26 Aug 1992",
+     "pos": "top-left",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s079",
+   "cue": "One Czech",
+   "type": "toon",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#2f6fb3",
+     "x": 32,
+     "label": "Czech PM",
+     "mood": "neutral"
+    },
+    {
+     "color": "#c8322b",
+     "x": 68,
+     "label": "Slovak PM",
+     "flip": true,
+     "mood": "neutral",
+     "cue": "one Slovak"
+    }
+   ]
+  },
+  {
+   "id": "s080",
+   "cue": "They agree to split",
+   "type": "toon",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#2f6fb3",
+     "x": 32,
+     "label": "Czech PM",
+     "mood": "happy",
+     "prop": "scissors"
+    },
+    {
+     "color": "#c8322b",
+     "x": 68,
+     "label": "Slovak PM",
+     "flip": true,
+     "mood": "happy"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Split in two",
+     "pos": "top",
+     "highlight": "two",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s081",
+   "cue": "There is no referendum",
+   "type": "stat",
+   "value": 0,
+   "label": "referendums held",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s082",
+   "cue": "Polls show",
+   "type": "toon",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#2f6fb3",
+     "sash": "#d7141a",
+     "x": 50,
+     "pose": "shrug",
+     "mood": "sad",
+     "say": "Nobody asked me.",
+     "sayCue": "Nobody asks"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Only about 1 in 3 wanted the split",
+     "pos": "top",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s083",
+   "cue": "In November the federal",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Prague",
+      "lon": 14.42,
+      "lat": 50.09,
+      "at": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "25 Nov 1992 · the law passes",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s084",
+   "cue": "The property is divided",
+   "type": "toon",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#2f6fb3",
+     "x": 30,
+     "prop": "suitcase",
+     "mood": "happy"
+    },
+    {
+     "color": "#2f6fb3",
+     "x": 44,
+     "prop": "suitcase",
+     "mood": "happy",
+     "at": 0.3,
+     "scale": 0.9
+    },
+    {
+     "color": "#c8322b",
+     "x": 72,
+     "prop": "suitcase",
+     "flip": true,
+     "mood": "neutral",
+     "at": 0.6
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Divided 2 : 1",
+     "pos": "top",
+     "highlight": "2 : 1",
+     "cue": "two to one"
+    }
+   ]
+  },
+  {
+   "id": "s085",
+   "cue": "At midnight on December thirty-first",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czech Republic"
+      ],
+      "color": "blue",
+      "cue": "Czechoslovakia ends"
+     },
+     {
+      "names": [
+       "Slovakia"
+      ],
+      "color": "red",
+      "cue": "Czechoslovakia ends"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#2f6fb3",
+     "sash": "#d7141a",
+     "x": 88,
+     "scale": 0.72,
+     "flip": true,
+     "mood": "dead",
+     "outCue": "Czechoslovakia ends"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Midnight · 31 December 1992",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s086",
+   "cue": "They call it",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      9,
+      45.5
+     ],
+     [
+      25,
+      52.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Czech Republic"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Slovakia"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Prague",
+      "lon": 14.42,
+      "lat": 50.09,
+      "at": 0.2
+     },
+     {
+      "label": "Bratislava",
+      "lon": 17.11,
+      "lat": 48.15,
+      "at": 0.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The Velvet Divorce",
+     "pos": "bottom-left",
+     "highlight": "Velvet Divorce",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s087",
+   "cue": "Number eight",
+   "type": "chapter",
+   "number": "#8 · 2003",
+   "title": "Yugoslavia",
+   "subtitle": "4 February 2003",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      11,
+      39
+     ],
+     [
+      27,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Yugoslavia"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s088",
+   "cue": "A kingdom formed",
+   "type": "map",
+   "map": {
+    "basemap": "1920",
+    "view": [
+     [
+      6,
+      36
+     ],
+     [
+      32,
+      51
+     ]
+    ],
+    "viewTo": [
+     [
+      11,
+      39
+     ],
+     [
+      27,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Yugoslavia"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#7a4fa3",
+     "sash": "#e9e6dc",
+     "x": 88,
+     "scale": 0.72,
+     "flip": true,
+     "mood": "happy"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1918: a kingdom",
+     "pos": "top-left",
+     "at": 0.4
+    },
+    {
+     "kind": "caption",
+     "text": "1929: named Yugoslavia",
+     "pos": "top-left",
+     "cue": "named Yugoslavia"
+    }
+   ]
+  },
+  {
+   "id": "s089",
+   "cue": "Later, a federation",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      11,
+      39
+     ],
+     [
+      27,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Slovenia"
+      ],
+      "color": "green",
+      "at": 0.3
+     },
+     {
+      "names": [
+       "Croatia"
+      ],
+      "color": "blue",
+      "at": 0.6
+     },
+     {
+      "names": [
+       "Bosnia and Herzegovina"
+      ],
+      "color": "yellow",
+      "at": 0.9
+     },
+     {
+      "names": [
+       "Serbia"
+      ],
+      "color": "red",
+      "at": 1.2
+     },
+     {
+      "names": [
+       "Montenegro"
+      ],
+      "color": "white",
+      "at": 1.5
+     },
+     {
+      "names": [
+       "Macedonia"
+      ],
+      "color": "#7a4fa3",
+      "at": 1.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Six republics",
+     "pos": "top-left",
+     "highlight": "Six",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s090",
+   "cue": "In 1991, Slovenia",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      11,
+      39
+     ],
+     [
+      27,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Slovenia",
+       "Croatia"
+      ],
+      "color": "blue",
+      "at": 0.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "25 June 1991 · independence declared",
+     "pos": "top-left",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s091",
+   "cue": "The wars that follow",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      11,
+      39
+     ],
+     [
+      27,
+      48.5
+     ]
+    ],
+    "viewTo": [
+     [
+      13,
+      40
+     ],
+     [
+      25,
+      47.5
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "The Yugoslav wars",
+     "pos": "bottom-left",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s092",
+   "cue": "By 1992 only",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      11,
+      39
+     ],
+     [
+      27,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Serbia",
+       "Montenegro"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "\"Yugoslavia\" 1992–2003",
+      "lon": 20.8,
+      "lat": 44.0,
+      "cue": "They keep the name"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#7a4fa3",
+     "sash": "#e9e6dc",
+     "x": 88,
+     "scale": 0.6,
+     "flip": true,
+     "mood": "neutral",
+     "say": "Still me.",
+     "sayCue": "They keep the name"
+    }
+   ]
+  },
+  {
+   "id": "s093",
+   "cue": "So for eleven more years",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      11,
+      39
+     ],
+     [
+      27,
+      48.5
+     ]
+    ],
+    "viewTo": [
+     [
+      14,
+      40.5
+     ],
+     [
+      26,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Serbia",
+       "Montenegro"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A name on a smaller country",
+     "pos": "top-left",
+     "highlight": "smaller",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s094",
+   "cue": "On February fourth, 2003",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      14,
+      40.5
+     ],
+     [
+      26,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Serbia",
+       "Montenegro"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Belgrade",
+      "lon": 20.46,
+      "lat": 44.82,
+      "at": 0.3
+     }
+    ]
+   },
+   "cast": [
+    {
+     "color": "#7a4fa3",
+     "sash": "#e9e6dc",
+     "x": 88,
+     "scale": 0.6,
+     "flip": true,
+     "mood": "shock",
+     "outCue": "votes to drop it"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Belgrade · 4 February 2003",
+     "pos": "top-left",
+     "at": 0.4
+    },
+    {
+     "kind": "headline",
+     "text": "The name is dropped",
+     "pos": "bottom-left",
+     "highlight": "dropped",
+     "cue": "votes to drop it"
+    }
+   ]
+  },
+  {
+   "id": "s095",
+   "cue": "The new state is called",
+   "type": "map",
+   "map": {
+    "basemap": "1994",
+    "view": [
+     [
+      14,
+      40.5
+     ],
+     [
+      26,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Serbia",
+       "Montenegro"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Serbia and Montenegro",
+      "lon": 20.6,
+      "lat": 44.0,
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s096",
+   "cue": "In 2006",
+   "type": "map",
+   "map": {
+    "basemap": "2010",
+    "view": [
+     [
+      14,
+      40.5
+     ],
+     [
+      26,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Serbia"
+      ],
+      "color": "yellow"
+     },
+     {
+      "names": [
+       "Montenegro"
+      ],
+      "color": "red",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "label": "Podgorica",
+      "lon": 19.26,
+      "lat": 42.44,
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "21 May 2006 · referendum",
+     "pos": "top-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s097",
+   "cue": "The threshold",
+   "type": "stat",
+   "value": 55.5,
+   "suffix": "%",
+   "label": "needed: 55%",
+   "map": {
+    "basemap": "2010",
+    "view": [
+     [
+      14,
+      40.5
+     ],
+     [
+      26,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Montenegro"
+      ],
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s098",
+   "cue": "Six republics are now",
+   "type": "map",
+   "map": {
+    "basemap": "2010",
+    "view": [
+     [
+      11,
+      39
+     ],
+     [
+      27,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Slovenia"
+      ],
+      "color": "green"
+     },
+     {
+      "names": [
+       "Croatia"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Bosnia and Herzegovina"
+      ],
+      "color": "yellow"
+     },
+     {
+      "names": [
+       "Serbia"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Montenegro"
+      ],
+      "color": "white"
+     },
+     {
+      "names": [
+       "Macedonia"
+      ],
+      "color": "#7a4fa3"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "6 or 7 countries",
+     "pos": "top-left",
+     "highlight": "6 or 7",
+     "at": 0.4
+    },
+    {
+     "kind": "caption",
+     "text": "Kosovo: recognised by some, not all",
+     "pos": "bottom-left",
+     "cue": "depending"
+    }
+   ]
+  },
+  {
+   "id": "s099",
+   "cue": "So count them",
+   "type": "timeline",
+   "events": [
+    {
+     "year": "1",
+     "label": "empire fell apart",
+     "cue": "One empire"
+    },
+    {
+     "year": "1",
+     "label": "city annexed",
+     "cue": "One city"
+    },
+    {
+     "year": "6",
+     "label": "ended with a vote",
+     "cue": "And six"
+    }
+   ],
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s100",
+   "cue": "Not always a free vote",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#e9e6dc",
+     "sash": "#f2c230",
+     "x": 28,
+     "pose": "shrug",
+     "mood": "neutral"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Not always a free vote",
+     "pos": "right",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "Often it confirmed the facts",
+     "pos": "right",
+     "cue": "Often the vote"
+    }
+   ]
+  },
+  {
+   "id": "s101",
+   "cue": "But the last act",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#e9e6dc",
+     "sash": "#f2c230",
+     "x": 28,
+     "prop": "paper",
+     "mood": "happy"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Paper, not gunfire",
+     "pos": "right",
+     "highlight": "Paper",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s102",
+   "cue": "Borders feel permanent",
+   "type": "map",
+   "map": {
+    "basemap": "1914",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Austro-Hungarian Empire"
+      ],
+      "color": "yellow"
+     },
+     {
+      "names": [
+       "Ottoman Empire"
+      ],
+      "color": "green"
+     },
+     {
+      "names": [
+       "Russian Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "German Empire"
+      ],
+      "color": "blue"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1914",
+     "pos": "top-left",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s103",
+   "cue": "They are not",
+   "type": "map",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "USSR"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Yugoslavia",
+       "Czechoslovakia"
+      ],
+      "color": "yellow"
+     },
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "green"
+     },
+     {
+      "names": [
+       "West Germany"
+      ],
+      "color": "blue"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1960",
+     "pos": "top-left",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s104",
+   "cue": "The map you grew up",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ],
+    "viewTo": [
+     [
+      -6,
+      37
+     ],
+     [
+      38,
+      59
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Today",
+     "pos": "top-left",
+     "at": 0.1
+    },
+    {
+     "kind": "headline",
+     "text": "One frame of a film",
+     "pos": "bottom-left",
+     "highlight": "One frame",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s105",
+   "cue": "So here is a question",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -6,
+      37
+     ],
+     [
+      38,
+      59
+     ]
+    ],
+    "viewTo": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#e9e6dc",
+     "sash": "#f2c230",
+     "x": 86,
+     "scale": 0.75,
+     "flip": true,
+     "pose": "shrug",
+     "mood": "neutral",
+     "at": 0.8
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Which name goes next?",
+     "pos": "top-left",
+     "highlight": "next?",
+     "cue": "Which name"
+    }
+   ]
+  },
+  {
+   "id": "s106",
+   "cue": "If you like history",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -12,
+      34
+     ],
+     [
+      45,
+      62
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "color": "#e9e6dc",
+     "sash": "#f2c230",
+     "x": 30,
+     "pose": "wave",
+     "mood": "happy",
+     "say": "Subscribe!"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "History, mapped.",
+     "pos": "right",
+     "highlight": "mapped.",
+     "at": 0.5
+    }
+   ]
+  }
+ ]
+}

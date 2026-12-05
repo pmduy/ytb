@@ -1,0 +1,90 @@
+[
+  {
+    "file": "assets/lewis.jpg",
+    "title": "File:Meriwether Lewis-Charles Willson Peale.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Meriwether_Lewis-Charles_Willson_Peale.jpg",
+    "author": "Charles Willson Peale",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "attributionRequired": false,
+    "creditLine": "Charles Willson Peale / Wikimedia Commons, Public domain",
+    "ai": false
+  },
+  {
+    "file": "assets/clark.jpg",
+    "title": "File:William Clark-Charles Willson Peale.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:William_Clark-Charles_Willson_Peale.jpg",
+    "author": "Charles Willson Peale",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "attributionRequired": false,
+    "creditLine": "Charles Willson Peale / Wikimedia Commons, Public domain",
+    "ai": false
+  },
+  {
+    "file": "assets/wilkinson.jpg",
+    "title": "File:James Wilkinson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Wilkinson.jpg",
+    "author": "Charles Willson Peale",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "attributionRequired": false,
+    "creditLine": "Charles Willson Peale / Wikimedia Commons, Public domain",
+    "ai": false
+  },
+  {
+    "file": "assets/columbia.jpg",
+    "title": "File:Lewis and clark-expedition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lewis_and_clark-expedition.jpg",
+    "author": "Charles Marion Russell",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "attributionRequired": false,
+    "creditLine": "Charles Marion Russell / Wikimedia Commons, Public domain",
+    "ai": false
+  },
+  {
+    "file": "assets/three-forks.jpg",
+    "title": "File:Lewis and Clark at Three Forks by Edgar S. Paxson, 1912.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_at_Three_Forks_by_Edgar_S._Paxson,_1912.jpg",
+    "author": "Edgar Samuel Paxson",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "attributionRequired": false,
+    "creditLine": "Edgar Samuel Paxson / Wikimedia Commons, Public domain",
+    "ai": false
+  },
+  {
+    "file": "assets/map-1814.jpg",
+    "title": "File:Map of Lewis and Clark's Track, Across the Western Portion of North America, published 1814.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Map_of_Lewis_and_Clark%27s_Track,_Across_the_Western_Portion_of_North_America,_published_1814.jpg",
+    "author": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "attributionRequired": false,
+    "creditLine": "Unknown / Wikimedia Commons, Public domain",
+    "ai": false
+  },
+  {
+    "file": "assets/mandan.jpg",
+    "title": "File:Mih-tutta-Hangkusch. Mandan Dorf. Village Mandan. A Mandan village LCCN2003654224.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mih-tutta-Hangkusch._Mandan_Dorf._Village_Mandan._A_Mandan_village_LCCN2003654224.jpg",
+    "author": "Popular Graphic Arts",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "attributionRequired": false,
+    "creditLine": "Popular Graphic Arts / Wikimedia Commons, Public domain",
+    "ai": false
+  },
+  {
+    "file": "assets/jefferson.jpg",
+    "title": "File:Thomas Jefferson by Rembrandt Peale, 1800.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_by_Rembrandt_Peale,_1800.jpg",
+    "author": "Rembrandt Peale",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "attributionRequired": false,
+    "creditLine": "Rembrandt Peale / Wikimedia Commons, Public domain",
+    "ai": false
+  }
+]

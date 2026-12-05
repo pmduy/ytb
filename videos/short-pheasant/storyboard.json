@@ -1,0 +1,2461 @@
+{
+ "title": "This Island Changes Country Every 6 Months",
+ "style": "short",
+ "width": 1080,
+ "height": 1920,
+ "thumbnail": {
+  "style": "short",
+  "map": {
+   "basemap": "modern",
+   "view": [
+    [
+     -3.2,
+     42.4
+    ],
+    [
+     -0.4,
+     44.4
+    ]
+   ],
+   "highlights": [
+    {
+     "names": [
+      "France"
+     ],
+     "color": "#1f5fbf"
+    },
+    {
+     "names": [
+      "Spain"
+     ],
+     "color": "#d32f2f"
+    }
+   ],
+   "flags": [
+    {
+     "lon": -1.25,
+     "lat": 43.75,
+     "flag": [
+      "#0055a4",
+      "#ffffff",
+      "#ef4135"
+     ],
+     "vertical": true,
+     "size": 3
+    },
+    {
+     "lon": -2.75,
+     "lat": 42.75,
+     "flag": [
+      "#c60b1e",
+      "#ffc400",
+      "#ffc400",
+      "#c60b1e"
+     ],
+     "size": 3
+    }
+   ]
+  },
+  "text": "6 MONTHS SPAIN\n6 MONTHS FRANCE",
+  "highlight": "6 MONTHS FRANCE",
+  "size": 125,
+  "textTop": 230,
+  "cast": [
+   {
+    "preset": "soldier",
+    "color": "#d32f2f",
+    "hat": "helmet",
+    "hatColor": "#555",
+    "x": 26,
+    "y": 97,
+    "scale": 0.85,
+    "glow": true,
+    "mood": "shock",
+    "pose": "up"
+   },
+   {
+    "preset": "soldier",
+    "color": "#1f5fbf",
+    "hat": "cap",
+    "hatColor": "#1f5fbf",
+    "x": 76,
+    "y": 97,
+    "scale": 0.85,
+    "glow": true,
+    "mood": "angry",
+    "flip": true
+   }
+  ],
+  "props": [
+   {
+    "kind": "ring",
+    "x": 51,
+    "y": 52,
+    "scale": 0.9
+   },
+   {
+    "kind": "arrow",
+    "x": 73,
+    "y": 62,
+    "size": 205
+   },
+   {
+    "kind": "text",
+    "x": 50,
+    "y": 70,
+    "text": "THIS ISLAND",
+    "size": 90,
+    "color": "#ffd23a"
+   }
+  ]
+ },
+ "music": [
+  {
+   "cue": "This island",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "February 1525",
+   "mood": "period",
+   "track": "Virtutes Instrumenti"
+  },
+  {
+   "cue": "France and Spain have been at war",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "Two centuries later",
+   "mood": "reflective",
+   "track": "Ascending the Vale"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "cue": "This island changes country",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -10,
+      35
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "viewTo": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "This island",
+      "lon": -1.766,
+      "lat": 43.343,
+      "at": 1.6
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "ring",
+     "x": 50,
+     "y": 50,
+     "scale": 0.7,
+     "at": 2.0
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Changes country\nevery 6 MONTHS",
+     "pos": "top",
+     "highlight": "6 MONTHS",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "cue": "From February to July",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ],
+    "flags": [
+     {
+      "lon": -1.766,
+      "lat": 43.343,
+      "flag": [
+       "#c60b1e",
+       "#ffc400",
+       "#ffc400",
+       "#c60b1e"
+      ],
+      "size": 2.2,
+      "at": 0.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "FEB – JUL: SPAIN",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "cue": "From August to January",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ],
+    "flags": [
+     {
+      "lon": -1.766,
+      "lat": 43.343,
+      "flag": [
+       "#0055a4",
+       "#ffffff",
+       "#ef4135"
+      ],
+      "vertical": true,
+      "size": 2.2,
+      "at": 0.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AUG – JAN: FRANCE",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "cue": "It is only about two hundred",
+   "type": "stat",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "value": 200,
+   "suffix": " m",
+   "label": "long · nobody lives there"
+  },
+  {
+   "id": "s05",
+   "cue": "So why do two countries",
+   "type": "card",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "Why take\n*turns?*",
+   "noCaptions": true
+  },
+  {
+   "id": "s06",
+   "cue": "The answer starts",
+   "type": "card",
+   "map": {
+    "basemap": "1530",
+    "view": [
+     [
+      -10,
+      35
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "500 years\n*ago…*",
+   "noCaptions": true
+  },
+  {
+   "id": "s07",
+   "cue": "February 1525",
+   "type": "map",
+   "map": {
+    "basemap": "1530",
+    "view": [
+     [
+      -6,
+      38
+     ],
+     [
+      14,
+      50
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     },
+     {
+      "names": [
+       "Milan"
+      ],
+      "color": "#ffc400",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pavia",
+      "lon": 9.16,
+      "lat": 45.18,
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Feb 1525",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "cue": "the King of France",
+   "type": "toon",
+   "map": {
+    "basemap": "1530",
+    "view": [
+     [
+      -6,
+      38
+     ],
+     [
+      14,
+      50
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Milan"
+      ],
+      "color": "#ffc400"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#1f5fbf",
+     "x": 32,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "label": "Francis I",
+     "mood": "shock"
+    },
+    {
+     "preset": "soldier",
+     "color": "#d32f2f",
+     "hat": "helmet",
+     "hatColor": "#555",
+     "x": 72,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "smug",
+     "prop": "rifle",
+     "flip": true,
+     "cue": "captured"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "CAPTURED",
+     "pos": "top",
+     "highlight": "CAPTURED",
+     "cue": "captured",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "cue": "To get out",
+   "type": "toon",
+   "map": {
+    "basemap": "1530",
+    "view": [
+     [
+      -10,
+      35
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "document",
+     "x": 64,
+     "y": 40,
+     "text": "TREATY",
+     "scale": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#1f5fbf",
+     "x": 26,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "sad",
+     "prop": "paper",
+     "label": "Francis I"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "cue": "and hands over his two eldest sons",
+   "type": "toon",
+   "map": {
+    "basemap": "1530",
+    "view": [
+     [
+      -10,
+      35
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#1f5fbf",
+     "x": 22,
+     "y": 60,
+     "scale": 0.65,
+     "glow": true,
+     "mood": "sad"
+    },
+    {
+     "preset": "civilian",
+     "color": "#5f8fd8",
+     "hat": "none",
+     "x": 50,
+     "y": 60,
+     "scale": 0.45,
+     "glow": true,
+     "mood": "shock"
+    },
+    {
+     "preset": "civilian",
+     "color": "#5f8fd8",
+     "hat": "none",
+     "x": 64,
+     "y": 60,
+     "scale": 0.42,
+     "glow": true,
+     "mood": "sad"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "2 sons\nas HOSTAGES",
+     "pos": "top",
+     "highlight": "HOSTAGES",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "cue": "In March 1526",
+   "type": "map",
+   "map": {
+    "basemap": "1530",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ],
+    "viewTo": [
+     [
+      -1.95,
+      43.2
+     ],
+     [
+      -1.55,
+      43.5
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Mar 1526",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "cue": "The king crosses north",
+   "type": "toon",
+   "map": {
+    "basemap": "1530",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#1f5fbf",
+     "x": 50,
+     "y": 50,
+     "scale": 0.55,
+     "glow": true,
+     "mood": "happy",
+     "exit": "right",
+     "outCue": "His two young"
+    },
+    {
+     "preset": "civilian",
+     "color": "#5f8fd8",
+     "hat": "none",
+     "x": 40,
+     "y": 66,
+     "scale": 0.4,
+     "glow": true,
+     "mood": "sad",
+     "enter": "right",
+     "cue": "His two young"
+    },
+    {
+     "preset": "civilian",
+     "color": "#5f8fd8",
+     "hat": "none",
+     "x": 56,
+     "y": 66,
+     "scale": 0.38,
+     "glow": true,
+     "mood": "sad",
+     "enter": "right",
+     "cue": "His two young"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "↑ FRANCE",
+     "pos": "top-left",
+     "cue": "north"
+    },
+    {
+     "kind": "yellow",
+     "text": "↓ SPAIN",
+     "pos": "top-right",
+     "cue": "south"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "cue": "They are not freed until 1530",
+   "type": "card",
+   "map": {
+    "basemap": "1530",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "Freed in\n*1530*",
+   "noCaptions": true
+  },
+  {
+   "id": "s14",
+   "cue": "In 1615, the same spot",
+   "type": "map",
+   "map": {
+    "basemap": "1600",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1615",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "cue": "Anne of Austria goes north",
+   "type": "toon",
+   "map": {
+    "basemap": "1600",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#d32f2f",
+     "hat": "crown",
+     "x": 30,
+     "y": 54,
+     "scale": 0.6,
+     "glow": true,
+     "label": "Anne",
+     "mood": "neutral"
+    },
+    {
+     "preset": "civilian",
+     "color": "#1f5fbf",
+     "hat": "crown",
+     "x": 70,
+     "y": 66,
+     "scale": 0.6,
+     "glow": true,
+     "label": "Elisabeth",
+     "mood": "neutral",
+     "flip": true,
+     "cue": "Elisabeth"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "↑ to marry the French king",
+     "pos": "top",
+     "cue": "north"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "cue": "Elisabeth of France goes south",
+   "type": "toon",
+   "map": {
+    "basemap": "1600",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#d32f2f",
+     "hat": "crown",
+     "x": 30,
+     "y": 50,
+     "scale": 0.55,
+     "glow": true,
+     "label": "Anne",
+     "mood": "happy"
+    },
+    {
+     "preset": "civilian",
+     "color": "#1f5fbf",
+     "hat": "crown",
+     "x": 70,
+     "y": 68,
+     "scale": 0.55,
+     "glow": true,
+     "label": "Elisabeth",
+     "mood": "happy",
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "↓ to marry Spain's future king",
+     "pos": "top-right"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "cue": "France and Spain have been at war",
+   "type": "map",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -10,
+      35
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       2,
+       46
+      ],
+      "to": [
+       -3,
+       41
+      ],
+      "color": "#f5f5f5",
+      "at": 0.5,
+      "dur": 0.8
+     },
+     {
+      "from": [
+       -3,
+       41
+      ],
+      "to": [
+       2,
+       46
+      ],
+      "color": "#f5f5f5",
+      "at": 1.0,
+      "dur": 0.8,
+      "bend": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "at war since 1635",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "cue": "In 1659, they need a place",
+   "type": "card",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "Where can\n*enemies* talk?",
+   "noCaptions": true
+  },
+  {
+   "id": "s19",
+   "cue": "They choose this island",
+   "type": "map",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ],
+    "viewTo": [
+     [
+      -1.95,
+      43.2
+     ],
+     [
+      -1.55,
+      43.5
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "This island.",
+     "pos": "top",
+     "highlight": "island.",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "cue": "Cardinal Mazarin for France",
+   "type": "toon",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#b3261e",
+     "hat": "beret",
+     "hatColor": "#b3261e",
+     "x": 28,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "label": "Mazarin",
+     "mood": "smug"
+    },
+    {
+     "preset": "civilian",
+     "color": "#2a2a2a",
+     "sash": "#ffc400",
+     "x": 72,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "label": "Luis de Haro",
+     "mood": "smug",
+     "flip": true,
+     "cue": "Luis de Haro"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "20+ meetings",
+     "pos": "top",
+     "highlight": "20+",
+     "cue": "more than twenty"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "cue": "A Spanish letter explains",
+   "type": "toon",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "props": [
+    {
+     "kind": "document",
+     "x": 50,
+     "y": 40,
+     "text": "31 JULY 1659",
+     "scale": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "preset": "pip",
+     "x": 24,
+     "y": 60,
+     "scale": 0.6,
+     "glow": true,
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "cue": "The cardinal will negotiate",
+   "type": "toon",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#b3261e",
+     "hat": "beret",
+     "hatColor": "#b3261e",
+     "x": 30,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "happy",
+     "prop": "flag",
+     "flagVertical": true,
+     "flag": [
+      "#0055a4",
+      "#ffffff",
+      "#ef4135"
+     ]
+    },
+    {
+     "preset": "civilian",
+     "color": "#2a2a2a",
+     "sash": "#ffc400",
+     "x": 70,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "happy",
+     "prop": "flag",
+     "flag": [
+      "#c60b1e",
+      "#ffc400",
+      "#ffc400",
+      "#c60b1e"
+     ],
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "French soil",
+     "pos": "top-left",
+     "cue": "French soil"
+    },
+    {
+     "kind": "yellow",
+     "text": "Spanish soil",
+     "pos": "top-right",
+     "cue": "Spanish soil"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "cue": "On November 7th, 1659",
+   "type": "card",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "Treaty of\nthe *Pyrenees*",
+   "noCaptions": true,
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 50,
+     "y": 72,
+     "text": "NOV",
+     "text2": "7"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "cue": "The young Louis the Fourteenth",
+   "type": "toon",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -10,
+      35
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#1f5fbf",
+     "x": 30,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "label": "Louis XIV",
+     "mood": "happy"
+    },
+    {
+     "preset": "civilian",
+     "color": "#e88aa6",
+     "hat": "crown",
+     "x": 70,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "label": "Maria Theresa",
+     "mood": "happy",
+     "flip": true,
+     "cue": "Maria Theresa"
+    }
+   ],
+   "props": [
+    {
+     "kind": "crown",
+     "x": 50,
+     "y": 30,
+     "scale": 0.8,
+     "cue": "marry"
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "cue": "In June 1660, the two kings",
+   "type": "toon",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#1f5fbf",
+     "x": 30,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "label": "Louis XIV",
+     "mood": "neutral"
+    },
+    {
+     "preset": "king",
+     "color": "#d32f2f",
+     "x": 70,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "label": "Philip IV",
+     "mood": "neutral",
+     "flip": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "June 1660",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "cue": "Three days later",
+   "type": "map",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Saint-Jean-de-Luz",
+      "lon": -1.663,
+      "lat": 43.388,
+      "at": 0.4
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#1f5fbf",
+     "x": 30,
+     "y": 60,
+     "scale": 0.55,
+     "glow": true,
+     "mood": "happy"
+    },
+    {
+     "preset": "civilian",
+     "color": "#e88aa6",
+     "hat": "crown",
+     "x": 46,
+     "y": 60,
+     "scale": 0.55,
+     "glow": true,
+     "mood": "happy"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "WEDDING",
+     "pos": "top",
+     "highlight": "WEDDING",
+     "cue": "marries",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "cue": "The pavilion for that meeting",
+   "type": "toon",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#3a3a3a",
+     "prop": "paper",
+     "x": 50,
+     "y": 60,
+     "scale": 0.75,
+     "glow": true,
+     "label": "Velázquez",
+     "mood": "happy"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "court painter",
+     "pos": "top",
+     "cue": "court painter"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "cue": "He fell ill",
+   "type": "map",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -10,
+      35
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Madrid",
+      "lon": -3.7,
+      "lat": 40.42,
+      "at": 0.3
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#3a3a3a",
+     "prop": "paper",
+     "x": 70,
+     "y": 60,
+     "scale": 0.6,
+     "glow": true,
+     "mood": "sad",
+     "exit": "vanish",
+     "outCue": "died"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Aug 1660",
+     "pos": "top-left"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "cue": "Two centuries later",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Bayonne",
+      "lon": -1.475,
+      "lat": 43.493,
+      "at": 0.4
+     },
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Treaty of Bayonne 1856",
+     "pos": "top-left",
+     "cue": "Treaty"
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "cue": "says the island belongs, undivided",
+   "type": "card",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "It belongs to\n*BOTH*",
+   "noCaptions": true
+  },
+  {
+   "id": "s31",
+   "cue": "Not half each",
+   "type": "card",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "text": "Not half each.\n*All of it, to both.*",
+   "noCaptions": true
+  },
+  {
+   "id": "s32",
+   "cue": "And in 1901",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ],
+    "flags": [
+     {
+      "lon": -1.8,
+      "lat": 43.25,
+      "flag": [
+       "#c60b1e",
+       "#ffc400",
+       "#ffc400",
+       "#c60b1e"
+      ],
+      "size": 1.8,
+      "at": 0.4
+     },
+     {
+      "lon": -1.7,
+      "lat": 43.45,
+      "flag": [
+       "#0055a4",
+       "#ffffff",
+       "#ef4135"
+      ],
+      "vertical": true,
+      "size": 1.8,
+      "at": 0.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "1901:\n6 months each",
+     "pos": "top",
+     "highlight": "6 months each",
+     "cue": "six months"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "cue": "Today, a naval commander",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "sailor",
+     "color": "#7a1f1f",
+     "x": 28,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "smug",
+     "label": "San Sebastián"
+    },
+    {
+     "preset": "sailor",
+     "color": "#1f3f7a",
+     "x": 72,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "smug",
+     "flip": true,
+     "label": "French Navy"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "\"VICEROYS\"",
+     "pos": "top",
+     "highlight": "VICEROYS",
+     "cue": "viceroys"
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "cue": "At each switch",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "sailor",
+     "color": "#7a1f1f",
+     "x": 24,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "sad",
+     "prop": "flag",
+     "flag": [
+      "#c60b1e",
+      "#ffc400",
+      "#ffc400",
+      "#c60b1e"
+     ],
+     "outCue": "comes down",
+     "exit": "left"
+    },
+    {
+     "preset": "sailor",
+     "color": "#1f3f7a",
+     "x": 72,
+     "y": 60,
+     "scale": 0.7,
+     "glow": true,
+     "mood": "happy",
+     "prop": "flag",
+     "flagVertical": true,
+     "flag": [
+      "#0055a4",
+      "#ffffff",
+      "#ef4135"
+     ],
+     "flip": true,
+     "cue": "The other goes up",
+     "enter": "up"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "cue": "The island is closed",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ],
+    "viewTo": [
+     [
+      -1.95,
+      43.2
+     ],
+     [
+      -1.55,
+      43.5
+     ]
+    ]
+   },
+   "props": [
+    {
+     "kind": "x",
+     "x": 50,
+     "y": 48,
+     "cue": "closed",
+     "scale": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "closed to the public",
+     "pos": "top",
+     "cue": "closed"
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "cue": "A king was swapped",
+   "type": "toon",
+   "map": {
+    "basemap": "1530",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "king",
+     "color": "#1f5fbf",
+     "x": 30,
+     "y": 60,
+     "scale": 0.6,
+     "glow": true,
+     "mood": "sad"
+    },
+    {
+     "preset": "civilian",
+     "color": "#5f8fd8",
+     "hat": "none",
+     "x": 56,
+     "y": 60,
+     "scale": 0.42,
+     "glow": true,
+     "mood": "sad"
+    },
+    {
+     "preset": "civilian",
+     "color": "#5f8fd8",
+     "hat": "none",
+     "x": 68,
+     "y": 60,
+     "scale": 0.4,
+     "glow": true,
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "cue": "Two empires made peace",
+   "type": "toon",
+   "map": {
+    "basemap": "1650",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#b3261e",
+     "hat": "beret",
+     "hatColor": "#b3261e",
+     "x": 28,
+     "y": 60,
+     "scale": 0.6,
+     "glow": true,
+     "mood": "happy"
+    },
+    {
+     "preset": "civilian",
+     "color": "#2a2a2a",
+     "sash": "#ffc400",
+     "x": 72,
+     "y": 60,
+     "scale": 0.6,
+     "glow": true,
+     "mood": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "kind": "document",
+     "x": 50,
+     "y": 40,
+     "text": "PEACE",
+     "scale": 1.1
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "cue": "And two countries still share it",
+   "type": "map",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -2.35,
+      42.95
+     ],
+     [
+      -1.2,
+      43.75
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343
+     }
+    ],
+    "flags": [
+     {
+      "lon": -1.8,
+      "lat": 43.25,
+      "flag": [
+       "#c60b1e",
+       "#ffc400",
+       "#ffc400",
+       "#c60b1e"
+      ],
+      "size": 1.8
+     },
+     {
+      "lon": -1.7,
+      "lat": 43.45,
+      "flag": [
+       "#0055a4",
+       "#ffffff",
+       "#ef4135"
+      ],
+      "vertical": true,
+      "size": 1.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "6 months\nEACH.",
+     "pos": "top",
+     "highlight": "EACH.",
+     "cue": "Six months",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "cue": "Subscribe for more",
+   "type": "toon",
+   "map": {
+    "basemap": "modern",
+    "view": [
+     [
+      -10,
+      35
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "#1f5fbf"
+     },
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "#d32f2f"
+     }
+    ]
+   },
+   "cast": [
+    {
+     "preset": "pip",
+     "x": 50,
+     "y": 60,
+     "scale": 0.8,
+     "glow": true,
+     "pose": "wave",
+     "mood": "happy",
+     "say": "Subscribe!"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Weird borders:\nwhat's next?",
+     "pos": "top",
+     "highlight": "next?",
+     "cue": "Should we",
+     "size": 105
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8120 @@
+{
+ "title": "Rome Didn't Fall. Half of It Did.",
+ "intro": "inserts/channel-intro/out/channel-intro.mp4",
+ "thumbnail": {
+  "map": {
+   "basemap": "400",
+   "view": [
+    [
+     -12,
+     26
+    ],
+    [
+     46,
+     54
+    ]
+   ],
+   "highlights": [
+    {
+     "names": [
+      "Western Roman Empire"
+     ],
+     "color": "red"
+    },
+    {
+     "names": [
+      "Eastern Roman Empire"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  "text": "Only half fell",
+  "highlight": "half",
+  "size": 200,
+  "stamp": "476",
+  "stampAt": [
+   27,
+   30
+  ]
+ },
+ "music": [
+  {
+   "cue": "Ravenna",
+   "mood": "intrigue",
+   "track": "Tempting Secrets"
+  },
+  {
+   "cue": "People have been arguing",
+   "mood": "period",
+   "track": "Virtutes Instrumenti"
+  },
+  {
+   "cue": "So let us use a simple test",
+   "mood": "neutral",
+   "track": "Deliberate Thought"
+  },
+  {
+   "cue": "Start with Rome at its height",
+   "mood": "epic",
+   "track": "Lost Frontier"
+  },
+  {
+   "cue": "But even at its peak",
+   "mood": "dark",
+   "track": "Long Note Two"
+  },
+  {
+   "cue": "It survives",
+   "mood": "period",
+   "track": "Virtutes Instrumenti"
+  },
+  {
+   "cue": "In 395, the emperor Theodosius",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "And the storm is already moving",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "On August ninth, 378",
+   "mood": "war",
+   "track": "Stormfront"
+  },
+  {
+   "cue": "Here is the first clue",
+   "mood": "neutral",
+   "track": "Deliberate Thought"
+  },
+  {
+   "cue": "Around the turn of the year 407",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "The actual damage was limited",
+   "mood": "sad",
+   "track": "Wounded"
+  },
+  {
+   "cue": "But the real blow",
+   "mood": "tension",
+   "track": "Stormfront"
+  },
+  {
+   "cue": "And this is where the clue",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "Meanwhile, the Huns had arrived",
+   "mood": "war",
+   "track": "Prelude and Action"
+  },
+  {
+   "cue": "Attila could not get in",
+   "mood": "intrigue",
+   "track": "Tempting Secrets"
+  },
+  {
+   "cue": "So Attila turned west",
+   "mood": "war",
+   "track": "Stormfront"
+  },
+  {
+   "cue": "The West had survived the Huns",
+   "mood": "dark",
+   "track": "Long Note Two"
+  },
+  {
+   "cue": "Off Cape Bon",
+   "mood": "sad",
+   "track": "Wounded"
+  },
+  {
+   "cue": "So run the test again",
+   "mood": "reflective",
+   "track": "Ascending the Vale"
+  },
+  {
+   "cue": "That does not mean",
+   "mood": "neutral",
+   "track": "Deliberate Thought"
+  },
+  {
+   "cue": "And what did falling actually look like",
+   "mood": "sad",
+   "track": "Wounded"
+  },
+  {
+   "cue": "And the other half",
+   "mood": "epic",
+   "track": "Lost Frontier"
+  },
+  {
+   "cue": "So when someone asks you",
+   "mood": "reflective",
+   "track": "Ascending the Vale"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s001",
+   "cue": "Ravenna",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "viewTo": [
+     [
+      9,
+      41
+     ],
+     [
+      16.5,
+      46.5
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Ravenna",
+      "lon": 12.2,
+      "lat": 44.42,
+      "at": 0.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Ravenna · September 476",
+     "pos": "top-right",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s002",
+   "cue": "A teenage boy",
+   "type": "photo",
+   "image": "assets/romulus-coin.jpg",
+   "side": "left",
+   "color": true,
+   "credit": "American Numismatic Society, CC0",
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Gold coin of Romulus Augustulus",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "A teenage emperor",
+     "highlight": "teenage",
+     "pos": "right",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s003",
+   "cue": "A general named Odoacer",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Ravenna",
+      "lon": 12.2,
+      "lat": 44.42
+     },
+     {
+      "label": "Naples",
+      "lon": 14.27,
+      "lat": 40.85,
+      "cue": "near Naples"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       12.2,
+       44.42
+      ],
+      "to": [
+       14.27,
+       40.85
+      ],
+      "color": "white",
+      "dur": 1.6,
+      "cue": "sends him",
+      "bend": 0.15
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Odoacer takes the crown",
+     "pos": "top-right",
+     "cue": "takes his crown"
+    }
+   ]
+  },
+  {
+   "id": "s004",
+   "cue": "This is the moment",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "\"The fall of Rome\"",
+     "highlight": "fall of Rome",
+     "pos": "bottom-left",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s005",
+   "cue": "But here is the strange part",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "cue": "another Roman emperor"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01,
+      "cue": "Constantinople"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1,400 km to the east",
+     "pos": "top-right",
+     "cue": "fourteen hundred"
+    }
+   ]
+  },
+  {
+   "id": "s006",
+   "cue": "He collected Roman taxes",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      17,
+      24
+     ],
+     [
+      46,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Roman taxes",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "Roman armies",
+     "pos": "top-right",
+     "cue": "He commanded"
+    },
+    {
+     "kind": "caption",
+     "text": "Roman law",
+     "pos": "top-right",
+     "cue": "He enforced"
+    }
+   ]
+  },
+  {
+   "id": "s007",
+   "cue": "And his empire would last",
+   "type": "stat",
+   "value": 977,
+   "suffix": " YEARS",
+   "label": "more for the Eastern Roman Empire",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s008",
+   "cue": "So Rome did not fall",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Rome didn't fall. Half of it did.",
+     "highlight": "Half of it did",
+     "pos": "bottom-left",
+     "at": 0.3,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "id": "s009",
+   "cue": "And that changes the question",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Not: why did Rome fall?",
+     "pos": "top-right",
+     "cue": "The real question is not"
+    }
+   ]
+  },
+  {
+   "id": "s009b",
+   "cue": "It is why one",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45,
+      "at": 0
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Why did one half collapse…",
+     "pos": "bottom-left",
+     "cue": "It is why"
+    },
+    {
+     "kind": "yellow",
+     "text": "…and the other survive?",
+     "pos": "bottom-left",
+     "cue": "while the other half"
+    }
+   ]
+  },
+  {
+   "id": "s010",
+   "cue": "The answer is on the map",
+   "type": "chapter",
+   "number": "Chapter one",
+   "title": "210 reasons"
+  },
+  {
+   "id": "s011",
+   "cue": "People have been arguing",
+   "type": "portrait",
+   "image": "assets/gibbon.jpg",
+   "name": "Edward Gibbon",
+   "role": "Historian, 1737–1794",
+   "side": "right",
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1776: The Decline and Fall of the Roman Empire",
+     "pos": "left",
+     "cue": "In 1776",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "id": "s011b",
+   "cue": "He blamed, among other",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45,
+      "at": 0
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Blamed, among other things, Christianity",
+     "pos": "left",
+     "cue": "He blamed",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "id": "s012",
+   "cue": "Two hundred years later",
+   "type": "stat",
+   "value": 210,
+   "suffix": " REASONS",
+   "label": "Alexander Demandt's list, 1984"
+  },
+  {
+   "id": "s012b",
+   "cue": "He counted two hundred",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45,
+      "at": 0
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s013",
+   "cue": "Decadence",
+   "type": "chapter",
+   "number": "Decadence · Lead pipes · Christianity · Taxes · Luxury…",
+   "title": "When everyone has an answer, nobody has one"
+  },
+  {
+   "id": "s013c",
+   "cue": "And that is exactly",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45,
+      "at": 0
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s014",
+   "cue": "So let us use a simple test",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A simple test",
+     "highlight": "test",
+     "pos": "bottom-left",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s015",
+   "cue": "It must explain why the West",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "cue": "why the East"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "1. Why the West collapsed",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "yellow",
+     "text": "2. Why the East did not",
+     "pos": "top-right",
+     "cue": "why the East"
+    }
+   ]
+  },
+  {
+   "id": "s016",
+   "cue": "The East had the same religion",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Same religion · same government · same taxes",
+     "pos": "bottom-left",
+     "at": 0.4,
+     "size": 38
+    }
+   ]
+  },
+  {
+   "id": "s016b",
+   "cue": "The same luxury, the",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45,
+      "at": 0
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s017",
+   "cue": "If a cause hit both halves",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "id": "s017b",
+   "cue": "Keep that test in",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45,
+      "at": 0
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "It throws out most of the list",
+     "highlight": "most of the list",
+     "pos": "bottom-left",
+     "cue": "It will throw",
+     "size": 74
+    }
+   ]
+  },
+  {
+   "id": "s018",
+   "cue": "Start with Rome at its height",
+   "type": "chapter",
+   "number": "Chapter two",
+   "title": "The first cracks"
+  },
+  {
+   "id": "s019",
+   "cue": "Around the year 200",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -14,
+      22
+     ],
+     [
+      48,
+      58
+     ]
+    ],
+    "viewTo": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Around AD 200",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s020",
+   "cue": "From Britain to Egypt",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Britain",
+      "lon": -2,
+      "lat": 53,
+      "at": 0.1
+     },
+     {
+      "text": "Egypt",
+      "lon": 30.5,
+      "lat": 26.5,
+      "cue": "to Egypt"
+     },
+     {
+      "text": "Spain",
+      "lon": -4,
+      "lat": 40,
+      "cue": "From Spain"
+     },
+     {
+      "text": "Syria",
+      "lon": 38,
+      "lat": 35,
+      "cue": "to Syria"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s021",
+   "cue": "Tens of millions of people",
+   "type": "stat",
+   "value": 60,
+   "suffix": "–75 MILLION",
+   "label": "people under one government (estimates)",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s022",
+   "cue": "The Mediterranean is a Roman lake",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A Roman lake",
+     "highlight": "Roman lake",
+     "pos": "bottom-left",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s023",
+   "cue": "But even at its peak",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      17,
+      24
+     ],
+     [
+      46,
+      47
+     ]
+    ],
+    "viewTo": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       44,
+       33
+      ],
+      "to": [
+       14,
+       42
+      ],
+      "color": "red",
+      "dur": 2.4,
+      "cue": "a terrible plague",
+      "bend": -0.12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 165",
+     "pos": "top-right",
+     "cue": "In the year 165"
+    }
+   ]
+  },
+  {
+   "id": "s023b",
+   "cue": "Historians call it the",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       44,
+       33
+      ],
+      "to": [
+       14,
+       42
+      ],
+      "color": "red",
+      "dur": 0.01,
+      "bend": -0.12,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The Antonine Plague",
+     "highlight": "Plague",
+     "pos": "bottom-left",
+     "cue": "Antonine Plague"
+    },
+    {
+     "kind": "caption",
+     "text": "Probably smallpox · about 15 years",
+     "pos": "top-right",
+     "cue": "probably smallpox"
+    }
+   ]
+  },
+  {
+   "id": "s023c",
+   "cue": "It spreads for about",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       44,
+       33
+      ],
+      "to": [
+       14,
+       42
+      ],
+      "color": "red",
+      "dur": 0.01,
+      "bend": -0.12,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -4.07,
+      27.89
+     ],
+     [
+      39.08,
+      52.11
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s024",
+   "cue": "Then, in the third century",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "id": "s024b",
+   "cue": "Between 235 and 284",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 235–284",
+     "pos": "top-right",
+     "cue": "Between 235"
+    },
+    {
+     "kind": "headline",
+     "text": "Generals fight for the throne",
+     "highlight": "throne",
+     "pos": "bottom-left",
+     "cue": "generals fight",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s025",
+   "cue": "More than twenty emperors",
+   "type": "stat",
+   "value": 20,
+   "prefix": "",
+   "suffix": "+ EMPERORS",
+   "label": "in about fifty years · most murdered",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s026",
+   "cue": "Another plague arrives",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Around 250: another plague",
+     "pos": "top-right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s027",
+   "cue": "For a time the empire",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Gallic Empire",
+      "lon": 1,
+      "lat": 47,
+      "cue": "A breakaway state"
+     },
+     {
+      "text": "Palmyrene Empire",
+      "lon": 36.5,
+      "lat": 33,
+      "cue": "Another in the east"
+     },
+     {
+      "text": "Rome",
+      "lon": 16,
+      "lat": 42,
+      "cue": "what is left"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Palmyra",
+      "lon": 38.27,
+      "lat": 34.55,
+      "cue": "Palmyra"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Three pieces",
+     "highlight": "Three",
+     "pos": "bottom-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s027b",
+   "cue": "Another in the east",
+   "type": "map",
+   "map": {
+    "basemap": "200",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "Gallic Empire",
+      "lon": 1,
+      "lat": 47,
+      "at": 0
+     },
+     {
+      "text": "Palmyrene Empire",
+      "lon": 36.5,
+      "lat": 33,
+      "at": 0
+     },
+     {
+      "text": "Rome",
+      "lon": 16,
+      "lat": 42,
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Palmyra",
+      "lon": 38.27,
+      "lat": 34.55,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s028",
+   "cue": "It survives",
+   "type": "portrait",
+   "image": "assets/tetrarchs.jpg",
+   "name": "The Tetrarchs",
+   "role": "Porphyry statue, c. 300 · Venice",
+   "side": "right",
+   "color": true,
+   "credit": "Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0",
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Diocletian takes power · 284",
+     "pos": "left",
+     "cue": "takes power in 284"
+    }
+   ]
+  },
+  {
+   "id": "s029",
+   "cue": "Diocletian decides",
+   "type": "map",
+   "map": {
+    "basemap": "300",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Rome (Constantinus)"
+      ],
+      "color": "red",
+      "cue": "So in 293"
+     },
+     {
+      "names": [
+       "Rome (Maximian)"
+      ],
+      "color": "red",
+      "cue": "So in 293"
+     },
+     {
+      "names": [
+       "Rome (Galerius)"
+      ],
+      "color": "yellow",
+      "cue": "So in 293"
+     },
+     {
+      "names": [
+       "Rome (Diocletianus)"
+      ],
+      "color": "yellow",
+      "cue": "So in 293"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Too big for one ruler",
+     "highlight": "one ruler",
+     "pos": "bottom-left",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s029b",
+   "cue": "So in 293 he",
+   "type": "map",
+   "map": {
+    "basemap": "300",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Rome (Constantinus)"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Rome (Maximian)"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Rome (Galerius)"
+      ],
+      "color": "yellow",
+      "at": 0
+     },
+     {
+      "names": [
+       "Rome (Diocletianus)"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "293: four emperors",
+     "pos": "top-right",
+     "cue": "So in 293"
+    }
+   ]
+  },
+  {
+   "id": "s029c",
+   "cue": "Two senior emperors and",
+   "type": "map",
+   "map": {
+    "basemap": "300",
+    "view": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Rome (Constantinus)"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Rome (Maximian)"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Rome (Galerius)"
+      ],
+      "color": "yellow",
+      "at": 0
+     },
+     {
+      "names": [
+       "Rome (Diocletianus)"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -4.07,
+      27.89
+     ],
+     [
+      39.08,
+      52.11
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s030",
+   "cue": "He enlarges the army",
+   "type": "map",
+   "map": {
+    "basemap": "300",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Rome (Constantinus)",
+       "Rome (Maximian)"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Rome (Galerius)",
+       "Rome (Diocletianus)"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "A bigger army",
+     "pos": "top-right",
+     "at": 0.1
+    },
+    {
+     "kind": "caption",
+     "text": "New taxes on land and people",
+     "pos": "top-right",
+     "cue": "He builds new taxes"
+    }
+   ]
+  },
+  {
+   "id": "s030b",
+   "cue": "He even tries to",
+   "type": "map",
+   "map": {
+    "basemap": "300",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Rome (Constantinus)",
+       "Rome (Maximian)"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Rome (Galerius)",
+       "Rome (Diocletianus)"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "301: prices fixed by law",
+     "pos": "bottom-left",
+     "cue": "fix the price"
+    }
+   ]
+  },
+  {
+   "id": "s031",
+   "cue": "Then comes Constantine",
+   "type": "portrait",
+   "image": "assets/constantine.jpg",
+   "name": "Constantine",
+   "role": "Emperor 306–337",
+   "side": "left",
+   "color": true,
+   "overlays": []
+  },
+  {
+   "id": "s031b",
+   "cue": "The money, the people",
+   "type": "map",
+   "map": {
+    "basemap": "300",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Rome (Constantinus)",
+       "Rome (Maximian)"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Rome (Galerius)",
+       "Rome (Diocletianus)"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Money, people, danger: moving east",
+     "pos": "right",
+     "cue": "The money",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "id": "s032",
+   "cue": "So he builds a second capital",
+   "type": "map",
+   "map": {
+    "basemap": "300",
+    "view": [
+     [
+      25.5,
+      38.8
+     ],
+     [
+      32.5,
+      43
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Byzantium",
+      "lon": 28.98,
+      "lat": 41.01,
+      "at": 0.3
+     }
+    ],
+    "labels": [
+     {
+      "text": "Europe",
+      "lon": 27,
+      "lat": 42.3,
+      "cue": "between Europe"
+     },
+     {
+      "text": "Asia",
+      "lon": 31,
+      "lat": 40,
+      "cue": "and Asia"
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "id": "s032b",
+   "cue": "On May eleventh, 330",
+   "type": "map",
+   "map": {
+    "basemap": "300",
+    "view": [
+     [
+      25.5,
+      38.8
+     ],
+     [
+      32.5,
+      43
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Byzantium",
+      "lon": 28.98,
+      "lat": 41.01,
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "Europe",
+      "lon": 27,
+      "lat": 42.3,
+      "at": 0
+     },
+     {
+      "text": "Asia",
+      "lon": 31,
+      "lat": 40,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      25.95,
+      39.07
+     ],
+     [
+      32.05,
+      42.73
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "May 11, 330",
+     "pos": "top-right",
+     "cue": "On May eleventh"
+    },
+    {
+     "kind": "headline",
+     "text": "Constantinople",
+     "highlight": "Constantinople",
+     "pos": "bottom-left",
+     "cue": "Constantinople is inaugurated"
+    }
+   ]
+  },
+  {
+   "id": "s033",
+   "cue": "Remember that choice",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      22,
+      37
+     ],
+     [
+      36,
+      46
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ],
+    "labels": [
+     {
+      "text": "Black Sea",
+      "lon": 33,
+      "lat": 43.3,
+      "cue": "the Black Sea"
+     },
+     {
+      "text": "Mediterranean",
+      "lon": 26,
+      "lat": 38.2,
+      "cue": "between the Mediterranean"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "It will decide everything",
+     "highlight": "everything",
+     "pos": "bottom-left",
+     "cue": "It will decide"
+    }
+   ]
+  },
+  {
+   "id": "s034",
+   "cue": "In 395, the emperor Theodosius",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "cue": "Honorius rules"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "cue": "Arcadius rules"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01,
+      "cue": "Arcadius rules"
+     },
+     {
+      "label": "Milan",
+      "lon": 9.19,
+      "lat": 45.46,
+      "cue": "Honorius rules"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 395",
+     "pos": "top-right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s034b",
+   "cue": "Arcadius rules the East",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01,
+      "at": 0
+     },
+     {
+      "label": "Milan",
+      "lon": 9.19,
+      "lat": 45.46,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "East: Arcadius",
+     "pos": "bottom-left",
+     "cue": "Arcadius rules"
+    },
+    {
+     "kind": "yellow",
+     "text": "West: Honorius",
+     "pos": "bottom-left",
+     "cue": "Honorius rules"
+    }
+   ]
+  },
+  {
+   "id": "s035",
+   "cue": "On paper, it is still",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "One empire, two emperors",
+     "highlight": "two emperors",
+     "pos": "bottom-left",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s035b",
+   "cue": "In practice, the two",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45,
+      "at": 0
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Facing the storm alone",
+     "pos": "top-right",
+     "cue": "on their own"
+    }
+   ]
+  },
+  {
+   "id": "s036",
+   "cue": "And the storm is already moving",
+   "type": "chapter",
+   "number": "Chapter three",
+   "title": "The storm"
+  },
+  {
+   "id": "s037",
+   "cue": "Far out on the steppes",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      14,
+      38
+     ],
+     [
+      62,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white",
+      "at": 0.4
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       50,
+       49
+      ],
+      "to": [
+       34,
+       47.5
+      ],
+      "color": "white",
+      "dur": 2,
+      "cue": "pushing west"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The Huns",
+     "highlight": "Huns",
+     "pos": "bottom-left",
+     "cue": "called the Huns"
+    }
+   ]
+  },
+  {
+   "id": "s038",
+   "cue": "In front of them",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      14,
+      38
+     ],
+     [
+      62,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       33,
+       47.5
+      ],
+      "to": [
+       27,
+       45.2
+      ],
+      "color": "green",
+      "dur": 1.4,
+      "cue": "the Goths"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Goths",
+      "lon": 30,
+      "lat": 47,
+      "cue": "the Goths"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Others flee before them",
+     "pos": "top-right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s039",
+   "cue": "In 376",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        29.5,
+        46.5
+       ],
+       [
+        27.26,
+        44.12
+       ]
+      ],
+      "color": "green",
+      "at": 0.3,
+      "dur": 2
+     }
+    ],
+    "labels": [
+     {
+      "text": "Danube",
+      "lon": 25,
+      "lat": 44.9,
+      "at": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 376",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "yellow",
+     "text": "Tens of thousands of Goths",
+     "pos": "bottom-left",
+     "cue": "tens of thousands"
+    },
+    {
+     "kind": "headline",
+     "text": "They ask to be let in",
+     "highlight": "let in",
+     "pos": "bottom-left",
+     "cue": "ask to be let in"
+    }
+   ]
+  },
+  {
+   "id": "s040",
+   "cue": "The Romans agree",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        29.5,
+        46.5
+       ],
+       [
+        27.26,
+        44.12
+       ]
+      ],
+      "color": "green",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "labels": [
+     {
+      "text": "Goths",
+      "lon": 27.3,
+      "lat": 43.3
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "id": "s040b",
+   "cue": "Roman officials exploit the",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        29.5,
+        46.5
+       ],
+       [
+        27.26,
+        44.12
+       ]
+      ],
+      "color": "green",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "labels": [
+     {
+      "text": "Goths",
+      "lon": 27.3,
+      "lat": 43.3,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      16.23,
+      37.75
+     ],
+     [
+      32.77,
+      47.75
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Roman officials exploit them",
+     "pos": "top-right",
+     "cue": "Roman officials"
+    },
+    {
+     "kind": "headline",
+     "text": "The Goths revolt",
+     "highlight": "revolt",
+     "pos": "bottom-left",
+     "cue": "in revolt"
+    }
+   ]
+  },
+  {
+   "id": "s041",
+   "cue": "On August ninth, 378",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        29.5,
+        46.5
+       ],
+       [
+        27.26,
+        44.12
+       ],
+       [
+        26.56,
+        41.68
+       ]
+      ],
+      "color": "green",
+      "at": 0.3,
+      "dur": 2
+     }
+    ],
+    "pins": [
+     {
+      "label": "Adrianople",
+      "lon": 26.56,
+      "lat": 41.68,
+      "cue": "Adrianople"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "August 9, 378",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s042",
+   "cue": "It is destroyed",
+   "type": "photo",
+   "image": "assets/valens-coin.jpg",
+   "side": "left",
+   "color": true,
+   "credit": "The Metropolitan Museum of Art, CC0",
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Emperor Valens is killed",
+     "highlight": "killed",
+     "pos": "right",
+     "cue": "The emperor Valens"
+    },
+    {
+     "kind": "caption",
+     "text": "Gold coin of Valens",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s043",
+   "cue": "Some historians think",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        29.5,
+        46.5
+       ],
+       [
+        27.26,
+        44.12
+       ],
+       [
+        26.56,
+        41.68
+       ]
+      ],
+      "color": "green",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Adrianople",
+      "lon": 26.56,
+      "lat": 41.68
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Perhaps exaggerated",
+     "pos": "top-right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s043b",
+   "cue": "But it showed something",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        29.5,
+        46.5
+       ],
+       [
+        27.26,
+        44.12
+       ],
+       [
+        26.56,
+        41.68
+       ]
+      ],
+      "color": "green",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Adrianople",
+      "lon": 26.56,
+      "lat": 41.68,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      16.23,
+      37.75
+     ],
+     [
+      32.77,
+      47.75
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Outsiders inside the empire",
+     "highlight": "inside",
+     "pos": "bottom-left",
+     "cue": "A group of outsiders",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s044",
+   "cue": "Here is the first clue",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Adrianople",
+      "lon": 26.56,
+      "lat": 41.68
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The first clue",
+     "highlight": "first clue",
+     "pos": "bottom-left",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "The disaster was in the East",
+     "pos": "top-right",
+     "cue": "happened in the East"
+    }
+   ]
+  },
+  {
+   "id": "s044b",
+   "cue": "And the East recovered",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Adrianople",
+      "lon": 26.56,
+      "lat": 41.68,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "And the East recovered",
+     "pos": "top-right",
+     "cue": "And the East recovered"
+    }
+   ]
+  },
+  {
+   "id": "s045",
+   "cue": "Look at where the wealth",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      17,
+      24
+     ],
+     [
+      46,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Egypt",
+      "lon": 30.5,
+      "lat": 26.5,
+      "cue": "Egypt"
+     },
+     {
+      "text": "Syria",
+      "lon": 38,
+      "lat": 35,
+      "cue": "Syria"
+     },
+     {
+      "text": "Anatolia",
+      "lon": 33,
+      "lat": 39,
+      "cue": "And Anatolia"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Alexandria",
+      "lon": 29.92,
+      "lat": 31.2,
+      "cue": "Egypt"
+     },
+     {
+      "label": "Antioch",
+      "lon": 36.16,
+      "lat": 36.2,
+      "cue": "Syria"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Where was the money?",
+     "highlight": "money",
+     "pos": "bottom-left",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s045b",
+   "cue": "Syria, with its trading",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      17,
+      24
+     ],
+     [
+      46,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "Egypt",
+      "lon": 30.5,
+      "lat": 26.5,
+      "at": 0
+     },
+     {
+      "text": "Syria",
+      "lon": 38,
+      "lat": 35,
+      "at": 0
+     },
+     {
+      "text": "Anatolia",
+      "lon": 33,
+      "lat": 39,
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Alexandria",
+      "lon": 29.92,
+      "lat": 31.2,
+      "at": 0
+     },
+     {
+      "label": "Antioch",
+      "lon": 36.16,
+      "lat": 36.2,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      18.89,
+      25.5
+     ],
+     [
+      44.12,
+      45.51
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s046",
+   "cue": "All three lay behind",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      20,
+      28
+     ],
+     [
+      42,
+      46
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       22,
+       44
+      ],
+      "to": [
+       27.8,
+       41.4
+      ],
+      "color": "red",
+      "dur": 1.6,
+      "cue": "an army from Europe",
+      "bend": 0.1
+     }
+    ],
+    "labels": [
+     {
+      "text": "Anatolia",
+      "lon": 33,
+      "lat": 39
+     },
+     {
+      "text": "Syria",
+      "lon": 38,
+      "lat": 35
+     },
+     {
+      "text": "Egypt",
+      "lon": 30.5,
+      "lat": 28.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Behind a narrow strip of sea",
+     "pos": "bottom-left",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s047",
+   "cue": "Now look at the West",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Rhine",
+      "lon": 7.4,
+      "lat": 51.3,
+      "cue": "the Rhine"
+     },
+     {
+      "text": "Danube",
+      "lon": 15,
+      "lat": 48.6,
+      "cue": "and the Danube"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "A frontier over 1,000 miles long",
+     "pos": "top-right",
+     "cue": "Its frontier"
+    }
+   ]
+  },
+  {
+   "id": "s048",
+   "cue": "Its richest province was North Africa",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "labels": [
+     {
+      "text": "North Africa",
+      "lon": 6,
+      "lat": 33.5,
+      "at": 0.3
+     },
+     {
+      "text": "Gaul",
+      "lon": 2,
+      "lat": 46.5,
+      "cue": "Gaul"
+     },
+     {
+      "text": "Spain",
+      "lon": -4,
+      "lat": 40,
+      "cue": "Spain"
+     },
+     {
+      "text": "Italy",
+      "lon": 13,
+      "lat": 43,
+      "cue": "Italy"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Richest province: across the sea",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "Open land",
+     "highlight": "Open",
+     "pos": "bottom-left",
+     "cue": "was open land"
+    }
+   ]
+  },
+  {
+   "id": "s049",
+   "cue": "The Goths learned this fast",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "viewTo": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        26.56,
+        41.68
+       ],
+       [
+        21.5,
+        41.5
+       ],
+       [
+        18.5,
+        44.5
+       ],
+       [
+        13.37,
+        45.77
+       ],
+       [
+        12.2,
+        44.42
+       ],
+       [
+        12.48,
+        41.9
+       ]
+      ],
+      "color": "green",
+      "at": 0.3,
+      "dur": 3,
+      "cue": "So he went west"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Alaric, leader of the Goths",
+     "pos": "top-right",
+     "cue": "Alaric"
+    },
+    {
+     "kind": "headline",
+     "text": "He went west",
+     "highlight": "west",
+     "pos": "bottom-left",
+     "cue": "So he went west"
+    }
+   ]
+  },
+  {
+   "id": "s050",
+   "cue": "In 402",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Milan",
+      "lon": 9.19,
+      "lat": 45.46
+     },
+     {
+      "label": "Ravenna",
+      "lon": 12.2,
+      "lat": 44.42,
+      "cue": "moved his court"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       9.19,
+       45.46
+      ],
+      "to": [
+       12.2,
+       44.42
+      ],
+      "color": "white",
+      "dur": 1.6,
+      "cue": "moved his court",
+      "bend": -0.1
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 402",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "yellow",
+     "text": "A capital behind marshes",
+     "pos": "bottom-left",
+     "cue": "protected by marshes"
+    }
+   ]
+  },
+  {
+   "id": "s050b",
+   "cue": "From behind those marshes",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Milan",
+      "lon": 9.19,
+      "lat": 45.46,
+      "at": 0
+     },
+     {
+      "label": "Ravenna",
+      "lon": 12.2,
+      "lat": 44.42,
+      "at": 0
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       9.19,
+       45.46
+      ],
+      "to": [
+       12.2,
+       44.42
+      ],
+      "color": "white",
+      "dur": 0.01,
+      "bend": -0.1,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      5.97,
+      36.75
+     ],
+     [
+      19.02,
+      46.75
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s051",
+   "cue": "Around the turn of the year 407",
+   "type": "chapter",
+   "number": "Chapter four",
+   "title": "The West bleeds"
+  },
+  {
+   "id": "s052",
+   "cue": "a mixed force of Vandals",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -6,
+      41
+     ],
+     [
+      12,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        8.27,
+        50
+       ],
+       [
+        2.3,
+        47.5
+       ],
+       [
+        -1,
+        43.3
+       ],
+       [
+        -4,
+        40
+       ]
+      ],
+      "color": "blue",
+      "at": 0.3,
+      "dur": 4
+     }
+    ],
+    "pins": [
+     {
+      "label": "Mainz",
+      "lon": 8.27,
+      "lat": 50
+     }
+    ],
+    "labels": [
+     {
+      "text": "Vandals · Alans · Suebi",
+      "lon": 10.5,
+      "lat": 51.5,
+      "at": 0.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Around 406–407",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s052b",
+   "cue": "The frontier simply gave",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -6,
+      41
+     ],
+     [
+      12,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        8.27,
+        50
+       ],
+       [
+        2.3,
+        47.5
+       ],
+       [
+        -1,
+        43.3
+       ],
+       [
+        -4,
+        40
+       ]
+      ],
+      "color": "blue",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Mainz",
+      "lon": 8.27,
+      "lat": 50,
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "Vandals · Alans · Suebi",
+      "lon": 10.5,
+      "lat": 51.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -4.83,
+      41.72
+     ],
+     [
+      10.83,
+      51.28
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The frontier gives way",
+     "highlight": "gives way",
+     "pos": "bottom-left",
+     "cue": "The frontier simply"
+    }
+   ]
+  },
+  {
+   "id": "s053",
+   "cue": "In 408, the West's best general",
+   "type": "portrait",
+   "image": "assets/stilicho.jpg",
+   "name": "Stilicho",
+   "role": "Executed 408",
+   "side": "right",
+   "color": true,
+   "credit": "Photo: O. Mustafin, CC0",
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Copy of an ivory diptych",
+     "pos": "left",
+     "at": 0.4,
+     "size": 32
+    }
+   ]
+  },
+  {
+   "id": "s054",
+   "cue": "Two years later",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        18.5,
+        44.5
+       ],
+       [
+        13.37,
+        45.77
+       ],
+       [
+        12.2,
+        44.42
+       ],
+       [
+        12.48,
+        41.9
+       ]
+      ],
+      "color": "green",
+      "at": 0.3,
+      "dur": 2.5
+     }
+    ],
+    "pins": [
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9,
+      "cue": "outside the gates"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "August 24, 410",
+     "pos": "top-right",
+     "cue": "On August twenty-fourth"
+    }
+   ]
+  },
+  {
+   "id": "s055",
+   "cue": "the Goths entered the city",
+   "type": "photo",
+   "image": "assets/sack-410.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Painting by J.-N. Sylvestre, 1890",
+     "pos": "top-right",
+     "at": 0.3,
+     "size": 32
+    },
+    {
+     "kind": "headline",
+     "text": "Three days of plunder",
+     "highlight": "Three days",
+     "pos": "right",
+     "at": 0.5,
+     "size": 72
+    }
+   ]
+  },
+  {
+   "id": "s056",
+   "cue": "Rome had not been captured",
+   "type": "stat",
+   "value": 800,
+   "suffix": " YEARS",
+   "label": "since a foreign enemy took Rome",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9
+     }
+    ]
+   }
+  },
+  {
+   "id": "s057",
+   "cue": "The actual damage was limited",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9
+     },
+     {
+      "label": "Bethlehem",
+      "lon": 35.2,
+      "lat": 31.7,
+      "cue": "In Bethlehem"
+     },
+     {
+      "label": "Hippo",
+      "lon": 7.77,
+      "lat": 36.9,
+      "cue": "In North Africa"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The shock was enormous",
+     "highlight": "enormous",
+     "pos": "bottom-left",
+     "cue": "the shock"
+    }
+   ]
+  },
+  {
+   "id": "s058",
+   "cue": "the city which had taken",
+   "type": "quote",
+   "text": "The city which had taken the whole world was itself taken",
+   "highlight": "itself taken",
+   "author": "Jerome, writing from Bethlehem"
+  },
+  {
+   "id": "s059",
+   "cue": "In North Africa, Saint Augustine",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      0,
+      31
+     ],
+     [
+      16,
+      40
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Hippo",
+      "lon": 7.77,
+      "lat": 36.9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Augustine answers the critics",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "The City of God",
+     "pos": "bottom-left",
+     "cue": "The City of God"
+    }
+   ]
+  },
+  {
+   "id": "s060",
+   "cue": "But the real blow",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "labels": [
+     {
+      "text": "North Africa",
+      "lon": 6,
+      "lat": 33.5
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "id": "s060b",
+   "cue": "It was aimed at",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "North Africa",
+      "lon": 6,
+      "lat": 33.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -8.92,
+      30.75
+     ],
+     [
+      18.92,
+      54.24
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Aimed at food and money",
+     "highlight": "food and money",
+     "pos": "bottom-left",
+     "cue": "It was aimed",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s061",
+   "cue": "The Vandals, who had crossed",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "viewTo": [
+     [
+      -8,
+      30
+     ],
+     [
+      20,
+      43
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        8.27,
+        50
+       ],
+       [
+        2.3,
+        47.5
+       ],
+       [
+        -1,
+        43.3
+       ],
+       [
+        -4,
+        40
+       ],
+       [
+        -5.2,
+        36.6
+       ],
+       [
+        0,
+        35.6
+       ],
+       [
+        7.5,
+        36.8
+       ],
+       [
+        10.32,
+        36.85
+       ]
+      ],
+      "color": "blue",
+      "at": 0.2,
+      "dur": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "s062",
+   "cue": "And on October nineteenth, 439",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -8,
+      30
+     ],
+     [
+      20,
+      43
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue",
+      "at": 0.3
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        8.27,
+        50
+       ],
+       [
+        2.3,
+        47.5
+       ],
+       [
+        -1,
+        43.3
+       ],
+       [
+        -4,
+        40
+       ],
+       [
+        -5.2,
+        36.6
+       ],
+       [
+        0,
+        35.6
+       ],
+       [
+        7.5,
+        36.8
+       ],
+       [
+        10.32,
+        36.85
+       ]
+      ],
+      "color": "blue",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Carthage",
+      "lon": 10.32,
+      "lat": 36.85
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "October 19, 439",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "yellow",
+     "text": "King Gaiseric takes Carthage",
+     "pos": "bottom-left",
+     "cue": "their king Gaiseric"
+    },
+    {
+     "kind": "caption",
+     "text": "No declaration of war",
+     "pos": "bottom-left",
+     "cue": "Without even"
+    }
+   ]
+  },
+  {
+   "id": "s063",
+   "cue": "This was the moment the West",
+   "type": "photo",
+   "image": "assets/carthage.jpg",
+   "side": "left",
+   "color": true,
+   "credit": "Silar / Wikimedia Commons, CC BY-SA 4.0",
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Ruins of Roman Carthage",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "The West begins to die",
+     "highlight": "begins to die",
+     "pos": "right",
+     "at": 0.6,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "id": "s064",
+   "cue": "North Africa was the breadbasket",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       10.32,
+       36.85
+      ],
+      "to": [
+       12.3,
+       41.6
+      ],
+      "color": "yellow",
+      "dur": 1.6,
+      "at": 0.4,
+      "bend": 0.12
+     }
+    ],
+    "labels": [
+     {
+      "text": "Grain · Taxes",
+      "lon": 6.5,
+      "lat": 34,
+      "at": 0.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The West's breadbasket",
+     "highlight": "breadbasket",
+     "pos": "bottom-left",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s064b",
+   "cue": "With it, Gaiseric took",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       10.32,
+       36.85
+      ],
+      "to": [
+       12.3,
+       41.6
+      ],
+      "color": "yellow",
+      "dur": 0.01,
+      "at": 0,
+      "bend": 0.12
+     }
+    ],
+    "labels": [
+     {
+      "text": "Grain · Taxes",
+      "lon": 6.5,
+      "lat": 34,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -8.92,
+      30.75
+     ],
+     [
+      18.92,
+      54.24
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "And a navy, for Gaiseric",
+     "pos": "top-right",
+     "cue": "took a navy"
+    }
+   ]
+  },
+  {
+   "id": "s065",
+   "cue": "And this is where the clue",
+   "type": "chapter",
+   "number": "The answer",
+   "title": "An empire is a machine"
+  },
+  {
+   "id": "s066",
+   "cue": "It is a machine that turns",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Taxes → soldiers",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "Less land → less money",
+     "pos": "bottom-left",
+     "cue": "The more land"
+    }
+   ]
+  },
+  {
+   "id": "s066b",
+   "cue": "The less money it",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -8.92,
+      30.75
+     ],
+     [
+      18.92,
+      54.24
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Less money → fewer soldiers",
+     "pos": "bottom-left",
+     "cue": "The less money"
+    },
+    {
+     "kind": "caption",
+     "text": "Fewer soldiers → less land",
+     "pos": "bottom-left",
+     "cue": "And the fewer"
+    }
+   ]
+  },
+  {
+   "id": "s067",
+   "cue": "A spiral",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Vandals",
+       "Visigoths",
+       "Franks",
+       "Burgundians",
+       "Suebi",
+       "Ostrogoths"
+      ],
+      "color": "gray",
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A spiral",
+     "highlight": "spiral",
+     "pos": "bottom-left",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "Very hard to stop",
+     "pos": "top-right",
+     "cue": "very hard"
+    }
+   ]
+  },
+  {
+   "id": "s068",
+   "cue": "Meanwhile, the Huns had arrived",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      14,
+      38
+     ],
+     [
+      62,
+      56
+     ]
+    ],
+    "viewTo": [
+     [
+      4,
+      36
+     ],
+     [
+      50,
+      54
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white"
+     },
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "King Attila",
+     "pos": "top-right",
+     "cue": "their king Attila"
+    }
+   ]
+  },
+  {
+   "id": "s068b",
+   "cue": "And the two halves",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      4,
+      36
+     ],
+     [
+      50,
+      54
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white",
+      "at": 0
+     },
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      6.99,
+      37.17
+     ],
+     [
+      47.01,
+      52.83
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Two halves, two answers",
+     "highlight": "two answers",
+     "pos": "bottom-left",
+     "cue": "very different ways",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s069",
+   "cue": "In 443, Attila reached",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     },
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        45,
+        48
+       ],
+       [
+        33,
+        47
+       ],
+       [
+        26,
+        45
+       ],
+       [
+        28.98,
+        41.01
+       ]
+      ],
+      "color": "white",
+      "at": 0.3,
+      "dur": 3
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 443",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "headline",
+     "text": "And he stopped",
+     "highlight": "stopped",
+     "pos": "bottom-left",
+     "cue": "And he stopped"
+    }
+   ]
+  },
+  {
+   "id": "s070",
+   "cue": "Because those walls",
+   "type": "photo",
+   "image": "assets/walls.jpg",
+   "side": "left",
+   "color": true,
+   "credit": "Carole Raddato / Wikimedia Commons, CC BY-SA 2.0",
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The Theodosian Walls today",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "Around 413: a new land wall",
+     "pos": "right",
+     "cue": "Around 413"
+    }
+   ]
+  },
+  {
+   "id": "s070b",
+   "cue": "Later a second wall",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     },
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white",
+      "at": 0
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        45,
+        48
+       ],
+       [
+        33,
+        47
+       ],
+       [
+        26,
+        45
+       ],
+       [
+        28.98,
+        41.01
+       ]
+      ],
+      "color": "white",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      16.23,
+      37.75
+     ],
+     [
+      32.77,
+      47.75
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Then a second wall and a moat",
+     "pos": "right",
+     "cue": "Later a second wall"
+    },
+    {
+     "kind": "caption",
+     "text": "447 earthquake: rebuilt within months",
+     "pos": "right",
+     "cue": "When an earthquake",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "id": "s071",
+   "cue": "Attila could not get in",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      25.5,
+      38.8
+     ],
+     [
+      32.5,
+      43
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The East paid him",
+     "highlight": "paid",
+     "pos": "bottom-left",
+     "cue": "It paid him"
+    }
+   ]
+  },
+  {
+   "id": "s072",
+   "cue": "Under treaties in the 440s",
+   "type": "stat",
+   "value": 2100,
+   "suffix": " LB OF GOLD",
+   "label": "a year from the East to Attila",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      15,
+      37
+     ],
+     [
+      34,
+      48.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s073",
+   "cue": "Humiliating, yes",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      17,
+      24
+     ],
+     [
+      46,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Egypt",
+      "lon": 30.5,
+      "lat": 26.5
+     },
+     {
+      "text": "Syria",
+      "lon": 38,
+      "lat": 35
+     },
+     {
+      "text": "Anatolia",
+      "lon": 33,
+      "lat": 39
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Humiliating — but affordable",
+     "pos": "top-right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s073b",
+   "cue": "The East bought time",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      17,
+      24
+     ],
+     [
+      46,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "Egypt",
+      "lon": 30.5,
+      "lat": 26.5,
+      "at": 0
+     },
+     {
+      "text": "Syria",
+      "lon": 38,
+      "lat": 35,
+      "at": 0
+     },
+     {
+      "text": "Anatolia",
+      "lon": 33,
+      "lat": 39,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      18.89,
+      25.5
+     ],
+     [
+      44.12,
+      45.51
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The East bought time",
+     "highlight": "bought time",
+     "pos": "bottom-left",
+     "cue": "The East bought time"
+    },
+    {
+     "kind": "yellow",
+     "text": "The West had no gold to spare",
+     "pos": "top-right",
+     "cue": "The West had no gold"
+    }
+   ]
+  },
+  {
+   "id": "s074",
+   "cue": "So Attila turned west",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -3,
+      40
+     ],
+     [
+      26,
+      53
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        22,
+        47
+       ],
+       [
+        16,
+        48.3
+       ],
+       [
+        9,
+        49.3
+       ],
+       [
+        4.37,
+        48.96
+       ]
+      ],
+      "color": "white",
+      "at": 0.3,
+      "dur": 3
+     }
+    ],
+    "pins": [
+     {
+      "label": "Catalaunian Plains",
+      "lon": 4.37,
+      "lat": 48.96,
+      "cue": "Catalaunian Plains"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 451",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s074b",
+   "cue": "The western general Aetius",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -3,
+      40
+     ],
+     [
+      26,
+      53
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white",
+      "at": 0
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        22,
+        47
+       ],
+       [
+        16,
+        48.3
+       ],
+       [
+        9,
+        49.3
+       ],
+       [
+        4.37,
+        48.96
+       ]
+      ],
+      "color": "white",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Catalaunian Plains",
+      "lon": 4.37,
+      "lat": 48.96,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -1.11,
+      40.84
+     ],
+     [
+      24.11,
+      52.16
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Aetius: Romans, Goths and Franks",
+     "pos": "bottom-left",
+     "cue": "The western general Aetius"
+    },
+    {
+     "kind": "headline",
+     "text": "Attila is stopped",
+     "highlight": "stopped",
+     "pos": "bottom-left",
+     "cue": "they stopped him"
+    }
+   ]
+  },
+  {
+   "id": "s075",
+   "cue": "It was probably the only battle",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -3,
+      40
+     ],
+     [
+      26,
+      53
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        22,
+        47
+       ],
+       [
+        16,
+        48.3
+       ],
+       [
+        9,
+        49.3
+       ],
+       [
+        4.37,
+        48.96
+       ]
+      ],
+      "color": "white",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Catalaunian Plains",
+      "lon": 4.37,
+      "lat": 48.96
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Probably his only defeat",
+     "pos": "top-right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s076",
+   "cue": "The next year",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        19,
+        47
+       ],
+       [
+        13.37,
+        45.77
+       ],
+       [
+        9.19,
+        45.46
+       ]
+      ],
+      "color": "white",
+      "at": 0.3,
+      "dur": 2.5
+     }
+    ],
+    "pins": [
+     {
+      "label": "Aquileia",
+      "lon": 13.37,
+      "lat": 45.77,
+      "cue": "Aquileia"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 452",
+     "pos": "top-right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s077",
+   "cue": "Then he met Pope Leo",
+   "type": "photo",
+   "image": "assets/leo-attila.jpg",
+   "side": "center",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Raphael, 1514",
+     "pos": "top-right",
+     "at": 0.4
+    },
+    {
+     "kind": "yellow",
+     "text": "He turned back",
+     "pos": "bottom-left",
+     "cue": "he turned back"
+    }
+   ]
+  },
+  {
+   "id": "s077b",
+   "cue": "Soon after, Attila was",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        19,
+        47
+       ],
+       [
+        13.37,
+        45.77
+       ],
+       [
+        9.19,
+        45.46
+       ]
+      ],
+      "color": "white",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Aquileia",
+      "lon": 13.37,
+      "lat": 45.77,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      5.97,
+      36.75
+     ],
+     [
+      19.02,
+      46.75
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Soon after, Attila was dead",
+     "pos": "bottom-left",
+     "cue": "Soon after"
+    }
+   ]
+  },
+  {
+   "id": "s078",
+   "cue": "The West had survived the Huns",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Ravenna",
+      "lon": 12.2,
+      "lat": 44.42
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "It did not survive itself",
+     "highlight": "itself",
+     "pos": "bottom-left",
+     "cue": "It did not survive"
+    }
+   ]
+  },
+  {
+   "id": "s079",
+   "cue": "In 454, the emperor Valentinian",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "454: Aetius murdered",
+     "pos": "top-right",
+     "cue": "had Aetius murdered"
+    }
+   ]
+  },
+  {
+   "id": "s079b",
+   "cue": "A few months later",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      5.97,
+      36.75
+     ],
+     [
+      19.02,
+      46.75
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "455: Valentinian murdered",
+     "pos": "top-right",
+     "cue": "Valentinian was murdered"
+    }
+   ]
+  },
+  {
+   "id": "s080",
+   "cue": "And Gaiseric was watching",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      2,
+      33
+     ],
+     [
+      20,
+      45
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Carthage",
+      "lon": 10.32,
+      "lat": 36.85
+     },
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       10.32,
+       36.85
+      ],
+      "to": [
+       12.3,
+       41.7
+      ],
+      "color": "blue",
+      "dur": 1.6,
+      "cue": "the Vandal fleet",
+      "bend": 0.1
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 455",
+     "pos": "top-right",
+     "cue": "In 455"
+    }
+   ]
+  },
+  {
+   "id": "s081",
+   "cue": "plundered it, this time",
+   "type": "photo",
+   "image": "assets/sack-455.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Karl Bryullov, 1833–36",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "Two weeks",
+     "highlight": "Two weeks",
+     "pos": "right",
+     "cue": "for two weeks"
+    }
+   ]
+  },
+  {
+   "id": "s082",
+   "cue": "After that, the West's emperors",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Ravenna",
+      "lon": 12.2,
+      "lat": 44.42
+     },
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Puppet emperors",
+     "highlight": "Puppet",
+     "pos": "bottom-left",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "General Ricimer makes and unmakes them",
+     "pos": "top-right",
+     "cue": "A general named Ricimer"
+    }
+   ]
+  },
+  {
+   "id": "s082b",
+   "cue": "When one of them",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Ravenna",
+      "lon": 12.2,
+      "lat": 44.42,
+      "at": 0
+     },
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      5.97,
+      36.75
+     ],
+     [
+      19.02,
+      46.75
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Majorian: capable — so killed",
+     "pos": "top-right",
+     "cue": "Majorian"
+    }
+   ]
+  },
+  {
+   "id": "s083",
+   "cue": "In twenty-one years",
+   "type": "stat",
+   "value": 9,
+   "suffix": " EMPERORS",
+   "label": "in the West, 455–476",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s084",
+   "cue": "There was one last chance",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      2,
+      33
+     ],
+     [
+      32,
+      44
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Carthage",
+      "lon": 10.32,
+      "lat": 36.85
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       24,
+       37
+      ],
+      "to": [
+       11.6,
+       37.2
+      ],
+      "color": "yellow",
+      "dur": 2.4,
+      "cue": "It sailed for Carthage",
+      "bend": 0.08
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 468",
+     "pos": "top-right",
+     "cue": "In 468"
+    },
+    {
+     "kind": "yellow",
+     "text": "East and West join forces",
+     "pos": "bottom-left",
+     "cue": "the East and the West"
+    }
+   ]
+  },
+  {
+   "id": "s085",
+   "cue": "They assembled an enormous fleet",
+   "type": "stat",
+   "value": 1000,
+   "suffix": "+ SHIPS",
+   "label": "according to ancient writers",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      2,
+      33
+     ],
+     [
+      32,
+      44
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s086",
+   "cue": "Off Cape Bon",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      7,
+      35
+     ],
+     [
+      14,
+      39
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Cape Bon",
+      "lon": 11.05,
+      "lat": 37.08
+     },
+     {
+      "label": "Carthage",
+      "lon": 10.32,
+      "lat": 36.85
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Fire ships",
+     "pos": "top-right",
+     "cue": "fire ships"
+    }
+   ]
+  },
+  {
+   "id": "s086b",
+   "cue": "Half of it was",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      7,
+      35
+     ],
+     [
+      14,
+      39
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue",
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Cape Bon",
+      "lon": 11.05,
+      "lat": 37.08,
+      "at": 0
+     },
+     {
+      "label": "Carthage",
+      "lon": 10.32,
+      "lat": 36.85,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      7.46,
+      35.26
+     ],
+     [
+      13.54,
+      38.74
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Half the fleet destroyed",
+     "highlight": "destroyed",
+     "pos": "bottom-left",
+     "cue": "Half of it",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s086c",
+   "cue": "And with it, the",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      7.46,
+      35.26
+     ],
+     [
+      13.54,
+      38.74
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue",
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Cape Bon",
+      "lon": 11.05,
+      "lat": 37.08,
+      "at": 0
+     },
+     {
+      "label": "Carthage",
+      "lon": 10.32,
+      "lat": 36.85,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      7.86,
+      35.49
+     ],
+     [
+      13.14,
+      38.51
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "The West's last hope",
+     "pos": "top-right",
+     "cue": "the West's last hope"
+    }
+   ]
+  },
+  {
+   "id": "s087",
+   "cue": "Eight years later",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     },
+     {
+      "names": [
+       "Vandals",
+       "Visigoths",
+       "Franks",
+       "Burgundians",
+       "Suebi",
+       "Ostrogoths",
+       "Anglo-Saxons"
+      ],
+      "color": "gray"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Ravenna",
+      "lon": 12.2,
+      "lat": 44.42
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "AD 476",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "headline",
+     "text": "Almost nothing left to fall",
+     "highlight": "nothing left",
+     "pos": "bottom-left",
+     "cue": "almost nothing left",
+     "size": 74
+    }
+   ]
+  },
+  {
+   "id": "s088",
+   "cue": "Britain was gone",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Anglo-Saxons"
+      ],
+      "color": "gray",
+      "at": 0
+     },
+     {
+      "names": [
+       "Visigoths",
+       "Suebi"
+      ],
+      "color": "gray",
+      "cue": "Spain was gone"
+     },
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "gray",
+      "cue": "Africa was gone"
+     },
+     {
+      "names": [
+       "Franks",
+       "Burgundians"
+      ],
+      "color": "gray",
+      "cue": "Most of Gaul"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Britain",
+      "lon": -2,
+      "lat": 53,
+      "at": 0
+     },
+     {
+      "text": "Spain",
+      "lon": -4,
+      "lat": 40,
+      "cue": "Spain was gone"
+     },
+     {
+      "text": "Africa",
+      "lon": 6,
+      "lat": 33.5,
+      "cue": "Africa was gone"
+     },
+     {
+      "text": "Gaul",
+      "lon": 2,
+      "lat": 46.5,
+      "cue": "Most of Gaul"
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "id": "s088b",
+   "cue": "Most of Gaul was",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Anglo-Saxons"
+      ],
+      "color": "gray",
+      "at": 0
+     },
+     {
+      "names": [
+       "Visigoths",
+       "Suebi"
+      ],
+      "color": "gray",
+      "at": 0
+     },
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "gray",
+      "at": 0
+     },
+     {
+      "names": [
+       "Franks",
+       "Burgundians"
+      ],
+      "color": "gray",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "Britain",
+      "lon": -2,
+      "lat": 53,
+      "at": 0
+     },
+     {
+      "text": "Spain",
+      "lon": -4,
+      "lat": 40,
+      "at": 0
+     },
+     {
+      "text": "Africa",
+      "lon": 6,
+      "lat": 33.5,
+      "at": 0
+     },
+     {
+      "text": "Gaul",
+      "lon": 2,
+      "lat": 46.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -8.92,
+      30.75
+     ],
+     [
+      18.92,
+      54.24
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "A child, ruling little more than Italy",
+     "pos": "bottom-left",
+     "cue": "The last western emperor",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "id": "s089",
+   "cue": "So run the test again",
+   "type": "chapter",
+   "number": "Chapter five",
+   "title": "Why the East survived"
+  },
+  {
+   "id": "s090",
+   "cue": "Christianity",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Christianity? East too",
+     "pos": "top-right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s091",
+   "cue": "What was different was geography",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Geography",
+     "highlight": "Geography",
+     "pos": "bottom-left",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s092",
+   "cue": "The East's wealth lay behind water",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      17,
+      24
+     ],
+     [
+      46,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ],
+    "labels": [
+     {
+      "text": "Egypt",
+      "lon": 30.5,
+      "lat": 26.5
+     },
+     {
+      "text": "Syria",
+      "lon": 38,
+      "lat": 35
+     },
+     {
+      "text": "Anatolia",
+      "lon": 33,
+      "lat": 39
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Wealth behind water",
+     "pos": "top-right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s092b",
+   "cue": "Its capital sat behind",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      17,
+      24
+     ],
+     [
+      46,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01,
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "Egypt",
+      "lon": 30.5,
+      "lat": 26.5,
+      "at": 0
+     },
+     {
+      "text": "Syria",
+      "lon": 38,
+      "lat": 35,
+      "at": 0
+     },
+     {
+      "text": "Anatolia",
+      "lon": 33,
+      "lat": 39,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      18.89,
+      25.5
+     ],
+     [
+      44.12,
+      45.51
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "A capital behind walls",
+     "pos": "top-right",
+     "cue": "Its capital"
+    }
+   ]
+  },
+  {
+   "id": "s092c",
+   "cue": "And it had enough",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      18.89,
+      25.5
+     ],
+     [
+      44.12,
+      45.51
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01,
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "Egypt",
+      "lon": 30.5,
+      "lat": 26.5,
+      "at": 0
+     },
+     {
+      "text": "Syria",
+      "lon": 38,
+      "lat": 35,
+      "at": 0
+     },
+     {
+      "text": "Anatolia",
+      "lon": 33,
+      "lat": 39,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      20.53,
+      26.8
+     ],
+     [
+      42.48,
+      44.21
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Gold to pay enemies away",
+     "pos": "top-right",
+     "cue": "enough money"
+    }
+   ]
+  },
+  {
+   "id": "s093",
+   "cue": "The West had a long, open frontier",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Rhine",
+      "lon": 7.4,
+      "lat": 51.3
+     },
+     {
+      "text": "Danube",
+      "lon": 15,
+      "lat": 48.6
+     },
+     {
+      "text": "North Africa",
+      "lon": 6,
+      "lat": 33.5,
+      "cue": "its richest province"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "A long, open frontier",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "A capital that could be walked into",
+     "pos": "top-right",
+     "cue": "a capital that"
+    },
+    {
+     "kind": "caption",
+     "text": "Its richest province across the sea",
+     "pos": "top-right",
+     "cue": "its richest province"
+    }
+   ]
+  },
+  {
+   "id": "s094",
+   "cue": "When the shocks came",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The East absorbed the shocks",
+     "highlight": "absorbed",
+     "pos": "bottom-left",
+     "cue": "the East could absorb",
+     "size": 74
+    },
+    {
+     "kind": "caption",
+     "text": "The West could not",
+     "pos": "top-right",
+     "cue": "The West could not"
+    }
+   ]
+  },
+  {
+   "id": "s095",
+   "cue": "That does not mean",
+   "type": "chapter",
+   "number": "The debate",
+   "title": "What historians argue"
+  },
+  {
+   "id": "s096",
+   "cue": "The British historian Peter Heather",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      14,
+      38
+     ],
+     [
+      62,
+      56
+     ]
+    ],
+    "viewTo": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white"
+     },
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       45,
+       48
+      ],
+      "to": [
+       24,
+       46
+      ],
+      "color": "white",
+      "dur": 2,
+      "cue": "the Huns upset"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Peter Heather: pressure from outside",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s096b",
+   "cue": "In his view, the",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Hunnic Empire"
+      ],
+      "color": "white",
+      "at": 0
+     },
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       45,
+       48
+      ],
+      "to": [
+       24,
+       46
+      ],
+      "color": "white",
+      "dur": 0.01,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s097",
+   "cue": "The West, he argues",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Vandals"
+      ],
+      "color": "blue",
+      "cue": "when it lost Africa"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Knocked over from outside",
+     "highlight": "from outside",
+     "pos": "bottom-left",
+     "cue": "It was knocked over",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s098",
+   "cue": "His critics answer",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Critics: something inside gave way too",
+     "pos": "top-right",
+     "at": 0.3,
+     "size": 36
+    }
+   ]
+  },
+  {
+   "id": "s098b",
+   "cue": "Rome had beaten invaders",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -8.92,
+      30.75
+     ],
+     [
+      18.92,
+      54.24
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s098c",
+   "cue": "Civil wars, for one",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -8.92,
+      30.75
+     ],
+     [
+      18.92,
+      54.24
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.11,
+      32.28
+     ],
+     [
+      17.11,
+      52.71
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Civil wars",
+     "pos": "bottom-left",
+     "cue": "Civil wars"
+    }
+   ]
+  },
+  {
+   "id": "s099",
+   "cue": "The American historian Kyle Harper",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Kyle Harper: climate and disease",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s099b",
+   "cue": "He points to the",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Plagues",
+     "pos": "bottom-left",
+     "cue": "He points to the plagues"
+    },
+    {
+     "kind": "yellow",
+     "text": "A cooling climate",
+     "pos": "bottom-left",
+     "cue": "a cooling climate"
+    }
+   ]
+  },
+  {
+   "id": "s099c",
+   "cue": "Other scholars think he",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -4.07,
+      27.89
+     ],
+     [
+      39.08,
+      52.11
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Others think he goes too far",
+     "pos": "top-right",
+     "cue": "Other scholars"
+    }
+   ]
+  },
+  {
+   "id": "s100",
+   "cue": "But whichever weight",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "id": "s100b",
+   "cue": "The East faced the",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45,
+      "at": 0
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The East did not lose its money",
+     "highlight": "its money",
+     "pos": "bottom-left",
+     "cue": "What it did not face",
+     "size": 74
+    }
+   ]
+  },
+  {
+   "id": "s101",
+   "cue": "And what did falling actually look like",
+   "type": "chapter",
+   "number": "Chapter six",
+   "title": "What falling looked like"
+  },
+  {
+   "id": "s102",
+   "cue": "In the fourth century, the city of Rome",
+   "type": "stat",
+   "value": 1000000,
+   "label": "people in Rome, 4th century (estimate)",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9
+     }
+    ]
+   }
+  },
+  {
+   "id": "s103",
+   "cue": "By the mid five hundreds",
+   "type": "stat",
+   "value": 30000,
+   "prefix": "~",
+   "label": "by the mid-500s (estimates: tens of thousands)",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      5,
+      36
+     ],
+     [
+      20,
+      47.5
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Rome",
+      "lon": 12.48,
+      "lat": 41.9
+     }
+    ]
+   }
+  },
+  {
+   "id": "s104",
+   "cue": "Archaeologists find",
+   "type": "photo",
+   "image": "assets/cole-destruction.jpg",
+   "side": "center",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Thomas Cole, The Course of Empire: Destruction, 1836",
+     "pos": "top-right",
+     "at": 0.3,
+     "size": 32
+    },
+    {
+     "kind": "yellow",
+     "text": "Pottery · roof tiles · coins: vanishing",
+     "pos": "bottom-left",
+     "cue": "good pottery",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "id": "s105",
+   "cue": "Some historians call this",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals",
+       "Visigoths",
+       "Franks",
+       "Burgundians",
+       "Suebi",
+       "Ostrogoths",
+       "Anglo-Saxons"
+      ],
+      "color": "gray"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "\"Transformation\" or \"fall\"?",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s105b",
+   "cue": "But for the people",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Vandals",
+       "Visigoths",
+       "Franks",
+       "Burgundians",
+       "Suebi",
+       "Ostrogoths",
+       "Anglo-Saxons"
+      ],
+      "color": "gray",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -8.92,
+      30.75
+     ],
+     [
+      18.92,
+      54.24
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Poorer and harder, for a long time",
+     "highlight": "Poorer and harder",
+     "pos": "bottom-left",
+     "cue": "life got poorer",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "id": "s106",
+   "cue": "And the other half",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      17,
+      24
+     ],
+     [
+      46,
+      47
+     ]
+    ],
+    "viewTo": [
+     [
+      25.5,
+      38.8
+     ],
+     [
+      32.5,
+      43
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The Byzantine Empire",
+     "highlight": "Byzantine",
+     "pos": "bottom-left",
+     "cue": "which we now call"
+    },
+    {
+     "kind": "caption",
+     "text": "Until May 29, 1453",
+     "pos": "top-right",
+     "cue": "lasted until"
+    }
+   ]
+  },
+  {
+   "id": "s107",
+   "cue": "That day, the Ottoman sultan",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      25.5,
+      38.8
+     ],
+     [
+      32.5,
+      43
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Mehmed II · cannons",
+     "pos": "top-right",
+     "cue": "Mehmed the Second"
+    }
+   ]
+  },
+  {
+   "id": "s107b",
+   "cue": "It took gunpowder to",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      25.5,
+      38.8
+     ],
+     [
+      32.5,
+      43
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Constantinople",
+      "lon": 28.98,
+      "lat": 41.01,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      25.95,
+      39.07
+     ],
+     [
+      32.05,
+      42.73
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "What no army managed in 1,000 years",
+     "highlight": "1,000 years",
+     "pos": "bottom-left",
+     "cue": "It took gunpowder",
+     "size": 66
+    }
+   ]
+  },
+  {
+   "id": "s108",
+   "cue": "So when someone asks you",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "id": "s108b",
+   "cue": "Half of it never",
+   "type": "map",
+   "map": {
+    "basemap": "400",
+    "view": [
+     [
+      -11,
+      24
+     ],
+     [
+      46,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Western Roman Empire"
+      ],
+      "color": "red",
+      "at": 0
+     },
+     {
+      "names": [
+       "Eastern Roman Empire"
+      ],
+      "color": "yellow",
+      "at": 0
+     }
+    ],
+    "labels": [
+     {
+      "text": "West",
+      "lon": 2,
+      "lat": 45,
+      "at": 0
+     },
+     {
+      "text": "East",
+      "lon": 33,
+      "lat": 38.5,
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -7.29,
+      26.08
+     ],
+     [
+      42.3,
+      53.92
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Half of it never did",
+     "highlight": "never did",
+     "pos": "bottom-left",
+     "cue": "Half of it never did"
+    },
+    {
+     "kind": "caption",
+     "text": "Not for another thousand years",
+     "pos": "top-right",
+     "cue": "Not for another"
+    }
+   ]
+  },
+  {
+   "id": "s109",
+   "cue": "But that leaves one more question",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Franks"
+      ],
+      "color": "blue",
+      "cue": "the Franks"
+     },
+     {
+      "names": [
+       "Visigoths",
+       "Ostrogoths"
+      ],
+      "color": "green",
+      "cue": "the Goths"
+     },
+     {
+      "names": [
+       "Anglo-Saxons"
+      ],
+      "color": "red",
+      "cue": "the Saxons"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Who shaped Europe?",
+     "highlight": "Europe",
+     "pos": "bottom-left",
+     "cue": "end up shaping",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s109b",
+   "cue": "That story is coming",
+   "type": "map",
+   "map": {
+    "basemap": "500",
+    "view": [
+     [
+      -11,
+      29
+     ],
+     [
+      21,
+      56
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Franks"
+      ],
+      "color": "blue",
+      "at": 0
+     },
+     {
+      "names": [
+       "Visigoths",
+       "Ostrogoths"
+      ],
+      "color": "green",
+      "at": 0
+     },
+     {
+      "names": [
+       "Anglo-Saxons"
+      ],
+      "color": "red",
+      "at": 0
+     }
+    ],
+    "viewTo": [
+     [
+      -8.92,
+      30.75
+     ],
+     [
+      18.92,
+      54.24
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Subscribe",
+     "pos": "top-right",
+     "cue": "Subscribe"
+    }
+   ]
+  }
+ ]
+}

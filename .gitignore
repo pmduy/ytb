@@ -1,0 +1,20 @@
+# Bí mật — KHÔNG đưa lên git
+.env
+
+# Cài đặt / cache (tạo lại bằng npm install)
+node_modules/
+.cache/
+.DS_Store
+
+# File nặng: video đã render, giọng đọc, ảnh tải về, gói CapCut (tạo lại bằng các lệnh trong skill)
+videos/*/out/
+videos/*/capcut-pack/
+videos/*/public/*
+!videos/*/public/assets/
+videos/*/public/assets/*
+!videos/*/public/assets/credits.json
+inserts/*/out/
+
+# Nhạc nền mp3 (tải lại bằng: npm run music -- fetch "Tên bài"); giữ library.json
+music/*.mp3
+brand/voice-samples/

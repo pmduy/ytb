@@ -1,0 +1,190 @@
+[
+  {
+    "id": "americana",
+    "file": "americana.mp3",
+    "title": "Americana",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "period",
+      "hopeful"
+    ],
+    "note": "dân gian Mỹ, lịch sử Mỹ thế kỷ 18–19",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Americana\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "ascending-the-vale",
+    "file": "ascending-the-vale.mp3",
+    "title": "Ascending the Vale",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "reflective",
+      "hopeful"
+    ],
+    "note": "dây ấm, đi lên",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Ascending the Vale\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "deliberate-thought",
+    "file": "deliberate-thought.mp3",
+    "title": "Deliberate Thought",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "neutral",
+      "reflective"
+    ],
+    "note": "ambient chậm, hợp giải thích",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Deliberate Thought\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "hidden-agenda",
+    "file": "hidden-agenda.mp3",
+    "title": "Hidden Agenda",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "intrigue"
+    ],
+    "note": "nhịp rón rén, mưu tính",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Hidden Agenda\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "impact-prelude",
+    "file": "impact-prelude.mp3",
+    "title": "Impact Prelude",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "tension"
+    ],
+    "note": "dây dồn dập, chậm",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Impact Prelude\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "long-note-two",
+    "file": "long-note-two.mp3",
+    "title": "Long Note Two",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "dark"
+    ],
+    "note": "drone tối, nặng nề",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Long Note Two\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lost-frontier",
+    "file": "lost-frontier.mp3",
+    "title": "Lost Frontier",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "epic",
+      "hopeful"
+    ],
+    "note": "điện ảnh, mở rộng",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Lost Frontier\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "prelude-and-action",
+    "file": "prelude-and-action.mp3",
+    "title": "Prelude and Action",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "war",
+      "epic"
+    ],
+    "note": "mở chậm rồi bùng nổ",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Prelude and Action\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "stormfront",
+    "file": "stormfront.mp3",
+    "title": "Stormfront",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "tension",
+      "war"
+    ],
+    "note": "trống + dây, căng",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Stormfront\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "tempting-secrets",
+    "file": "tempting-secrets.mp3",
+    "title": "Tempting Secrets",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "intrigue"
+    ],
+    "note": "piano + dây, bí ẩn",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Tempting Secrets\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "virtutes-instrumenti",
+    "file": "virtutes-instrumenti.mp3",
+    "title": "Virtutes Instrumenti",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "period",
+      "neutral"
+    ],
+    "note": "cổ điển trang trọng, châu Âu thế kỷ 17–18",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Virtutes Instrumenti\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "wounded",
+    "file": "wounded.mp3",
+    "title": "Wounded",
+    "artist": "Kevin MacLeod",
+    "moods": [
+      "sad",
+      "dark"
+    ],
+    "note": "dây buồn",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://incompetech.com",
+    "attributionRequired": true,
+    "attribution": "\"Wounded\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"
+  }
+]

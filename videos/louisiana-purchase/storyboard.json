@@ -1,0 +1,4551 @@
+{
+ "title": "America Tried to Buy One City. Napoleon Sold It an Empire.",
+ "intro": "inserts/channel-intro/out/channel-intro.mp4",
+ "thumbnail": {
+  "map": {
+   "basemap": "1800",
+   "view": [
+    [
+     -122,
+     20
+    ],
+    [
+     -58,
+     53
+    ]
+   ],
+   "highlights": [
+    {
+     "names": [
+      "United States of America"
+     ],
+     "color": "blue"
+    },
+    {
+     "names": [
+      "Luisiana"
+     ],
+     "color": "yellow"
+    }
+   ]
+  },
+  "text": "3¢ an acre",
+  "highlight": "3¢",
+  "stamp": "Sold",
+  "stampAt": [
+   33,
+   36
+  ],
+  "image": "assets/napoleon.png",
+  "side": "right"
+ },
+ "music": [
+  {
+   "cue": "Paris",
+   "mood": "intrigue",
+   "track": "Tempting Secrets"
+  },
+  {
+   "cue": "Start with the map",
+   "mood": "period",
+   "track": "Americana"
+  },
+  {
+   "cue": "But in October 1800",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "But Napoleon had not",
+   "mood": "neutral",
+   "track": "Deliberate Thought"
+  },
+  {
+   "cue": "Napoleon wanted it back",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "Then summer came",
+   "mood": "dark",
+   "track": "Long Note Two"
+  },
+  {
+   "cue": "Which brings us",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "So they signed",
+   "mood": "epic",
+   "track": "Lost Frontier"
+  },
+  {
+   "cue": "Back home",
+   "mood": "period",
+   "track": "Virtutes Instrumenti"
+  },
+  {
+   "cue": "The handover was",
+   "mood": "period",
+   "track": "Americana"
+  },
+  {
+   "cue": "But look closely",
+   "mood": "sad",
+   "track": "Wounded"
+  },
+  {
+   "cue": "And the island that",
+   "mood": "reflective",
+   "track": "Ascending the Vale"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "cue": "Paris",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": "western-europe",
+    "viewTo": "france",
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Paris",
+      "lon": 2.35,
+      "lat": 48.86,
+      "at": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Paris · April 11, 1803",
+     "pos": "top-right",
+     "at": 0.4
+    },
+    {
+     "kind": "headline",
+     "text": "He wanted to buy one city",
+     "highlight": "one city",
+     "pos": "bottom-left",
+     "cue": "one city"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "cue": "Then the French foreign",
+   "type": "portrait",
+   "image": "assets/talleyrand.jpg",
+   "name": "Talleyrand",
+   "role": "French foreign minister",
+   "side": "right",
+   "map": {
+    "basemap": "1800",
+    "view": "france"
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "\"What would you give for the whole?\"",
+     "pos": "left",
+     "cue": "What would you"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "cue": "Three weeks later",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow",
+      "cue": "doubled"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Three weeks later",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "headline",
+     "text": "Doubled in size",
+     "highlight": "Doubled",
+     "pos": "bottom-left",
+     "cue": "doubled"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "cue": "It had come to buy",
+   "type": "stat",
+   "value": 10,
+   "prefix": "$",
+   "suffix": " MILLION",
+   "label": "The budget: one port",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -97,
+      26.5
+     ],
+     [
+      -83,
+      34.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "cue": "It left with",
+   "type": "stat",
+   "value": 15,
+   "prefix": "$",
+   "suffix": " MILLION",
+   "label": "The price: half a continent",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "cue": "So why did Napoleon",
+   "type": "portrait",
+   "image": "assets/napoleon.png",
+   "name": "Napoleon Bonaparte",
+   "role": "First Consul of France",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "An empire for 3 cents an acre",
+     "highlight": "3 cents an acre",
+     "pos": "right",
+     "cue": "three cents",
+     "size": 78
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "cue": "The answer is not",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -105,
+      8
+     ],
+     [
+      22,
+      60
+     ]
+    ],
+    "viewTo": [
+     [
+      -95,
+      12
+     ],
+     [
+      -58,
+      34
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Paris",
+      "lon": 2.35,
+      "lat": 48.86,
+      "cue": "Paris"
+     },
+     {
+      "label": "Washington",
+      "lon": -77.04,
+      "lat": 38.9,
+      "cue": "Washington"
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "red",
+      "cue": "island"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The answer is on an island",
+     "highlight": "an island",
+     "pos": "bottom-left",
+     "cue": "on an island"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "cue": "Start with the map",
+   "type": "chapter",
+   "number": "Part one",
+   "title": "One single spot"
+  },
+  {
+   "id": "s09",
+   "cue": "the United States ends",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "viewTo": [
+     [
+      -100,
+      26
+     ],
+     [
+      -68,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -93.5,
+       45.2
+      ],
+      "to": [
+       -90,
+       29.6
+      ],
+      "color": "white",
+      "bend": 0.04,
+      "cue": "Mississippi",
+      "dur": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "text": "Mississippi River",
+      "lon": -95.5,
+      "lat": 36,
+      "cue": "Mississippi"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The United States, 1800",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "cue": "Beyond it lies",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow",
+      "at": 0.5
+     }
+    ],
+    "labels": [
+     {
+      "text": "Louisiana",
+      "lon": -101,
+      "lat": 41,
+      "at": 0.8
+     },
+     {
+      "text": "Gulf of Mexico",
+      "lon": -90,
+      "lat": 25.3,
+      "cue": "Gulf"
+     },
+     {
+      "text": "Rocky Mountains",
+      "lon": -111,
+      "lat": 45.5,
+      "cue": "Rocky"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Not the state",
+     "pos": "top-right",
+     "cue": "Not the state"
+    },
+    {
+     "kind": "headline",
+     "text": "A vast territory",
+     "highlight": "vast",
+     "pos": "bottom-left",
+     "cue": "A vast territory"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "cue": "West of the Appalachian",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -100,
+      26
+     ],
+     [
+      -68,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Appalachian Mountains",
+      "lon": -80.3,
+      "lat": 37.6,
+      "at": 0.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "No roads worth the name",
+     "pos": "bottom-left",
+     "cue": "no roads"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "cue": "If you are a farmer",
+   "type": "photo",
+   "image": "assets/flatboat.jpg",
+   "side": "left",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -99,
+      27
+     ],
+     [
+      -78,
+      43
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Ohio · Kentucky",
+     "pos": "top-right",
+     "cue": "Ohio"
+    },
+    {
+     "kind": "yellow",
+     "text": "Wheat. Tobacco. Whiskey.",
+     "pos": "right",
+     "cue": "wheat"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "cue": "Down the Ohio",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -99,
+      27
+     ],
+     [
+      -78,
+      43
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Pittsburgh",
+      "lon": -80,
+      "lat": 40.44
+     },
+     {
+      "label": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95,
+      "cue": "New Orleans"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -80,
+       40.44
+      ],
+      "to": [
+       -89.2,
+       37
+      ],
+      "color": "white",
+      "bend": -0.12,
+      "at": 0.1,
+      "dur": 1
+     },
+     {
+      "from": [
+       -89.2,
+       37
+      ],
+      "to": [
+       -90.2,
+       30.5
+      ],
+      "color": "white",
+      "bend": 0.05,
+      "cue": "Down the Mississippi",
+      "dur": 1.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "One single port",
+     "highlight": "One",
+     "pos": "bottom-left",
+     "cue": "single port"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "cue": "Thomas Jefferson put",
+   "type": "portrait",
+   "image": "assets/jefferson.jpg",
+   "name": "Thomas Jefferson",
+   "role": "President of the United States",
+   "side": "right",
+   "color": true,
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -97,
+      26.5
+     ],
+     [
+      -83,
+      34.5
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "\"One single spot…\"",
+     "pos": "left",
+     "cue": "one single spot"
+    },
+    {
+     "kind": "caption",
+     "text": "\"…our natural and habitual enemy\"",
+     "pos": "left",
+     "cue": "natural"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "cue": "It is New Orleans",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -99,
+      27
+     ],
+     [
+      -78,
+      43
+     ]
+    ],
+    "viewTo": [
+     [
+      -97,
+      26.5
+     ],
+     [
+      -83,
+      34.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "3/8 of American territory",
+     "highlight": "3/8",
+     "pos": "bottom-left",
+     "cue": "three eighths"
+    },
+    {
+     "kind": "caption",
+     "text": "The West, held by the throat",
+     "pos": "top-right",
+     "cue": "by the throat"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "cue": "For years",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana",
+       "Viceroyalty of New Spain"
+      ],
+      "color": "green",
+      "at": 0.4
+     }
+    ],
+    "labels": [
+     {
+      "text": "Spanish territory",
+      "lon": -103,
+      "lat": 36,
+      "at": 0.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Spain was manageable",
+     "highlight": "manageable",
+     "pos": "bottom-left",
+     "cue": "manageable"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "cue": "A treaty in 1795",
+   "type": "photo",
+   "image": "assets/new-orleans.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "New Orleans (view from 1841)",
+     "pos": "top-right",
+     "at": 0.4
+    },
+    {
+     "kind": "yellow",
+     "text": "1795: the port is open",
+     "pos": "right",
+     "at": 0.9
+    },
+    {
+     "kind": "headline",
+     "text": "Happy to wait",
+     "highlight": "wait",
+     "pos": "right",
+     "cue": "happy to wait",
+     "size": 72
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "cue": "But in October 1800",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": "western-europe",
+    "viewTo": [
+     [
+      -12,
+      35
+     ],
+     [
+      20,
+      51
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Spain"
+      ],
+      "color": "green"
+     },
+     {
+      "names": [
+       "France"
+      ],
+      "color": "red",
+      "cue": "secret"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Madrid",
+      "lon": -3.7,
+      "lat": 40.42
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "October 1, 1800",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "A secret treaty",
+     "highlight": "secret",
+     "pos": "bottom-left",
+     "cue": "secret treaty"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "cue": "It handed Louisiana",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -120,
+      8
+     ],
+     [
+      22,
+      60
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "green"
+     },
+     {
+      "names": [
+       "France",
+       "Luisiana"
+      ],
+      "color": "red",
+      "cue": "back to France"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Louisiana: Spain → France",
+     "pos": "top-right",
+     "cue": "back to France"
+    },
+    {
+     "kind": "caption",
+     "text": "In return: territory in Italy",
+     "pos": "bottom-left",
+     "cue": "In return"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "cue": "When the rumor",
+   "type": "portrait",
+   "image": "assets/jefferson.jpg",
+   "name": "Thomas Jefferson",
+   "side": "left",
+   "color": true,
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -100,
+      26
+     ],
+     [
+      -68,
+      47
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Washington, 1802",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "A weak Spain was one thing",
+     "pos": "right",
+     "cue": "A weak Spain"
+    },
+    {
+     "kind": "headline",
+     "text": "Napoleon's France was another",
+     "highlight": "Napoleon's France",
+     "pos": "right",
+     "cue": "Napoleon's France",
+     "size": 66
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "cue": "The day France takes",
+   "type": "quote",
+   "text": "We must marry ourselves to the British fleet and nation",
+   "highlight": "British fleet",
+   "author": "Thomas Jefferson, April 1802"
+  },
+  {
+   "id": "s22",
+   "cue": "From a man",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -95,
+      22
+     ],
+     [
+      12,
+      60
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "United Kingdom"
+      ],
+      "color": "white",
+      "at": 0.5
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -77.04,
+       38.9
+      ],
+      "to": [
+       -0.13,
+       51.51
+      ],
+      "color": "white",
+      "bend": -0.2,
+      "at": 0.8,
+      "dur": 1.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Quite a threat",
+     "highlight": "threat",
+     "pos": "bottom-left",
+     "cue": "quite a threat"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "cue": "Then it got worse",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -99,
+      27
+     ],
+     [
+      -78,
+      43
+     ]
+    ],
+    "viewTo": [
+     [
+      -97,
+      26.5
+     ],
+     [
+      -83,
+      34.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "green"
+     }
+    ],
+    "pins": [
+     {
+      "label": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "October 1802",
+     "pos": "top-right",
+     "cue": "October 1802"
+    },
+    {
+     "kind": "headline",
+     "text": "Closed to American goods",
+     "highlight": "Closed",
+     "pos": "bottom-left",
+     "cue": "closed"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "cue": "So he sent",
+   "type": "portrait",
+   "image": "assets/monroe.jpg",
+   "name": "James Monroe",
+   "role": "Special envoy to Paris",
+   "side": "right",
+   "color": true,
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -105,
+      8
+     ],
+     [
+      22,
+      60
+     ]
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Destination: Paris",
+     "pos": "left",
+     "cue": "Paris"
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "cue": "Up to ten million",
+   "type": "stat",
+   "value": 10,
+   "prefix": "$",
+   "suffix": " MILLION",
+   "label": "For New Orleans and the Floridas",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -97,
+      26.5
+     ],
+     [
+      -83,
+      34.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s26",
+   "cue": "If France refused",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -99,
+      27
+     ],
+     [
+      -78,
+      43
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -89.2,
+       37
+      ],
+      "to": [
+       -90.2,
+       30.5
+      ],
+      "color": "white",
+      "bend": 0.05,
+      "at": 0.6,
+      "dur": 1.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Plan B: the right to use the river",
+     "pos": "bottom-left",
+     "cue": "the right"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "cue": "But Napoleon had not",
+   "type": "portrait",
+   "image": "assets/napoleon.png",
+   "name": "Napoleon Bonaparte",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "He had a plan",
+     "highlight": "plan",
+     "pos": "right",
+     "cue": "He had a plan"
+    },
+    {
+     "kind": "caption",
+     "text": "Louisiana was only half of it",
+     "pos": "right",
+     "cue": "only half"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "cue": "The other half",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -95,
+      12
+     ],
+     [
+      -58,
+      34
+     ]
+    ],
+    "viewTo": [
+     [
+      -80,
+      15
+     ],
+     [
+      -64,
+      24
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "red",
+      "cue": "here"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Cap-Français",
+      "lon": -72.2,
+      "lat": 19.76,
+      "cue": "Saint-Domingue"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Saint-Domingue",
+     "highlight": "Saint-Domingue",
+     "pos": "bottom-left",
+     "cue": "Saint-Domingue"
+    },
+    {
+     "kind": "caption",
+     "text": "Today: Haiti",
+     "pos": "top-right",
+     "cue": "Haiti"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "cue": "Its sugar",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -80,
+      15
+     ],
+     [
+      -64,
+      24
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Cap-Français",
+      "lon": -72.2,
+      "lat": 19.76
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Sugar · Coffee",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "Worked by enslaved Africans",
+     "pos": "top-right",
+     "cue": "enslaved"
+    },
+    {
+     "kind": "headline",
+     "text": "France's most prized colony",
+     "highlight": "most prized",
+     "pos": "bottom-left",
+     "cue": "most prized"
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "cue": "But since 1791",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -80,
+      15
+     ],
+     [
+      -64,
+      24
+     ]
+    ],
+    "viewTo": [
+     [
+      -95,
+      12
+     ],
+     [
+      -58,
+      34
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "1791",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "The enslaved rise up",
+     "highlight": "rise up",
+     "pos": "bottom-left",
+     "cue": "revolt"
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "cue": "And under a former",
+   "type": "portrait",
+   "image": "assets/louverture.jpg",
+   "name": "Toussaint Louverture",
+   "role": "Leader of the revolution",
+   "side": "right",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -80,
+      15
+     ],
+     [
+      -64,
+      24
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "They ran the island themselves",
+     "pos": "left",
+     "cue": "they now ran"
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "cue": "Napoleon wanted it back",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -105,
+      8
+     ],
+     [
+      22,
+      60
+     ]
+    ],
+    "viewTo": [
+     [
+      -95,
+      12
+     ],
+     [
+      -58,
+      34
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "red"
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "red"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       2.35,
+       48.86
+      ],
+      "to": [
+       -72.2,
+       19.76
+      ],
+      "color": "red",
+      "bend": 0.15,
+      "at": 0.3,
+      "dur": 1.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Sugar cannot feed an island",
+     "highlight": "cannot feed",
+     "pos": "bottom-left",
+     "cue": "cannot feed itself"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "cue": "That was Louisiana's job",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -95,
+      12
+     ],
+     [
+      -58,
+      34
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "red"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -90.07,
+       29.95
+      ],
+      "to": [
+       -72.2,
+       19.76
+      ],
+      "color": "yellow",
+      "bend": -0.2,
+      "cue": "Food and timber",
+      "dur": 1.5
+     }
+    ],
+    "pins": [
+     {
+      "label": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Food and timber",
+     "pos": "top-right",
+     "cue": "Food and timber"
+    },
+    {
+     "kind": "headline",
+     "text": "One could not work without the other",
+     "highlight": "without the other",
+     "pos": "bottom-left",
+     "cue": "One could not",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "cue": "So in early 1802",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -105,
+      8
+     ],
+     [
+      22,
+      60
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "red"
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "yellow"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -4.5,
+       48.4
+      ],
+      "to": [
+       -72.2,
+       19.76
+      ],
+      "color": "red",
+      "bend": 0.15,
+      "at": 0.4,
+      "dur": 2.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Early 1802",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "A French army lands",
+     "pos": "bottom-left",
+     "cue": "landed"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "cue": "led by Napoleon's",
+   "type": "portrait",
+   "image": "assets/leclerc.jpg",
+   "name": "Charles Leclerc",
+   "role": "Napoleon's brother-in-law",
+   "side": "right",
+   "color": true,
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -80,
+      15
+     ],
+     [
+      -64,
+      24
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s36",
+   "cue": "At first",
+   "type": "photo",
+   "image": "assets/battle.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Saint-Domingue (painted 1845)",
+     "pos": "top-right",
+     "at": 0.4
+    },
+    {
+     "kind": "yellow",
+     "text": "Louverture: seized and shipped to France",
+     "pos": "right",
+     "cue": "Louverture was seized",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "cue": "Then summer came",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -80,
+      15
+     ],
+     [
+      -64,
+      24
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Summer 1802",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "Yellow fever",
+     "highlight": "Yellow fever",
+     "pos": "bottom-left",
+     "cue": "yellow fever"
+    },
+    {
+     "kind": "caption",
+     "text": "Soldiers died by the thousands",
+     "pos": "bottom-left",
+     "cue": "Soldiers died"
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "cue": "The revolutionaries",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -80,
+      15
+     ],
+     [
+      -64,
+      24
+     ]
+    ],
+    "viewTo": [
+     [
+      -95,
+      12
+     ],
+     [
+      -58,
+      34
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Fighting to stay free",
+     "highlight": "stay free",
+     "pos": "bottom-left",
+     "cue": "fighting"
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "cue": "In November",
+   "type": "portrait",
+   "image": "assets/leclerc.jpg",
+   "name": "Charles Leclerc",
+   "role": "1772 – 1802",
+   "side": "left",
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Died of yellow fever",
+     "pos": "right",
+     "cue": "killed"
+    },
+    {
+     "kind": "caption",
+     "text": "November 2, 1802",
+     "pos": "right",
+     "cue": "killed"
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "cue": "Tens of thousands",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -105,
+      8
+     ],
+     [
+      22,
+      60
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "red"
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Tens of thousands never came home",
+     "highlight": "never came home",
+     "pos": "bottom-left",
+     "at": 0.3,
+     "size": 74
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "cue": "By the spring",
+   "type": "portrait",
+   "image": "assets/napoleon.png",
+   "name": "Napoleon Bonaparte",
+   "side": "right",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Spring 1803",
+     "pos": "top-left",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "A colony he could not retake",
+     "pos": "left",
+     "cue": "a colony"
+    },
+    {
+     "kind": "yellow",
+     "text": "A farm with nothing left to feed",
+     "pos": "left",
+     "cue": "a farm"
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "cue": "And one more problem",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": "western-europe",
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "United Kingdom"
+      ],
+      "color": "white",
+      "cue": "Britain"
+     }
+    ],
+    "pins": [
+     {
+      "label": "London",
+      "lon": -0.13,
+      "lat": 51.51,
+      "cue": "Britain"
+     },
+     {
+      "label": "Paris",
+      "lon": 2.35,
+      "lat": 48.86
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Peace with Britain was collapsing",
+     "highlight": "collapsing",
+     "pos": "bottom-left",
+     "cue": "Peace with Britain",
+     "size": 74
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "cue": "The moment war",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -105,
+      8
+     ],
+     [
+      22,
+      60
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United Kingdom"
+      ],
+      "color": "white"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "red"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -5,
+       49.5
+      ],
+      "to": [
+       -89,
+       28.5
+      ],
+      "color": "white",
+      "bend": 0.2,
+      "cue": "Royal Navy",
+      "dur": 2.2
+     }
+    ],
+    "pins": [
+     {
+      "label": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The Royal Navy could simply take it",
+     "pos": "bottom-left",
+     "cue": "simply take it"
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "cue": "So he made",
+   "type": "portrait",
+   "image": "assets/napoleon.png",
+   "name": "Napoleon Bonaparte",
+   "side": "left",
+   "color": true,
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A cold calculation",
+     "highlight": "cold",
+     "pos": "right",
+     "cue": "cold calculation"
+    },
+    {
+     "kind": "caption",
+     "text": "Sell it. Fill the war chest.",
+     "pos": "right",
+     "cue": "Better to sell"
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "cue": "According to his",
+   "type": "portrait",
+   "image": "assets/marbois.jpg",
+   "name": "François Barbé-Marbois",
+   "role": "Finance minister",
+   "side": "right"
+  },
+  {
+   "id": "s46",
+   "cue": "I renounce",
+   "type": "quote",
+   "text": "I renounce Louisiana",
+   "highlight": "renounce",
+   "author": "Napoleon, as recalled by Barbé-Marbois"
+  },
+  {
+   "id": "s47",
+   "cue": "Which brings us",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": "western-europe",
+    "viewTo": "france",
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "red"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Paris",
+      "lon": 2.35,
+      "lat": 48.86
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Paris · April 11, 1803",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "cue": "Robert Livingston",
+   "type": "portrait",
+   "image": "assets/livingston.jpg",
+   "name": "Robert Livingston",
+   "role": "U.S. minister to France",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "He said no",
+     "highlight": "no",
+     "pos": "right",
+     "cue": "he said no"
+    },
+    {
+     "kind": "yellow",
+     "text": "\"Only New Orleans\"",
+     "pos": "right",
+     "cue": "extended only"
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "cue": "James Monroe arrived",
+   "type": "portrait",
+   "image": "assets/monroe.jpg",
+   "name": "James Monroe",
+   "side": "right",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "April 12 · one day late",
+     "pos": "top-left",
+     "at": 0.4
+    },
+    {
+     "kind": "headline",
+     "text": "A different negotiation",
+     "highlight": "different",
+     "pos": "left",
+     "cue": "completely different",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "cue": "They haggled",
+   "type": "stat",
+   "value": 15,
+   "prefix": "$",
+   "suffix": " MILLION",
+   "label": "The final price",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s51",
+   "cue": "Eleven and a quarter",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "$11.25M · the territory",
+     "pos": "bottom-left",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "$3.75M · French debts to Americans",
+     "pos": "bottom-left",
+     "cue": "The rest"
+    }
+   ]
+  },
+  {
+   "id": "s52",
+   "cue": "There was just one",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -105,
+      8
+     ],
+     [
+      22,
+      60
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Paris",
+      "lon": 2.35,
+      "lat": 48.86
+     },
+     {
+      "label": "Washington",
+      "lon": -77.04,
+      "lat": 38.9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "No permission",
+     "highlight": "No permission",
+     "pos": "bottom-left",
+     "cue": "Neither man"
+    },
+    {
+     "kind": "caption",
+     "text": "Sent to buy a city · limit $10M",
+     "pos": "top-right",
+     "cue": "They had been sent"
+    }
+   ]
+  },
+  {
+   "id": "s53",
+   "cue": "Writing home",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -105,
+      8
+     ],
+     [
+      22,
+      60
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Paris",
+      "lon": 2.35,
+      "lat": 48.86
+     },
+     {
+      "label": "Washington",
+      "lon": -77.04,
+      "lat": 38.9
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       2.35,
+       48.86
+      ],
+      "to": [
+       -77.04,
+       38.9
+      ],
+      "color": "white",
+      "bend": -0.18,
+      "at": 0.2,
+      "dur": 2.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "An answer would take months",
+     "pos": "bottom-left",
+     "cue": "take months"
+    },
+    {
+     "kind": "yellow",
+     "text": "Napoleon might change his mind",
+     "pos": "bottom-left",
+     "cue": "Napoleon might"
+    }
+   ]
+  },
+  {
+   "id": "s54",
+   "cue": "So they signed",
+   "type": "photo",
+   "image": "assets/treaty.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "So they signed",
+     "highlight": "signed",
+     "pos": "right",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "Dated April 30, 1803",
+     "pos": "right",
+     "cue": "The treaty is dated"
+    }
+   ]
+  },
+  {
+   "id": "s55",
+   "cue": "Now America had",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "America did not have $15 million",
+     "highlight": "did not have",
+     "pos": "bottom-left",
+     "cue": "did not have",
+     "size": 74
+    },
+    {
+     "kind": "caption",
+     "text": "It paid in government bonds",
+     "pos": "top-right",
+     "cue": "government bonds"
+    }
+   ]
+  },
+  {
+   "id": "s56",
+   "cue": "But Napoleon wanted cash",
+   "type": "portrait",
+   "image": "assets/napoleon.png",
+   "name": "Napoleon Bonaparte",
+   "side": "right",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "He wanted cash",
+     "highlight": "cash",
+     "pos": "left",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "The solution was almost absurd",
+     "pos": "left",
+     "cue": "The solution"
+    }
+   ]
+  },
+  {
+   "id": "s57",
+   "cue": "Two banks",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -9,
+      46
+     ],
+     [
+      11,
+      55.5
+     ]
+    ],
+    "pins": [
+     {
+      "label": "Amsterdam · Hope & Co.",
+      "lon": 4.9,
+      "lat": 52.37,
+      "cue": "Amsterdam"
+     },
+     {
+      "label": "London · Barings",
+      "lon": -0.13,
+      "lat": 51.51,
+      "cue": "Barings"
+     },
+     {
+      "label": "Paris",
+      "lon": 2.35,
+      "lat": 48.86
+     }
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Two banks bought the bonds",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s58",
+   "cue": "A British bank",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -9,
+      46
+     ],
+     [
+      11,
+      55.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "France"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "United Kingdom"
+      ],
+      "color": "white"
+     }
+    ],
+    "pins": [
+     {
+      "label": "London · Barings",
+      "lon": -0.13,
+      "lat": 51.51
+     },
+     {
+      "label": "Paris",
+      "lon": 2.35,
+      "lat": 48.86
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -0.13,
+       51.51
+      ],
+      "to": [
+       2.35,
+       48.86
+      ],
+      "color": "yellow",
+      "bend": 0.25,
+      "cue": "financing",
+      "dur": 1.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A British bank paid Napoleon",
+     "highlight": "British bank",
+     "pos": "bottom-left",
+     "at": 0.3,
+     "size": 76
+    },
+    {
+     "kind": "caption",
+     "text": "…as Britain went to war with him",
+     "pos": "top-right",
+     "cue": "just as"
+    }
+   ]
+  },
+  {
+   "id": "s59",
+   "cue": "Back home",
+   "type": "portrait",
+   "image": "assets/jefferson.jpg",
+   "name": "Thomas Jefferson",
+   "side": "left",
+   "color": true,
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -100,
+      26
+     ],
+     [
+      -68,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Washington, 1803",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "A problem of his own",
+     "highlight": "problem",
+     "pos": "right",
+     "cue": "problem",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s60",
+   "cue": "He had built",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -100,
+      26
+     ],
+     [
+      -68,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Washington",
+      "lon": -77.04,
+      "lat": 38.9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Only what the Constitution spells out",
+     "pos": "bottom-left",
+     "cue": "only what"
+    },
+    {
+     "kind": "caption",
+     "text": "Buy foreign territory? Not in there.",
+     "pos": "bottom-left",
+     "cue": "nowhere"
+    }
+   ]
+  },
+  {
+   "id": "s61",
+   "cue": "He called the purchase",
+   "type": "quote",
+   "text": "An act beyond the Constitution",
+   "highlight": "beyond the Constitution",
+   "author": "Thomas Jefferson, 1803"
+  },
+  {
+   "id": "s62",
+   "cue": "His cabinet warned",
+   "type": "portrait",
+   "image": "assets/jefferson.jpg",
+   "name": "Thomas Jefferson",
+   "side": "right",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "His cabinet: there is no time",
+     "pos": "left",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "He let it go",
+     "highlight": "let it go",
+     "pos": "left",
+     "cue": "He let it go"
+    }
+   ]
+  },
+  {
+   "id": "s63",
+   "cue": "The Senate approved",
+   "type": "stat",
+   "value": 24,
+   "suffix": " – 7",
+   "label": "Senate vote · October 20, 1803",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -100,
+      26
+     ],
+     [
+      -68,
+      47
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s64",
+   "cue": "The handover was",
+   "type": "chapter",
+   "number": "New Orleans · 1803",
+   "title": "The handover"
+  },
+  {
+   "id": "s65",
+   "cue": "France had never actually",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -97,
+      26.5
+     ],
+     [
+      -83,
+      34.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "green"
+     }
+    ],
+    "pins": [
+     {
+      "label": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Still run by Spanish officials",
+     "pos": "bottom-left",
+     "cue": "Spanish officials"
+    }
+   ]
+  },
+  {
+   "id": "s66",
+   "cue": "So on November",
+   "type": "timeline",
+   "events": [
+    {
+     "year": "Nov 30",
+     "label": "Spain gives it to France",
+     "at": 0.3
+    },
+    {
+     "year": "Dec 20",
+     "label": "France gives it to the U.S.",
+     "cue": "Twenty days later"
+    }
+   ]
+  },
+  {
+   "id": "s67",
+   "cue": "France gave it to",
+   "type": "photo",
+   "image": "assets/flag-raising.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "New Orleans · Dec 20, 1803",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "(painted 1902)",
+     "pos": "top-right",
+     "at": 0.4,
+     "size": 30
+    },
+    {
+     "kind": "yellow",
+     "text": "French for 20 days",
+     "pos": "right",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s68",
+   "cue": "Upriver",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -99,
+      27
+     ],
+     [
+      -78,
+      43
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "pins": [
+     {
+      "label": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95
+     },
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63,
+      "at": 0.5
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -90.2,
+       30.5
+      ],
+      "to": [
+       -90.2,
+       38.1
+      ],
+      "color": "white",
+      "bend": 0.06,
+      "at": 0.6,
+      "dur": 2.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "St. Louis · March 1804",
+     "pos": "top-right",
+     "cue": "March"
+    }
+   ]
+  },
+  {
+   "id": "s69",
+   "cue": "There the Spanish",
+   "type": "timeline",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -99,
+      27
+     ],
+     [
+      -78,
+      43
+     ]
+    ],
+    "pins": [
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63
+     }
+    ]
+   },
+   "events": [
+    {
+     "year": "Spain",
+     "label": "Flag comes down",
+     "cue": "Spanish flag"
+    },
+    {
+     "year": "France",
+     "label": "Flag goes up",
+     "cue": "French flag"
+    },
+    {
+     "year": "USA",
+     "label": "One day later",
+     "cue": "American flag"
+    }
+   ]
+  },
+  {
+   "id": "s70",
+   "cue": "Eight hundred",
+   "type": "stat",
+   "value": 828000,
+   "label": "Square miles",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s71",
+   "cue": "From the Gulf",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Gulf of Mexico",
+      "lon": -90,
+      "lat": 25.3,
+      "at": 0.2
+     },
+     {
+      "text": "Canada",
+      "lon": -100,
+      "lat": 51,
+      "cue": "Canada"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -92,
+       30.5
+      ],
+      "to": [
+       -101,
+       48.3
+      ],
+      "color": "white",
+      "bend": 0.08,
+      "at": 0.4,
+      "dur": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "id": "s72",
+   "cue": "But look closely",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "viewTo": [
+     [
+      -116,
+      27
+     ],
+     [
+      -84,
+      51
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "What was actually bought?",
+     "highlight": "actually bought",
+     "pos": "bottom-left",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s73",
+   "cue": "France had never controlled",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -116,
+      27
+     ],
+     [
+      -84,
+      51
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Osage",
+      "lon": -94.3,
+      "lat": 37.6,
+      "cue": "The Osage"
+     },
+     {
+      "text": "Sioux",
+      "lon": -99,
+      "lat": 45,
+      "cue": "The Sioux"
+     },
+     {
+      "text": "Pawnee",
+      "lon": -99,
+      "lat": 41,
+      "cue": "The Pawnee"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "It belonged to those who lived on it",
+     "pos": "top-right",
+     "cue": "It belonged"
+    }
+   ]
+  },
+  {
+   "id": "s74",
+   "cue": "What America purchased",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -116,
+      27
+     ],
+     [
+      -84,
+      51
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Osage",
+      "lon": -94.3,
+      "lat": 37.6
+     },
+     {
+      "text": "Sioux",
+      "lon": -99,
+      "lat": 45
+     },
+     {
+      "text": "Pawnee",
+      "lon": -99,
+      "lat": 41
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "America bought a claim",
+     "highlight": "a claim",
+     "pos": "bottom-left",
+     "cue": "a claim"
+    },
+    {
+     "kind": "caption",
+     "text": "The sole right to take the land",
+     "pos": "top-right",
+     "cue": "The sole right"
+    }
+   ]
+  },
+  {
+   "id": "s75",
+   "cue": "One historian",
+   "type": "stat",
+   "value": 2.6,
+   "prefix": "$",
+   "suffix": " BILLION",
+   "label": "Paid to Native nations, 1804–2012",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s76",
+   "cue": "And the island that",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -95,
+      12
+     ],
+     [
+      -58,
+      34
+     ]
+    ],
+    "viewTo": [
+     [
+      -80,
+      15
+     ],
+     [
+      -64,
+      24
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "And the island?",
+     "highlight": "island",
+     "pos": "bottom-left",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s76b",
+   "cue": "On January first",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -80,
+      15
+     ],
+     [
+      -64,
+      24
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "points": [
+       [
+        -73.45,
+        19.92
+       ],
+       [
+        -72.8,
+        19.95
+       ],
+       [
+        -72.2,
+        19.76
+       ],
+       [
+        -71.75,
+        19.7
+       ],
+       [
+        -71.7,
+        19.1
+       ],
+       [
+        -71.95,
+        18.6
+       ],
+       [
+        -71.75,
+        18.05
+       ],
+       [
+        -72.6,
+        18.15
+       ],
+       [
+        -73.4,
+        18.25
+       ],
+       [
+        -73.9,
+        18.03
+       ],
+       [
+        -74.45,
+        18.33
+       ],
+       [
+        -74.42,
+        18.65
+       ],
+       [
+        -73.7,
+        18.55
+       ],
+       [
+        -72.75,
+        18.43
+       ],
+       [
+        -72.35,
+        18.53
+       ],
+       [
+        -72.75,
+        19
+       ],
+       [
+        -72.8,
+        19.4
+       ],
+       [
+        -73.1,
+        19.65
+       ],
+       [
+        -73.45,
+        19.72
+       ]
+      ],
+      "color": "yellow",
+      "cue": "declared independence"
+     }
+    ],
+    "pins": [
+     {
+      "label": "New Orleans",
+      "lon": -90.07,
+      "lat": 29.95
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "January 1, 1804",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "Haiti",
+     "highlight": "Haiti",
+     "pos": "bottom-left",
+     "cue": "They named"
+    }
+   ]
+  },
+  {
+   "id": "s77",
+   "cue": "Napoleon lost",
+   "type": "portrait",
+   "image": "assets/napoleon.png",
+   "name": "Napoleon Bonaparte",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "Lost a colony",
+     "pos": "right",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "Sold an empire",
+     "pos": "right",
+     "cue": "sold an empire"
+    }
+   ]
+  },
+  {
+   "id": "s78",
+   "cue": "America went shopping",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "blue",
+      "cue": "continental power"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A continental power",
+     "highlight": "continental",
+     "pos": "bottom-left",
+     "cue": "continental power"
+    },
+    {
+     "kind": "caption",
+     "text": "None of it was the plan",
+     "pos": "top-right",
+     "cue": "none of it"
+    }
+   ]
+  },
+  {
+   "id": "s79",
+   "cue": "So what did Americans",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -118,
+      22
+     ],
+     [
+      -62,
+      52
+     ]
+    ],
+    "viewTo": [
+     [
+      -126,
+      34
+     ],
+     [
+      -86,
+      51
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -90.2,
+       38.63
+      ],
+      "to": [
+       -123.8,
+       46.2
+      ],
+      "color": "white",
+      "bend": -0.15,
+      "cue": "finally went",
+      "dur": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "That story is next",
+     "highlight": "next",
+     "pos": "bottom-left",
+     "cue": "That story"
+    },
+    {
+     "kind": "caption",
+     "text": "Subscribe",
+     "pos": "top-right",
+     "cue": "Subscribe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6070 @@
+{
+ "title": "Lewis & Clark Were Sent to Find a River That Didn't Exist",
+ "intro": "inserts/channel-intro/out/channel-intro.mp4",
+ "thumbnail": {
+  "map": {
+   "basemap": "1800",
+   "view": [
+    [
+     -126,
+     36
+    ],
+    [
+     -92,
+     52
+    ]
+   ],
+   "highlights": [
+    {
+     "names": [
+      "United States of America"
+     ],
+     "color": "blue"
+    }
+   ],
+   "shapes": [
+    {
+     "points": [
+      [
+       -117,
+       49.3
+      ],
+      [
+       -112.6,
+       49.3
+      ],
+      [
+       -110.6,
+       46.2
+      ],
+      [
+       -109.2,
+       44
+      ],
+      [
+       -106.2,
+       41
+      ],
+      [
+       -105.2,
+       38.2
+      ],
+      [
+       -108,
+       38.2
+      ],
+      [
+       -110.6,
+       41
+      ],
+      [
+       -113.2,
+       43.4
+      ],
+      [
+       -115.6,
+       45.4
+      ],
+      [
+       -117,
+       47.5
+      ]
+     ],
+     "color": "white",
+     "pattern": "mountains"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -94.6,
+       39.1
+      ],
+      [
+       -95.9,
+       41.25
+      ],
+      [
+       -96.38,
+       42.46
+      ],
+      [
+       -100.35,
+       44.37
+      ],
+      [
+       -101.27,
+       47.3
+      ],
+      [
+       -104,
+       48
+      ],
+      [
+       -106.4,
+       48
+      ],
+      [
+       -111.3,
+       47.5
+      ]
+     ],
+     "color": "yellow",
+     "at": 0,
+     "dur": 0.01
+    }
+   ]
+  },
+  "text": "The map was wrong",
+  "highlight": "wrong",
+  "stamp": "No river",
+  "stampAt": [
+   29,
+   22
+  ],
+  "image": "assets/lewis.jpg",
+  "side": "right",
+  "size": 170
+ },
+ "music": [
+  {
+   "cue": "August twelfth",
+   "mood": "intrigue",
+   "track": "Tempting Secrets"
+  },
+  {
+   "cue": "January 1803",
+   "mood": "period",
+   "track": "Americana"
+  },
+  {
+   "cue": "Lewis chooses",
+   "mood": "epic",
+   "track": "Lost Frontier"
+  },
+  {
+   "cue": "By late autumn",
+   "mood": "neutral",
+   "track": "Deliberate Thought"
+  },
+  {
+   "cue": "What Lewis and Clark do not know",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "Spring 1805",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "Which brings us back",
+   "mood": "dark",
+   "track": "Long Note Two"
+  },
+  {
+   "cue": "The worst is still ahead",
+   "mood": "tension",
+   "track": "Stormfront"
+  },
+  {
+   "cue": "The Nez Perce feed them",
+   "mood": "hopeful",
+   "track": "Ascending the Vale"
+  },
+  {
+   "cue": "They need a place",
+   "mood": "period",
+   "track": "Americana"
+  },
+  {
+   "cue": "In March 1806",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "On September twenty-third",
+   "mood": "epic",
+   "track": "Lost Frontier"
+  },
+  {
+   "cue": "And they had survived",
+   "mood": "sad",
+   "track": "Wounded"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "cue": "August twelfth",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -119,
+      42.5
+     ],
+     [
+      -107,
+      49.5
+     ]
+    ],
+    "viewTo": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Lemhi Pass",
+      "lon": -113.44,
+      "lat": 44.97,
+      "at": 0.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "August 12, 1805",
+     "pos": "top-right",
+     "at": 0.4
+    },
+    {
+     "kind": "headline",
+     "text": "A ridge in the Rocky Mountains",
+     "highlight": "ridge",
+     "pos": "bottom-left",
+     "at": 1.4,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s01b",
+   "cue": "For fifteen months",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117,
+      37
+     ],
+     [
+      -88,
+      50
+     ]
+    ],
+    "viewTo": [
+     [
+      -119,
+      42.5
+     ],
+     [
+      -107,
+      49.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.2,
+      "dur": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Fifteen months up the Missouri",
+     "highlight": "Fifteen months",
+     "pos": "bottom-left",
+     "at": 0.4,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "cue": "On the other side",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "viewTo": [
+     [
+      -126.5,
+      43
+     ],
+     [
+      -111,
+      49.5
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Lemhi Pass",
+      "lon": -113.44,
+      "lat": 44.97
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -114.2,
+       45.3
+      ],
+      "to": [
+       -123.2,
+       46.1
+      ],
+      "color": "blue",
+      "bend": -0.12,
+      "cue": "a river flowing",
+      "dur": 2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "He expects a river",
+     "highlight": "a river",
+     "pos": "bottom-left",
+     "cue": "he expects"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "cue": "He reaches the top",
+   "type": "portrait",
+   "image": "assets/lewis.jpg",
+   "name": "Meriwether Lewis",
+   "role": "Captain, U.S. Army",
+   "side": "right",
+   "color": true,
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "He sees mountains",
+     "highlight": "mountains",
+     "pos": "left",
+     "cue": "he sees mountains"
+    },
+    {
+     "kind": "yellow",
+     "text": "\"Immense ranges of high mountains\"",
+     "pos": "left",
+     "cue": "Immense ranges"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "cue": "The river he was sent",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Rocky Mountains",
+      "lon": -111.5,
+      "lat": 43.5,
+      "at": 0.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The river does not exist",
+     "highlight": "does not exist",
+     "pos": "bottom-left",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "Sent by the president himself",
+     "pos": "top-right",
+     "cue": "the man who sent"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "cue": "January 1803",
+   "type": "chapter",
+   "number": "Washington · January 1803",
+   "title": "A confidential request"
+  },
+  {
+   "id": "s06",
+   "cue": "Thomas Jefferson sends",
+   "type": "portrait",
+   "image": "assets/jefferson.jpg",
+   "name": "Thomas Jefferson",
+   "role": "President of the United States",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Confidential message to Congress",
+     "pos": "right",
+     "at": 0.5
+    },
+    {
+     "kind": "headline",
+     "text": "He asks for $2,500",
+     "highlight": "$2,500",
+     "pos": "right",
+     "cue": "twenty-five hundred"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "cue": "It is confidential",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Viceroyalty of New Spain"
+      ],
+      "color": "green",
+      "cue": "claimed by"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "red",
+      "cue": "claimed by"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Spain",
+      "lon": -106,
+      "lat": 34.5,
+      "cue": "claimed by"
+     },
+     {
+      "text": "France",
+      "lon": -100.5,
+      "lat": 42,
+      "cue": "claimed by"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Land claimed by other empires",
+     "pos": "bottom-left",
+     "cue": "claimed by"
+    },
+    {
+     "kind": "yellow",
+     "text": "The Louisiana Purchase: not yet",
+     "pos": "bottom-left",
+     "cue": "has not happened"
+    }
+   ]
+  },
+  {
+   "id": "s08a",
+   "cue": "Jefferson's orders",
+   "type": "portrait",
+   "image": "assets/jefferson.jpg",
+   "name": "Thomas Jefferson",
+   "side": "right",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Orders to Captain Lewis · June 1803",
+     "pos": "left",
+     "at": 0.4
+    },
+    {
+     "kind": "headline",
+     "text": "Precise orders",
+     "highlight": "Precise",
+     "pos": "left",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "cue": "Find the most direct",
+   "type": "quote",
+   "text": "The most direct and practicable water communication across this continent",
+   "highlight": "water communication",
+   "author": "Jefferson's instructions to Lewis, June 20, 1803"
+  },
+  {
+   "id": "s09",
+   "cue": "A water route",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A water route",
+     "highlight": "water route",
+     "pos": "bottom-left",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "The hope was simple",
+     "pos": "top-right",
+     "cue": "The hope"
+    }
+   ]
+  },
+  {
+   "id": "s09b",
+   "cue": "Follow the Missouri",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -90.2,
+       38.63
+      ],
+      "to": [
+       -111.5,
+       46
+      ],
+      "color": "blue",
+      "bend": -0.16,
+      "dur": 2,
+      "at": 0.2
+     },
+     {
+      "from": [
+       -113.6,
+       45.6
+      ],
+      "to": [
+       -123.6,
+       46.1
+      ],
+      "color": "blue",
+      "bend": -0.14,
+      "cue": "float down",
+      "dur": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "text": "Missouri",
+      "lon": -101,
+      "lat": 44.2,
+      "at": 0.4
+     },
+     {
+      "text": "Columbia",
+      "lon": -119.2,
+      "lat": 47.6,
+      "cue": "float down"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Follow the Missouri",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "Carry the boats across",
+     "pos": "bottom-left",
+     "cue": "carry the boats"
+    },
+    {
+     "kind": "yellow",
+     "text": "Float down the Columbia",
+     "pos": "bottom-left",
+     "cue": "float down"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "cue": "Lewis chooses",
+   "type": "portrait",
+   "image": "assets/clark.jpg",
+   "name": "William Clark",
+   "role": "Co-commander",
+   "side": "right",
+   "color": true,
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -106,
+      36
+     ],
+     [
+      -86,
+      49.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "id": "s10b",
+   "cue": "In May 1804",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -97,
+      35
+     ],
+     [
+      -84,
+      43
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Camp Dubois",
+      "lon": -90.1,
+      "lat": 38.8,
+      "at": 0.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "May 14, 1804",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "They set off",
+     "highlight": "set off",
+     "pos": "bottom-left",
+     "cue": "they set off"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "cue": "About four dozen",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -106,
+      36
+     ],
+     [
+      -86,
+      49.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Four dozen men, three boats",
+     "highlight": "three boats",
+     "pos": "bottom-left",
+     "at": 0.3,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "cue": "And one enormous problem",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -106,
+      36
+     ],
+     [
+      -86,
+      49.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -101.27,
+       47.3
+      ],
+      "to": [
+       -91.2,
+       39.2
+      ],
+      "color": "blue",
+      "bend": 0.14,
+      "cue": "flows the wrong way",
+      "dur": 1.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The Missouri flows the wrong way",
+     "pos": "top-right",
+     "cue": "flows the wrong way"
+    },
+    {
+     "kind": "headline",
+     "text": "Every mile west is upstream",
+     "highlight": "upstream",
+     "pos": "bottom-left",
+     "cue": "Every mile",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "cue": "They fight the current",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -106,
+      36
+     ],
+     [
+      -86,
+      49.5
+     ]
+    ],
+    "viewTo": [
+     [
+      -109,
+      41
+     ],
+     [
+      -93,
+      50
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.3,
+      "dur": 3.5
+     }
+    ],
+    "pins": [
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63
+     },
+     {
+      "label": "Sgt. Floyd dies",
+      "lon": -96.38,
+      "lat": 42.46,
+      "cue": "Sergeant Charles Floyd"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "August 20, 1804",
+     "pos": "top-right",
+     "cue": "In August"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "cue": "He is the only man",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -109,
+      41
+     ],
+     [
+      -93,
+      50
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Sgt. Floyd dies",
+      "lon": -96.38,
+      "lat": 42.46
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The only man they lose",
+     "highlight": "only",
+     "pos": "bottom-left",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "cue": "By late autumn",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -109,
+      41
+     ],
+     [
+      -93,
+      50
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.3,
+      "dur": 3
+     }
+    ],
+    "pins": [
+     {
+      "label": "Fort Mandan",
+      "lon": -101.27,
+      "lat": 47.3,
+      "cue": "build a fort"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Mandan · Hidatsa",
+      "lon": -101.3,
+      "lat": 48.3,
+      "cue": "Mandan and Hidatsa"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Winter 1804–05",
+     "pos": "top-right",
+     "cue": "wait out"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "cue": "And here they make",
+   "type": "photo",
+   "image": "assets/mandan.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "A Mandan village (print, 1830s)",
+     "pos": "top-right",
+     "at": 0.4,
+     "size": 34
+    },
+    {
+     "kind": "headline",
+     "text": "The best decision",
+     "highlight": "best decision",
+     "pos": "right",
+     "at": 0.6,
+     "size": 72
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "cue": "They hire a French",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -109,
+      41
+     ],
+     [
+      -93,
+      50
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Fort Mandan",
+      "lon": -101.27,
+      "lat": 47.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Toussaint Charbonneau · interpreter",
+     "pos": "top-right",
+     "cue": "Toussaint"
+    }
+   ]
+  },
+  {
+   "id": "s17b",
+   "cue": "He brings his wife",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -109,
+      41
+     ],
+     [
+      -93,
+      50
+     ]
+    ],
+    "viewTo": [
+     [
+      -118,
+      41
+     ],
+     [
+      -98,
+      50
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Fort Mandan",
+      "lon": -101.27,
+      "lat": 47.3
+     }
+    ],
+    "labels": [
+     {
+      "text": "Shoshone homeland",
+      "lon": -113.6,
+      "lat": 44.4,
+      "cue": "young Shoshone"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "A young Shoshone woman",
+     "pos": "top-right",
+     "cue": "young Shoshone"
+    },
+    {
+     "kind": "headline",
+     "text": "Sacagawea",
+     "highlight": "Sacagawea",
+     "pos": "bottom-left",
+     "cue": "Her name is"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "cue": "That February",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -109,
+      41
+     ],
+     [
+      -93,
+      50
+     ]
+    ],
+    "viewTo": [
+     [
+      -117,
+      41
+     ],
+     [
+      -95,
+      51
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.3,
+      "dur": 2,
+      "cue": "In April"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Fort Mandan",
+      "lon": -101.27,
+      "lat": 47.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "February 1805: a son is born",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "April 1805: they head west",
+     "pos": "bottom-left",
+     "cue": "In April"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "cue": "What Lewis and Clark do not know",
+   "type": "chapter",
+   "number": "Meanwhile",
+   "title": "Hunted"
+  },
+  {
+   "id": "s20",
+   "cue": "The highest-ranking general",
+   "type": "portrait",
+   "image": "assets/wilkinson.jpg",
+   "name": "James Wilkinson",
+   "role": "Commanding general, U.S. Army",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "A paid agent of Spain",
+     "pos": "right",
+     "cue": "paid agent"
+    }
+   ]
+  },
+  {
+   "id": "s20b",
+   "cue": "In March 1804",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -115,
+      30
+     ],
+     [
+      -87,
+      49
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Viceroyalty of New Spain"
+      ],
+      "color": "green"
+     }
+    ],
+    "pins": [
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63
+     },
+     {
+      "label": "Santa Fe",
+      "lon": -105.94,
+      "lat": 35.69,
+      "cue": "the Spanish"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -90.2,
+       38.63
+      ],
+      "to": [
+       -105.4,
+       35.9
+      ],
+      "color": "green",
+      "bend": 0.18,
+      "cue": "he warns",
+      "dur": 1.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "March 1804: he warns the Spanish",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "\"Stop Captain Lewis\"",
+     "pos": "bottom-left",
+     "cue": "to stop Captain"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "cue": "Spain agrees",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -115,
+      30
+     ],
+     [
+      -87,
+      49
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Viceroyalty of New Spain"
+      ],
+      "color": "green"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Santa Fe",
+      "lon": -105.94,
+      "lat": 35.69
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       -105.94,
+       35.69
+      ],
+      "to": [
+       -99.5,
+       40.3
+      ],
+      "color": "green",
+      "bend": 0.12,
+      "cue": "From Santa Fe",
+      "dur": 1.6
+     },
+     {
+      "from": [
+       -105.94,
+       35.69
+      ],
+      "to": [
+       -97.5,
+       43
+      ],
+      "color": "green",
+      "bend": -0.1,
+      "cue": "expedition after expedition",
+      "dur": 1.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Spanish patrols from Santa Fe",
+     "pos": "top-right",
+     "cue": "From Santa Fe"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "cue": "They never find them",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -115,
+      30
+     ],
+     [
+      -87,
+      49
+     ]
+    ],
+    "viewTo": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Viceroyalty of New Spain"
+      ],
+      "color": "green"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": []
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "They never find them",
+     "highlight": "never",
+     "pos": "bottom-left",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "The West is simply too big",
+     "pos": "top-right",
+     "cue": "simply too big"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "cue": "Spring 1805",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117,
+      41
+     ],
+     [
+      -95,
+      51
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.3,
+      "dur": 4.5
+     }
+    ],
+    "pins": [
+     {
+      "label": "Fort Mandan",
+      "lon": -101.27,
+      "lat": 47.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Spring 1805",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "Country no American has mapped",
+     "pos": "bottom-left",
+     "cue": "no American"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "cue": "In June",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117,
+      41
+     ],
+     [
+      -95,
+      51
+     ]
+    ],
+    "viewTo": [
+     [
+      -119,
+      42.5
+     ],
+     [
+      -107,
+      49.5
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Great Falls",
+      "lon": -111.3,
+      "lat": 47.5,
+      "cue": "The Great Falls"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The Great Falls of the Missouri",
+     "highlight": "Great Falls",
+     "pos": "bottom-left",
+     "cue": "The Great Falls",
+     "size": 74
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "cue": "They expected a single",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -119,
+      42.5
+     ],
+     [
+      -107,
+      49.5
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Great Falls",
+      "lon": -111.3,
+      "lat": 47.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Expected: one waterfall, one day",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "yellow",
+     "text": "Found: a chain of falls",
+     "pos": "bottom-left",
+     "cue": "They find a chain"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "cue": "and eighteen miles",
+   "type": "stat",
+   "value": 18,
+   "suffix": " MILES",
+   "label": "of rough ground to cross",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -119,
+      42.5
+     ],
+     [
+      -107,
+      49.5
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ]
+   }
+  },
+  {
+   "id": "s27",
+   "cue": "And summer is running out",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -119,
+      42.5
+     ],
+     [
+      -107,
+      49.5
+     ]
+    ],
+    "viewTo": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.3,
+      "dur": 5
+     }
+    ],
+    "pins": [
+     {
+      "label": "Great Falls",
+      "lon": -111.3,
+      "lat": 47.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The river shrinks, then splits",
+     "pos": "top-right",
+     "cue": "the river shrinks"
+    },
+    {
+     "kind": "yellow",
+     "text": "One foot on each bank",
+     "pos": "bottom-left",
+     "cue": "a foot on each"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "cue": "Which brings us back",
+   "type": "photo",
+   "image": "assets/three-forks.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Painting by E. S. Paxson, 1912",
+     "pos": "top-right",
+     "at": 0.4,
+     "size": 34
+    },
+    {
+     "kind": "headline",
+     "text": "The plan dies",
+     "highlight": "dies",
+     "pos": "right",
+     "cue": "the plan dies"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "cue": "There is no river on",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "labels": [
+     {
+      "text": "Rocky Mountains",
+      "lon": -111.5,
+      "lat": 43.2,
+      "cue": "There are the Rocky"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "No river. Mountains.",
+     "highlight": "Mountains",
+     "pos": "bottom-left",
+     "cue": "There are the Rocky"
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "cue": "Now they need horses",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Lemhi Pass",
+      "lon": -113.44,
+      "lat": 44.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "Shoshone",
+      "lon": -114.6,
+      "lat": 44.3,
+      "cue": "the Shoshone"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Horses, or they will not get out",
+     "highlight": "Horses",
+     "pos": "bottom-left",
+     "at": 0.3,
+     "size": 74
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "cue": "Lewis finds their chief",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Lemhi Pass",
+      "lon": -113.44,
+      "lat": 44.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "Shoshone",
+      "lon": -114.6,
+      "lat": 44.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Cameahwait · Shoshone chief",
+     "pos": "top-right",
+     "cue": "Cameahwait"
+    },
+    {
+     "kind": "yellow",
+     "text": "No river here can carry a boat",
+     "pos": "bottom-left",
+     "cue": "No river out"
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "cue": "Then Clark arrives",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "viewTo": [
+     [
+      -116.5,
+      43.7
+     ],
+     [
+      -110.5,
+      46.8
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Lemhi Pass",
+      "lon": -113.44,
+      "lat": 44.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "Shoshone",
+      "lon": -114.6,
+      "lat": 44.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Sacagawea is called in to translate",
+     "pos": "top-right",
+     "cue": "Sacagawea is called"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "cue": "She looks at the chief",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -116.5,
+      43.7
+     ],
+     [
+      -110.5,
+      46.8
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Lemhi Pass",
+      "lon": -113.44,
+      "lat": 44.97
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "He is her brother",
+     "highlight": "her brother",
+     "pos": "bottom-left",
+     "cue": "He is her brother"
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "cue": "The Shoshone trade them",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Lemhi Pass",
+      "lon": -113.44,
+      "lat": 44.97
+     }
+    ],
+    "labels": [
+     {
+      "text": "Shoshone",
+      "lon": -114.6,
+      "lat": 44.3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Horses, and help over the pass",
+     "pos": "bottom-left",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "cue": "The worst is still ahead",
+   "type": "chapter",
+   "number": "September 1805",
+   "title": "The Bitterroots"
+  },
+  {
+   "id": "s36",
+   "cue": "In September they enter",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "viewTo": [
+     [
+      -119.5,
+      44.3
+     ],
+     [
+      -111.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.3,
+      "dur": 5
+     }
+    ],
+    "pins": [
+     {
+      "label": "Lolo Trail",
+      "lon": -114.58,
+      "lat": 46.63,
+      "cue": "Lolo Trail"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Snow falls",
+     "pos": "top-right",
+     "cue": "Snow falls"
+    },
+    {
+     "kind": "yellow",
+     "text": "Weak with hunger",
+     "pos": "bottom-left",
+     "cue": "weak with hunger"
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "cue": "When they stumble out",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -119.5,
+      44.3
+     ],
+     [
+      -111.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Weippe Prairie",
+      "lon": -115.94,
+      "lat": 46.38
+     }
+    ],
+    "labels": [
+     {
+      "text": "Nez Perce",
+      "lon": -116.6,
+      "lat": 45.6,
+      "cue": "The Nez Perce"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Starving, at their mercy",
+     "highlight": "at their mercy",
+     "pos": "bottom-left",
+     "cue": "at the mercy"
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "cue": "The Nez Perce feed them",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -119.5,
+      44.3
+     ],
+     [
+      -111.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Weippe Prairie",
+      "lon": -115.94,
+      "lat": 46.38
+     }
+    ],
+    "labels": [
+     {
+      "text": "Nez Perce",
+      "lon": -116.6,
+      "lat": 45.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The Nez Perce feed them",
+     "highlight": "feed them",
+     "pos": "bottom-left",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "cue": "Five canoes",
+   "type": "stat",
+   "value": 5,
+   "suffix": " CANOES",
+   "label": "built in ten days",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -119.5,
+      44.3
+     ],
+     [
+      -111.5,
+      48
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ]
+   }
+  },
+  {
+   "id": "s40",
+   "cue": "And at last",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -126.5,
+      43
+     ],
+     [
+      -111,
+      49.5
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0.3,
+      "dur": 5
+     }
+    ],
+    "labels": [
+     {
+      "text": "Columbia River",
+      "lon": -119.5,
+      "lat": 47.2,
+      "at": 2.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "With the current at last",
+     "highlight": "With the current",
+     "pos": "bottom-left",
+     "cue": "they are travelling",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "cue": "On November seventh",
+   "type": "photo",
+   "image": "assets/columbia.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "November 7, 1805",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "Painting by C. M. Russell, 1905",
+     "pos": "right",
+     "at": 0.6,
+     "size": 32
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "cue": "Ocean in view",
+   "type": "quote",
+   "text": "Ocian in view! O! the joy.",
+   "highlight": "O! the joy",
+   "author": "William Clark's notes, November 7, 1805"
+  },
+  {
+   "id": "s43",
+   "cue": "They need a place",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -126.5,
+      43
+     ],
+     [
+      -111,
+      49.5
+     ]
+    ],
+    "viewTo": [
+     [
+      -126.5,
+      44
+     ],
+     [
+      -118.5,
+      48.3
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Mouth of the Columbia",
+      "lon": -123.88,
+      "lat": 46.13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "They put it to a vote",
+     "highlight": "a vote",
+     "pos": "bottom-left",
+     "cue": "put it to a vote"
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "cue": "Every member of the party",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -126.5,
+      44
+     ],
+     [
+      -118.5,
+      48.3
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Mouth of the Columbia",
+      "lon": -123.88,
+      "lat": 46.13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Every member has a say",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "yellow",
+     "text": "York, enslaved by Clark",
+     "pos": "bottom-left",
+     "cue": "Including York"
+    },
+    {
+     "kind": "yellow",
+     "text": "And Sacagawea",
+     "pos": "bottom-left",
+     "cue": "And including Sacagawea"
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "cue": "They build a small fort",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -126.5,
+      44
+     ],
+     [
+      -118.5,
+      48.3
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Fort Clatsop",
+      "lon": -123.88,
+      "lat": 46.13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Winter 1805–06",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "A winter of rain",
+     "pos": "bottom-left",
+     "cue": "endure"
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "cue": "In March 1806",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -123.88,
+        46.13
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -101.27,
+        47.3
+       ]
+      ],
+      "color": "white",
+      "at": 0.5,
+      "dur": 4.5
+     }
+    ],
+    "pins": [
+     {
+      "label": "Fort Clatsop",
+      "lon": -123.88,
+      "lat": 46.13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "March 1806: homeward",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "caption",
+     "text": "Faster, but not peaceful",
+     "pos": "bottom-left",
+     "cue": "not peaceful"
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "cue": "In July",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -119,
+      44.5
+     ],
+     [
+      -105,
+      50.8
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Two Medicine River",
+      "lon": -112.35,
+      "lat": 48.5,
+      "cue": "Two Medicine"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Blackfeet",
+      "lon": -112.4,
+      "lat": 49.6,
+      "cue": "Blackfeet men"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "July 1806",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s47b",
+   "cue": "At dawn",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -119,
+      44.5
+     ],
+     [
+      -105,
+      50.8
+     ]
+    ],
+    "viewTo": [
+     [
+      -116.5,
+      46
+     ],
+     [
+      -108,
+      50.5
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Two Medicine River",
+      "lon": -112.35,
+      "lat": 48.5
+     }
+    ],
+    "labels": [
+     {
+      "text": "Blackfeet",
+      "lon": -112.4,
+      "lat": 49.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "A struggle over guns and horses",
+     "pos": "bottom-left",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "cue": "Two of the Blackfeet",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -116.5,
+      46
+     ],
+     [
+      -108,
+      50.5
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     },
+     {
+      "points": [
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "Two Medicine River",
+      "lon": -112.35,
+      "lat": 48.5
+     }
+    ],
+    "labels": [
+     {
+      "text": "Blackfeet",
+      "lon": -112.4,
+      "lat": 49.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Two Blackfeet men are killed",
+     "pos": "top-right",
+     "at": 0.2
+    },
+    {
+     "kind": "headline",
+     "text": "The only deadly fight",
+     "highlight": "only deadly fight",
+     "pos": "bottom-left",
+     "cue": "It is the only"
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "cue": "On September twenty-third",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "pins": [
+     {
+      "label": "St. Louis",
+      "lon": -90.2,
+      "lat": 38.63
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "September 23, 1806",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "Back in St. Louis",
+     "highlight": "St. Louis",
+     "pos": "bottom-left",
+     "cue": "the boats reach"
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "cue": "Twenty-eight months",
+   "type": "stat",
+   "value": 28,
+   "suffix": " MONTHS",
+   "label": "about 8,000 miles",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ]
+   }
+  },
+  {
+   "id": "s51",
+   "cue": "So what had they found",
+   "type": "photo",
+   "image": "assets/map-1814.jpg",
+   "side": "left",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Clark's map, published 1814",
+     "pos": "top-right",
+     "at": 0.4
+    },
+    {
+     "kind": "headline",
+     "text": "Not what they were sent for",
+     "highlight": "Not",
+     "pos": "bottom-left",
+     "cue": "Not what they",
+     "size": 72
+    }
+   ]
+  },
+  {
+   "id": "s52",
+   "cue": "There was no water route",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "No water route",
+     "highlight": "No water route",
+     "pos": "bottom-left",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "A wall of mountains",
+     "pos": "top-right",
+     "cue": "a wall of mountains"
+    }
+   ]
+  },
+  {
+   "id": "s53",
+   "cue": "And the cost had grown",
+   "type": "stat",
+   "value": 38000,
+   "prefix": "$",
+   "label": "spent · the request was $2,500",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ]
+   }
+  },
+  {
+   "id": "s54",
+   "cue": "But they came back",
+   "type": "photo",
+   "image": "assets/map-1814.jpg",
+   "side": "right",
+   "color": true,
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The truth",
+     "highlight": "truth",
+     "pos": "left",
+     "cue": "The truth"
+    },
+    {
+     "kind": "caption",
+     "text": "A wrong map, made right",
+     "pos": "left",
+     "cue": "A wrong map"
+    }
+   ]
+  },
+  {
+   "id": "s55",
+   "cue": "And they had survived",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "labels": []
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "One reason above all",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "Someone chose to help",
+     "highlight": "chose to help",
+     "pos": "bottom-left",
+     "cue": "chose to help"
+    }
+   ]
+  },
+  {
+   "id": "s54b",
+   "cue": "The Mandan through",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ],
+    "labels": [
+     {
+      "text": "Mandan",
+      "lon": -101.3,
+      "lat": 48.5,
+      "at": 0.1
+     },
+     {
+      "text": "Shoshone",
+      "lon": -113.2,
+      "lat": 43.4,
+      "cue": "The Shoshone"
+     },
+     {
+      "text": "Nez Perce",
+      "lon": -117.4,
+      "lat": 47.8,
+      "cue": "The Nez Perce"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Where the plan failed, they helped",
+     "pos": "top-right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s56",
+   "cue": "Within a lifetime",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "blue",
+      "at": 0.6
+     }
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Mandan",
+      "lon": -101.3,
+      "lat": 48.5
+     },
+     {
+      "text": "Shoshone",
+      "lon": -113.2,
+      "lat": 43.4
+     },
+     {
+      "text": "Nez Perce",
+      "lon": -117.4,
+      "lat": 47.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Within a lifetime",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "Those homelands were taken",
+     "highlight": "taken",
+     "pos": "bottom-left",
+     "cue": "would take",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s55b",
+   "cue": "Sacagawea's own people",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -117.5,
+      43.5
+     ],
+     [
+      -109.5,
+      48
+     ]
+    ],
+    "shapes": [
+     {
+      "points": [
+       [
+        -117,
+        49.3
+       ],
+       [
+        -112.6,
+        49.3
+       ],
+       [
+        -110.6,
+        46.2
+       ],
+       [
+        -109.2,
+        44
+       ],
+       [
+        -106.2,
+        41
+       ],
+       [
+        -105.2,
+        38.2
+       ],
+       [
+        -108,
+        38.2
+       ],
+       [
+        -110.6,
+        41
+       ],
+       [
+        -113.2,
+        43.4
+       ],
+       [
+        -115.6,
+        45.4
+       ],
+       [
+        -117,
+        47.5
+       ]
+      ],
+      "color": "white",
+      "pattern": "mountains"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Lemhi Valley",
+      "lon": -113.6,
+      "lat": 44.9
+     }
+    ],
+    "labels": [
+     {
+      "text": "Shoshone",
+      "lon": -114.6,
+      "lat": 44.2
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "yellow",
+     "text": "The Lemhi Shoshone were removed",
+     "pos": "bottom-left",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s57",
+   "cue": "The expedition proved",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -127,
+      33
+     ],
+     [
+      -86,
+      52
+     ]
+    ],
+    "viewTo": [
+     [
+      -126.5,
+      43
+     ],
+     [
+      -111,
+      49.5
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "United States of America"
+      ],
+      "color": "blue"
+     },
+     {
+      "names": [
+       "Luisiana"
+      ],
+      "color": "blue"
+     }
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -94.6,
+        39.1
+       ],
+       [
+        -95.9,
+        41.25
+       ],
+       [
+        -96.38,
+        42.46
+       ],
+       [
+        -100.35,
+        44.37
+       ],
+       [
+        -101.27,
+        47.3
+       ],
+       [
+        -104,
+        48
+       ],
+       [
+        -106.4,
+        48
+       ],
+       [
+        -111.3,
+        47.5
+       ],
+       [
+        -111.5,
+        45.93
+       ],
+       [
+        -113.44,
+        44.97
+       ],
+       [
+        -114.58,
+        46.63
+       ],
+       [
+        -115.94,
+        46.38
+       ],
+       [
+        -117,
+        46.42
+       ],
+       [
+        -119.1,
+        46.2
+       ],
+       [
+        -121.18,
+        45.6
+       ],
+       [
+        -123.88,
+        46.13
+       ]
+      ],
+      "color": "yellow",
+      "at": 0,
+      "dur": 0.01
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "Who would get there to stay?",
+     "highlight": "to stay",
+     "pos": "bottom-left",
+     "cue": "who would get there",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "s57b",
+   "cue": "That story is coming",
+   "type": "map",
+   "map": {
+    "basemap": "1800",
+    "view": [
+     [
+      -126.5,
+      43
+     ],
+     [
+      -111,
+      49.5
+     ]
+    ],
+    "highlights": [],
+    "pins": [
+     {
+      "label": "Mouth of the Columbia",
+      "lon": -123.88,
+      "lat": 46.13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "That story is coming",
+     "highlight": "coming",
+     "pos": "bottom-left",
+     "at": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "Subscribe",
+     "pos": "top-right",
+     "cue": "Subscribe"
+    }
+   ]
+  }
+ ]
+}

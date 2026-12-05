@@ -1,0 +1,423 @@
+{
+ "title": "Why Did the Berlin Wall Fall? (Kokoro voice test)",
+ "intro": "inserts/channel-intro/out/channel-intro.mp4",
+ "music": [
+  {
+   "cue": "On the night",
+   "mood": "intrigue",
+   "track": "Tempting Secrets"
+  },
+  {
+   "cue": "For twenty-eight years",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "By midnight",
+   "mood": "epic",
+   "track": "Lost Frontier"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "map",
+   "narration": "On the night of November ninth, 1989, a tired East German official read out a note he did not fully understand.",
+   "map": {
+    "basemap": "1960",
+    "view": "europe",
+    "viewTo": "germany",
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red",
+      "cue": "East German"
+     }
+    ],
+    "pins": [
+     {
+      "label": "East Berlin",
+      "lon": 13.4,
+      "lat": 52.52,
+      "at": 2.6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "November 9, 1989",
+     "pos": "top-right",
+     "at": 1.2
+    },
+    {
+     "kind": "headline",
+     "text": "A note he did not understand",
+     "highlight": "did not understand",
+     "pos": "bottom-left",
+     "cue": "did not fully"
+    }
+   ],
+   "cue": "On the night"
+  },
+  {
+   "id": "s02",
+   "type": "map",
+   "narration": "Within hours, the most heavily guarded border in Europe simply stopped existing.",
+   "map": {
+    "basemap": "1960",
+    "view": "germany",
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "The border simply stopped existing",
+     "highlight": "stopped existing",
+     "pos": "bottom-left",
+     "at": 2.2
+    }
+   ],
+   "cue": "Within hours"
+  },
+  {
+   "id": "s03",
+   "type": "chapter",
+   "narration": "To see why, look at the map.",
+   "number": "Germany · 1945",
+   "title": "A country split in two",
+   "cue": "To see why"
+  },
+  {
+   "id": "s04",
+   "type": "map",
+   "narration": "After the Second World War, Germany was split in two. West Germany... And East Germany...",
+   "map": {
+    "basemap": "1960",
+    "view": "central-europe",
+    "highlights": [
+     {
+      "names": [
+       "West Germany"
+      ],
+      "color": "blue",
+      "cue": "West Germany"
+     },
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red",
+      "cue": "East Germany"
+     }
+    ],
+    "labels": [
+     {
+      "text": "West Germany",
+      "lon": 9.2,
+      "lat": 50.6,
+      "cue": "West Germany"
+     },
+     {
+      "text": "East Germany",
+      "lon": 12.6,
+      "lat": 52,
+      "cue": "East Germany"
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Allied with America",
+     "pos": "bottom-left",
+     "cue": "tied to America"
+    },
+    {
+     "kind": "caption",
+     "text": "A Soviet satellite state",
+     "pos": "bottom-right",
+     "cue": "Soviet satellite"
+    }
+   ],
+   "cue": "After the Second"
+  },
+  {
+   "id": "s05",
+   "type": "map",
+   "narration": "Berlin sat deep inside the East, and it was divided as well.",
+   "map": {
+    "basemap": "1960",
+    "view": "germany",
+    "viewTo": [
+     [
+      11.2,
+      51.6
+     ],
+     [
+      15.6,
+      53.4
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red"
+     },
+     {
+      "names": [
+       "West Germany"
+      ],
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "label": "Berlin",
+      "lon": 13.4,
+      "lat": 52.52,
+      "at": 0.4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "A divided city",
+     "highlight": "divided",
+     "pos": "bottom-left",
+     "at": 2.2
+    }
+   ],
+   "cue": "Berlin sat deep"
+  },
+  {
+   "id": "s06",
+   "type": "stat",
+   "narration": "By 1961, more than three million East Germans had fled west.",
+   "value": 3000000,
+   "suffix": "+",
+   "label": "East Germans fled west by 1961",
+   "map": {
+    "basemap": "1960",
+    "view": "germany",
+    "highlights": [
+     {
+      "names": [
+       "East Germany"
+      ],
+      "color": "red"
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       12.8,
+       52
+      ],
+      "to": [
+       8.5,
+       51.2
+      ],
+      "color": "white",
+      "at": 1.5
+     }
+    ]
+   },
+   "cue": "By 1961"
+  },
+  {
+   "id": "s07",
+   "type": "photo",
+   "narration": "So the regime built a wall to keep its own people in.",
+   "image": "assets/wall-1961.jpg",
+   "side": "left",
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Berlin, 1961",
+     "pos": "top-right",
+     "at": 0.5
+    },
+    {
+     "kind": "yellow",
+     "text": "Built to keep people in",
+     "pos": "right",
+     "at": 1.5
+    }
+   ],
+   "cue": "So the regime"
+  },
+  {
+   "id": "s08",
+   "type": "timeline",
+   "narration": "For twenty-eight years it held. But by 1989 the East was bankrupt,",
+   "events": [
+    {
+     "year": "1961",
+     "label": "The wall goes up",
+     "at": 0.2
+    },
+    {
+     "year": "1989",
+     "label": "East Germany is bankrupt",
+     "cue": "1989"
+    }
+   ],
+   "cue": "For twenty-eight years"
+  },
+  {
+   "id": "s09",
+   "type": "map",
+   "narration": "Hungary had opened its border with Austria, and thousands were escaping every week.",
+   "map": {
+    "basemap": "1960",
+    "view": "central-europe",
+    "viewTo": [
+     [
+      8,
+      45
+     ],
+     [
+      23,
+      52
+     ]
+    ],
+    "highlights": [
+     {
+      "names": [
+       "Hungary"
+      ],
+      "color": "yellow",
+      "at": 0.2
+     },
+     {
+      "names": [
+       "Austria"
+      ],
+      "color": "blue",
+      "at": 1.4
+     }
+    ],
+    "arrows": [
+     {
+      "from": [
+       19.04,
+       47.5
+      ],
+      "to": [
+       15.6,
+       47.9
+      ],
+      "color": "white",
+      "at": 1.8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Thousands escaping every week",
+     "pos": "bottom-left",
+     "at": 2.6
+    }
+   ],
+   "cue": "Hungary had opened"
+  },
+  {
+   "id": "s10",
+   "type": "photo",
+   "narration": "Then came the press conference. Asked when new travel rules would begin, Günter Schabowski shrugged and said:",
+   "image": "assets/schabowski.jpg",
+   "side": "right",
+   "credit": "Bundesarchiv, Bild 183-1989-1109-030 / Thomas Lehmann / CC BY-SA 3.0 de",
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "East Berlin · 6:53 PM",
+     "pos": "top-left",
+     "at": 0.5
+    },
+    {
+     "kind": "yellow",
+     "text": "\"When do the rules begin?\"",
+     "pos": "left",
+     "at": 2.6
+    }
+   ],
+   "cue": "Then came the press"
+  },
+  {
+   "id": "s11",
+   "type": "quote",
+   "narration": "immediately, without delay.",
+   "text": "Immediately, without delay",
+   "highlight": "Immediately",
+   "author": "Günter Schabowski",
+   "cue": "immediately without delay"
+  },
+  {
+   "id": "s12",
+   "type": "map",
+   "narration": "By midnight the gates were open. The wall did not fall to an army. It fell to a mistake.",
+   "map": {
+    "basemap": "1960",
+    "view": [
+     [
+      11.2,
+      51.6
+     ],
+     [
+      15.6,
+      53.4
+     ]
+    ],
+    "viewTo": "germany",
+    "highlights": [
+     {
+      "names": [
+       "East Germany",
+       "West Germany"
+      ],
+      "color": "yellow",
+      "at": 2
+     }
+    ],
+    "pins": [
+     {
+      "label": "Berlin",
+      "lon": 13.4,
+      "lat": 52.52
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Midnight: the gates are open",
+     "pos": "top-right",
+     "at": 0.3
+    },
+    {
+     "kind": "headline",
+     "text": "It fell to a mistake",
+     "highlight": "a mistake",
+     "pos": "bottom-left",
+     "cue": "It fell to"
+    }
+   ],
+   "cue": "By midnight"
+  }
+ ]
+}

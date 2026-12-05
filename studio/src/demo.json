@@ -1,0 +1,15 @@
+{
+  "slug": "demo", "fps": 30, "width": 1920, "height": 1080, "duration": 22,
+  "scenes": [
+    { "id": "s01", "start": 0, "type": "chapter", "number": "Part One", "title": "A Continent Divided", "subtitle": "Europe, 1938" },
+    { "id": "s02", "start": 4, "type": "map", "map": { "view": "europe", "viewTo": "central-europe",
+        "highlights": [ { "names": ["Germany"], "color": "red", "at": 0.5 }, { "names": ["France", "United Kingdom"], "color": "blue", "at": 1.6 } ],
+        "pins": [ { "label": "Berlin", "lon": 13.4, "lat": 52.52, "at": 1 } ],
+        "arrows": [ { "from": [13.4, 52.5], "to": [20.5, 52.2], "color": "red", "at": 3 } ] },
+      "overlays": [ { "kind": "caption", "text": "September 1, 1939", "pos": "top-right", "at": 2.6 },
+                    { "kind": "headline", "text": "The war nobody wanted", "highlight": "nobody wanted", "pos": "bottom-left", "at": 3.6 } ] },
+    { "id": "s03", "start": 11, "type": "stat", "value": 1500000, "label": "soldiers crossed the border", "map": { "view": "central-europe", "highlights": [ { "names": ["Poland"], "color": "blue" } ] } },
+    { "id": "s04", "start": 15, "type": "timeline", "events": [ { "year": "1933", "label": "Hitler takes power" }, { "year": "1936", "label": "Rhineland" }, { "year": "1938", "label": "Anschluss" }, { "year": "1939", "label": "War" } ] },
+    { "id": "s05", "start": 19, "type": "quote", "text": "We shall never surrender", "highlight": "never surrender", "author": "Winston Churchill, 1940" }
+  ]
+}

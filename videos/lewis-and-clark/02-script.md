@@ -1,0 +1,35 @@
+# Script — Lewis & Clark Were Sent to Find a River That Didn't Exist
+
+1.013 từ · giọng Kokoro bm_george · 8 phút 18 giây. Lời đọc sạch nằm ở `voice.txt`; hình từng cảnh nằm ở `storyboard.json`.
+
+| # | Phần | Narration | Nguồn |
+|---|---|---|---|
+| 1 | Hook | August twelfth, 1805. Meriwether Lewis is climbing a ridge in the Rocky Mountains. For fifteen months he has fought his way up the Missouri River to reach this spot. On the other side, he expects to find a river flowing down to the Pacific Ocean. He reaches the top. And he sees mountains. Immense ranges of high mountains, he writes, still to the west. | [F16] [F17] |
+| 2 | Hook | The river he was sent to find does not exist. And the man who sent him is the president of the United States. | [F9] |
+| 3 | Setup | January 1803. Thomas Jefferson sends Congress a confidential message. He wants twenty-five hundred dollars for a small expedition to the West. It is confidential for a good reason. The land he wants to cross is claimed by other empires. The Louisiana Purchase has not happened yet. | [F5] [F6] [F7] |
+| 4 | Setup | Jefferson's orders to Lewis are precise. Find the most direct and practicable water communication across this continent, for the purposes of commerce. A water route. The hope was simple. Follow the Missouri to its source, carry the boats across, and float down the Columbia to the sea. | [F9] |
+| 5 | Setup | Lewis chooses a co-commander, William Clark. In May 1804, they set off from a camp near Saint Louis. About four dozen men, one large keelboat, and two smaller boats. And one enormous problem. The Missouri flows the wrong way. Every mile west is a mile upstream. | [F1] [F4] |
+| 6 | Escalation | They fight the current all summer. In August, near what is now Sioux City, Sergeant Charles Floyd falls ill and dies, probably of a burst appendix. He is the only man they will lose in more than two years. | [F10] |
+| 7 | Escalation | By late autumn they reach the villages of the Mandan and Hidatsa, in what is now North Dakota. They build a fort and wait out the winter. And here they make the best decision of the journey. They hire a French fur trader, Toussaint Charbonneau, as an interpreter. He brings his wife. She is a young Shoshone woman. Her name is Sacagawea. That February she gives birth to a son. In April, mother and baby head west with the expedition. | [F11] [F12] [F27] |
+| 8 | Escalation | What Lewis and Clark do not know is that they are being hunted. The highest-ranking general in the American army, James Wilkinson, is secretly a paid agent of Spain. In March 1804, he warns the Spanish, and urges them to send a force to stop Captain Lewis. Spain agrees. From Santa Fe, it sends expedition after expedition onto the plains to find the Americans. They never find them. The West is simply too big. | [F13] [F14] |
+| 9 | Escalation | Spring 1805. The expedition pushes on into country no American has mapped. In June, they hear a roar. The Great Falls of the Missouri. They expected a single waterfall, and a portage of one day. They find a chain of falls, and eighteen miles of rough ground to drag everything across. It costs them weeks. | [F15] |
+| 10 | Turning point | And summer is running out. Beyond the falls the river shrinks, then splits, then becomes a stream so small that one of the men stands with a foot on each bank. Which brings us back to that ridge. Lewis looks west, and the plan dies. There is no river on the other side. There are the Rocky Mountains. | [F16] [F28] |
+| 11 | Turning point | Now they need horses, or they will not get out. And the people who have horses are the Shoshone. Lewis finds their chief, Cameahwait. He confirms the worst. No river out of this valley can be travelled by boat. Then Clark arrives with the rest of the party, and Sacagawea is called in to translate. She looks at the chief, and runs to embrace him. He is her brother. The Shoshone trade them horses, and help carry their baggage over the pass. | [F18] [F19] |
+| 12 | Turning point | The worst is still ahead. In September they enter the Bitterroot Mountains on the Lolo Trail. Snow falls. The men grow weak with hunger. When they stumble out onto the Weippe Prairie, they are starving, and at the mercy of the people who live there. The Nez Perce. | [F20] |
+| 13 | Resolution | The Nez Perce feed them. Then they help them build canoes. Five canoes in ten days. And at last, the rivers run the right way. For the first time since Saint Louis, they are travelling with the current. | [F21] |
+| 14 | Resolution | On November seventh, 1805, Clark scribbles in his notebook. Ocean in view. O, the joy. | [F22] |
+| 15 | Resolution | They need a place to spend the winter. And here something remarkable happens. The captains put it to a vote. Every member of the party has a say. Including York, a Black man enslaved by Clark. And including Sacagawea. They build a small fort near the mouth of the Columbia, Fort Clatsop, and endure a winter of rain. | [F23] [F24] |
+| 16 | Resolution | In March 1806 they turn for home. The return is faster, but not peaceful. In July, on the Two Medicine River, Lewis's small party camps beside a group of young Blackfeet men. At dawn there is a struggle over guns and horses. Two of the Blackfeet are killed. It is the only deadly fight of the whole journey. | [F24] [F25] |
+| 17 | Resolution | On September twenty-third, 1806, the boats reach Saint Louis. Twenty-eight months. About eight thousand miles. | [F2] [F3] |
+| 18 | Meaning | So what had they found? Not what they were sent for. There was no water route for commerce. Jefferson's river highway was a wall of mountains. And the cost had grown from twenty-five hundred dollars to about thirty-eight thousand. | [F8] [F9] |
+| 19 | Meaning | But they came back with something more valuable. The truth. A first real picture of how wide the continent was, and what stood in the way. A wrong map had been replaced with a right one. |  |
+| 20 | Meaning | And they had survived for one reason above all. At every point where the plan failed, someone who already lived there chose to help. The Mandan through the winter. The Shoshone at the mountains. The Nez Perce on the other side. Within a lifetime, the country that sent Lewis and Clark would take those homelands. Sacagawea's own people were removed from their valley. | [F11] [F19] [F21] [F26] |
+| 21 | CTA | The expedition proved that Americans could reach the Pacific. The next question was who would get there to stay. That story is coming. Subscribe so you don't miss it. |  |
+
+## Cách đọc tên riêng (kiểm tra khi nghe lại)
+- Sacagawea: sah-KAH-gah-WEE-ah · Cameahwait: kah-MEE-ah-wait · Charbonneau: shar-bon-OH · Weippe: WEE-ipe · Nez Perce: nez PURSE · Hidatsa: hee-DAHT-sah · Lemhi: LEM-high · Clatsop: KLAT-sup
+
+## Ghi chú
+- "Fifteen months" = tháng 5/1804 → tháng 8/1805.
+- Không nêu số lần Tây Ban Nha truy đuổi (nguồn lệch nhau 3–4) → "expedition after expedition".
+- Câu của Clark đọc theo chính tả hiện đại ("Ocean"), trên màn hình giữ nguyên văn "Ocian".

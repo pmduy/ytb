@@ -1,0 +1,24 @@
+[
+  {
+    "file": "assets/wall-1961.jpg",
+    "title": "File:Berlin Wall 1961-11-20.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg",
+    "author": "National Archives",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "attributionRequired": false,
+    "creditLine": "National Archives / Wikimedia Commons, Public domain",
+    "ai": false
+  },
+  {
+    "file": "assets/schabowski.jpg",
+    "title": "File:Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg",
+    "author": "Thomas Lehmann",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "attributionRequired": true,
+    "creditLine": "Thomas Lehmann / Wikimedia Commons, CC BY-SA 3.0 de",
+    "ai": false
+  }
+]
