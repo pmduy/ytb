@@ -4,7 +4,7 @@ Xưởng làm video YouTube lịch sử kể trên bản đồ: **nghiên cứu 
 
 Kênh mẫu làm bằng xưởng này: [The Shifting Map](https://www.youtube.com/@ShiftingMapHistory).
 
-## Bốn phong cách — mỗi phong cách một skill
+## Các phong cách — mỗi phong cách một skill
 
 | Phong cách | Gọi trong Claude Code | Trông như thế nào |
 |---|---|---|
@@ -12,6 +12,7 @@ Kênh mẫu làm bằng xưởng này: [The Shifting Map](https://www.youtube.co
 | **Bản Đồ Tối** | `/video-ban-do-toi <ý tưởng>` | Bản đồ nền đen, ảnh tư liệu polaroid, kiểu phim tài liệu |
 | **Ghim Hoạt Hình** | `/video-ghim-hoat-hinh <ý tưởng>` | Bản đồ tối + nhân vật hình chiếc ghim bản đồ |
 | **Short Bản Đồ** | `/video-short <ý tưởng>` | YouTube Shorts dọc 9:16, ≤ 3 phút, hook → vấn đề → nội dung → kết → CTA, phụ đề từng chữ, ảnh tư liệu |
+| **Kể Chuyện 3D** | `/video-ke-chuyen <câu chuyện>` | Shorts 45–65 giây kiểu "thiên tài bị cười nhạo" (học từ kênh Ricks Clips): hook hành động lạ, cú lật, cảnh 3D phối cảnh, phụ đề từng chữ |
 
 Chi tiết từng phong cách: [`styles.md`](styles.md). Các skill nằm trong [`.claude/skills/`](.claude/skills/) và **tự được Claude Code nạp khi bạn mở thư mục này** — không cần cài riêng.
 
