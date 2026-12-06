@@ -1,0 +1,668 @@
+{
+ "title": "Why Doctors Refused to Wash Their Hands",
+ "style": "short",
+ "width": 1080,
+ "height": 1920,
+ "captions": "word",
+ "thumbnail": {
+  "style": "short",
+  "set": {
+   "kind": "hall",
+   "cam": "still",
+   "color": "#2b3f6b"
+  },
+  "text": "DOCTORS\nLAUGHED\nAT HIM",
+  "highlight": "LAUGHED",
+  "size": 170,
+  "textTop": 200,
+  "cast": [
+   {
+    "preset": "diplomat",
+    "color": "#3d2a2a",
+    "glow": false,
+    "x": 24,
+    "y": 104,
+    "scale": 1.89,
+    "mood": "smug",
+    "pose": "shrug"
+   },
+   {
+    "preset": "civilian",
+    "color": "#2a2d33",
+    "hat": "none",
+    "glow": false,
+    "x": 76,
+    "y": 104,
+    "scale": 1.89,
+    "mood": "angry",
+    "flip": true
+   }
+  ],
+  "props": [
+   {
+    "kind": "basin",
+    "x": 52,
+    "y": 62,
+    "scale": 1.4,
+    "text": "WASH?"
+   }
+  ]
+ },
+ "music": [
+  {
+   "cue": "He makes every doctor",
+   "mood": "intrigue",
+   "track": "Hidden Agenda"
+  },
+  {
+   "cue": "He forces it anyway",
+   "mood": "tension",
+   "track": "Impact Prelude"
+  },
+  {
+   "cue": "Only later",
+   "mood": "hopeful",
+   "track": "Ascending the Vale"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "cue": "He makes every doctor",
+   "type": "toon",
+   "set": {
+    "kind": "ward",
+    "cam": "whip"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#2a2d33",
+     "hat": "none",
+     "glow": false,
+     "x": 40,
+     "mood": "smug",
+     "pose": "point",
+     "scale": 1.89,
+     "y": 102
+    }
+   ],
+   "props": [
+    {
+     "kind": "basin",
+     "x": 78,
+     "y": 66,
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "cue": "before touching",
+   "type": "toon",
+   "set": {
+    "kind": "ward",
+    "cam": "left"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#4a4f57",
+     "hat": "none",
+     "glow": false,
+     "x": 36,
+     "mood": "sad",
+     "pose": "up",
+     "scale": 1.61,
+     "y": 98
+    },
+    {
+     "preset": "civilian",
+     "color": "#2a2d33",
+     "hat": "none",
+     "glow": false,
+     "x": 78,
+     "mood": "smug",
+     "flip": true,
+     "scale": 1.4,
+     "y": 98
+    }
+   ],
+   "props": [
+    {
+     "kind": "basin",
+     "x": 36,
+     "y": 58,
+     "scale": 1.1
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "cue": "You see",
+   "type": "toon",
+   "set": {
+    "kind": "street",
+    "cam": "push",
+    "banner": "VIENNA 1847"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#2a2d33",
+     "hat": "none",
+     "glow": false,
+     "x": 50,
+     "mood": "neutral",
+     "scale": 1.26,
+     "y": 102
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "cue": "Mothers giving birth",
+   "type": "toon",
+   "set": {
+    "kind": "ward",
+    "tone": "night",
+    "cam": "push"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#d98aa0",
+     "hat": "none",
+     "glow": false,
+     "x": 32,
+     "mood": "sad",
+     "scale": 1.61,
+     "y": 98
+    },
+    {
+     "preset": "civilian",
+     "color": "#4a4f57",
+     "hat": "none",
+     "glow": false,
+     "x": 72,
+     "mood": "neutral",
+     "flip": true,
+     "scale": 1.4,
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "cue": "In April",
+   "type": "stat",
+   "set": {
+    "kind": "ward",
+    "tone": "night",
+    "cam": "still"
+   },
+   "value": 18.3,
+   "suffix": "%",
+   "label": "died · April 1847",
+   "noCaptions": true
+  },
+  {
+   "id": "s06",
+   "cue": "In the midwives' ward",
+   "type": "toon",
+   "set": {
+    "kind": "ward",
+    "cam": "right",
+    "banner": "MIDWIVES"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#6b8fbf",
+     "hat": "none",
+     "glow": false,
+     "x": 34,
+     "mood": "happy",
+     "scale": 1.61,
+     "y": 98
+    },
+    {
+     "preset": "civilian",
+     "color": "#d98aa0",
+     "hat": "none",
+     "glow": false,
+     "x": 70,
+     "mood": "happy",
+     "flip": true,
+     "scale": 1.4,
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "cue": "Then his friend",
+   "type": "toon",
+   "set": {
+    "kind": "room",
+    "tone": "night",
+    "cam": "push"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#6b5236",
+     "hat": "none",
+     "glow": false,
+     "x": 46,
+     "mood": "shock",
+     "prop": "pointer",
+     "scale": 1.82,
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "cue": "and dies of the same fever",
+   "type": "toon",
+   "set": {
+    "kind": "room",
+    "tone": "night",
+    "cam": "pull"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#6b5236",
+     "hat": "none",
+     "glow": false,
+     "x": 50,
+     "mood": "dead",
+     "ghost": true,
+     "out": 1.6,
+     "exit": "vanish",
+     "scale": 1.68,
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "cue": "So he guesses",
+   "type": "toon",
+   "set": {
+    "kind": "room",
+    "cam": "push"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#2a2d33",
+     "hat": "none",
+     "glow": false,
+     "x": 44,
+     "mood": "smug",
+     "pose": "point",
+     "scale": 1.82,
+     "y": 98
+    }
+   ],
+   "props": [
+    {
+     "kind": "text",
+     "x": 78,
+     "y": 40,
+     "text": "?!",
+     "size": 200,
+     "color": "#ffd23a"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "cue": "carrying something deadly",
+   "type": "toon",
+   "set": {
+    "kind": "room",
+    "cam": "whip"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#2a2d33",
+     "hat": "none",
+     "glow": false,
+     "x": 50,
+     "mood": "shock",
+     "pose": "up",
+     "scale": 2.03,
+     "y": 104
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "headline",
+     "text": "on their HANDS",
+     "pos": "top",
+     "highlight": "HANDS",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "cue": "His bosses scoff",
+   "type": "toon",
+   "set": {
+    "kind": "hall",
+    "cam": "whip",
+    "color": "#2b3f6b"
+   },
+   "cast": [
+    {
+     "preset": "diplomat",
+     "color": "#3d2a2a",
+     "glow": false,
+     "x": 30,
+     "mood": "smug",
+     "scale": 1.68,
+     "y": 98
+    },
+    {
+     "preset": "civilian",
+     "color": "#2a2d33",
+     "hat": "none",
+     "glow": false,
+     "x": 74,
+     "mood": "neutral",
+     "flip": true,
+     "scale": 1.4,
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "cue": "Wash? Every time?",
+   "type": "toon",
+   "set": {
+    "kind": "hall",
+    "cam": "push",
+    "color": "#2b3f6b"
+   },
+   "cast": [
+    {
+     "preset": "diplomat",
+     "color": "#3d2a2a",
+     "glow": false,
+     "x": 34,
+     "mood": "angry",
+     "pose": "fists",
+     "scale": 1.82,
+     "say": "Wash? Every time?!",
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "cue": "Are you saying",
+   "type": "toon",
+   "set": {
+    "kind": "hall",
+    "cam": "push",
+    "color": "#2b3f6b"
+   },
+   "cast": [
+    {
+     "preset": "diplomat",
+     "color": "#3d2a2a",
+     "glow": false,
+     "x": 30,
+     "mood": "angry",
+     "pose": "point",
+     "scale": 1.68,
+     "say": "We're killing them?!",
+     "y": 98
+    },
+    {
+     "preset": "civilian",
+     "color": "#2a2d33",
+     "hat": "none",
+     "glow": false,
+     "x": 74,
+     "mood": "sad",
+     "flip": true,
+     "scale": 1.4,
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "cue": "He forces it anyway",
+   "type": "toon",
+   "set": {
+    "kind": "ward",
+    "cam": "whip"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#2a2d33",
+     "hat": "none",
+     "glow": false,
+     "x": 30,
+     "mood": "angry",
+     "pose": "point",
+     "scale": 1.68,
+     "y": 98
+    }
+   ],
+   "props": [
+    {
+     "kind": "basin",
+     "x": 70,
+     "y": 64,
+     "scale": 1.5,
+     "text": "CHLORINE"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "cue": "Chlorine at the door",
+   "type": "toon",
+   "set": {
+    "kind": "ward",
+    "cam": "right"
+   },
+   "props": [
+    {
+     "kind": "basin",
+     "x": 50,
+     "y": 62,
+     "scale": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#4a4f57",
+     "hat": "none",
+     "glow": false,
+     "x": 10,
+     "mood": "sad",
+     "walkTo": 40,
+     "walkDur": 1.4,
+     "scale": 1.26,
+     "y": 98
+    },
+    {
+     "preset": "civilian",
+     "color": "#5a5f67",
+     "hat": "none",
+     "glow": false,
+     "x": -5,
+     "mood": "neutral",
+     "walkTo": 72,
+     "walkDur": 1.8,
+     "scale": 1.19,
+     "at": 0.3,
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "cue": "Within months",
+   "type": "stat",
+   "set": {
+    "kind": "ward",
+    "cam": "still"
+   },
+   "value": 2,
+   "suffix": "%",
+   "label": "deaths, within months",
+   "noCaptions": true
+  },
+  {
+   "id": "s17",
+   "cue": "Next year",
+   "type": "stat",
+   "set": {
+    "kind": "ward",
+    "tone": "sunset",
+    "cam": "still"
+   },
+   "value": 1,
+   "suffix": "%",
+   "label": "the next year",
+   "noCaptions": true
+  },
+  {
+   "id": "s18",
+   "cue": "They still don't believe him",
+   "type": "toon",
+   "set": {
+    "kind": "hall",
+    "cam": "pull",
+    "color": "#2b3f6b"
+   },
+   "cast": [
+    {
+     "preset": "diplomat",
+     "color": "#3d2a2a",
+     "glow": false,
+     "x": 32,
+     "mood": "smug",
+     "scale": 1.68,
+     "say": "Nonsense.",
+     "y": 98
+    },
+    {
+     "preset": "diplomat",
+     "color": "#2a2a3a",
+     "glow": false,
+     "x": 68,
+     "mood": "smug",
+     "flip": true,
+     "scale": 1.54,
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "cue": "His contract isn't renewed",
+   "type": "toon",
+   "set": {
+    "kind": "street",
+    "tone": "sunset",
+    "cam": "pull"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#2a2d33",
+     "hat": "none",
+     "glow": false,
+     "x": 50,
+     "mood": "sad",
+     "prop": "suitcase",
+     "scale": 1.4,
+     "out": 1.4,
+     "exit": "right",
+     "y": 98
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "cue": "He dies in 1865",
+   "type": "card",
+   "set": {
+    "kind": "hill",
+    "tone": "night",
+    "cam": "still"
+   },
+   "text": "1865\n*mostly ignored*",
+   "noCaptions": true
+  },
+  {
+   "id": "s21",
+   "cue": "Only later does germ theory",
+   "type": "card",
+   "set": {
+    "kind": "room",
+    "cam": "push"
+   },
+   "text": "Germ theory:\nhe was *right.*",
+   "noCaptions": true
+  },
+  {
+   "id": "s22",
+   "cue": "And that's why every doctor",
+   "type": "toon",
+   "set": {
+    "kind": "ward",
+    "cam": "push"
+   },
+   "cast": [
+    {
+     "preset": "civilian",
+     "color": "#f2f2ee",
+     "hat": "none",
+     "glow": false,
+     "x": 40,
+     "mood": "happy",
+     "pose": "up",
+     "scale": 1.68,
+     "y": 98
+    }
+   ],
+   "props": [
+    {
+     "kind": "basin",
+     "x": 72,
+     "y": 64,
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "cue": "His name was",
+   "type": "photo",
+   "set": {
+    "kind": "hall",
+    "cam": "still",
+    "color": "#2b3f6b"
+   },
+   "image": "assets/semmelweis.jpg",
+   "name": "Ignaz Semmelweis",
+   "credit": "József Borsos, 1861 · Public domain · Wikimedia Commons"
+  }
+ ]
+}

@@ -96,6 +96,7 @@ export const loadStoryboard = (slug) => {
   sb.scenes.forEach((s, i) => { s.end = sb.scenes[i + 1]?.start ?? sb.duration; });
   if (sb.style === 'short' && fs.existsSync(wordsP)) { // phụ đề từng chữ cho Short
     const words = JSON.parse(fs.readFileSync(wordsP, 'utf8'));
+    for (const s of sb.scenes) if (sb.captions === 'word') s.capMode = 'word';
     for (const s of sb.scenes) s.capt = words.filter((w) => w.start + sb.offset >= s.start - 0.01 && w.start + sb.offset < s.end - 0.01).map((w) => ({ w: w.word, s: +(w.start + sb.offset - s.start).toFixed(2), e: +(w.end + sb.offset - s.start).toFixed(2) }));
   }
   if (sb.style) { let topic = ''; for (const s of sb.scenes) { s.style = sb.style; if (s.topic !== undefined) topic = s.topic; else if (s.type !== 'clip') s.topic = topic; } } // phong cách + thanh chủ đề kế thừa

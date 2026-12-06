@@ -4,6 +4,7 @@ import { MapLayer } from "../scenes/MapLayer";
 import { fill, fonts } from "../theme";
 import type { Overlay, Pos, Scene } from "../types";
 import { DoodleCast } from "../doodle/Figures";
+import { Set3D } from "./Set3D";
 
 // Phong cách "Short Bản Đồ" (khung dọc 1080×1920): bản đồ kiểu vệ tinh, nước tô màu đặc, nhân vật có vầng sáng,
 // số/chữ trắng viền đen rất to, phụ đề hiện từng chữ ở giữa-dưới màn hình.
@@ -56,6 +57,16 @@ const Captions: React.FC<{ s: Scene }> = ({ s }) => {
   const chunks: (typeof ws)[] = []; let cur: typeof ws = [];
   for (const w of ws) { cur.push(w); if (cur.length >= 3 || /[.,!?;:]$/.test(w.w)) { chunks.push(cur); cur = []; } }
   if (cur.length) chunks.push(cur);
+  if (s.capMode === "word") {
+    const w = [...ws].reverse().find((x) => t >= x.s - 0.03);
+    if (!w || t > w.e + 0.5) return null;
+    const sp1 = pop(frame - Math.round(w.s * fps), fps);
+    return (
+      <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: 1190 }}>
+        <div style={{ transform: `scale(${0.8 + 0.2 * sp1})`, fontFamily: fonts.round, fontWeight: 700, fontSize: 78, color: "#fff", ...stroke(13), textShadow: "0 6px 0 rgba(0,0,0,.35)" }}>{w.w.replace(/[,;:]$/, "")}</div>
+      </AbsoluteFill>
+    );
+  }
   const c = [...chunks].reverse().find((ch) => t >= ch[0].s - 0.05);
   if (!c || t > c[c.length - 1].e + 0.6) return null;
   const sp = pop(frame - Math.round(c[0].s * fps), fps);
@@ -143,6 +154,7 @@ const PhotoS: React.FC<{ s: Scene }> = ({ s }) => {
 
 const Backdrop: React.FC<{ s: Scene }> = ({ s }) => {
   if (s.bg) return <AbsoluteFill><Img src={src(s.bg)} style={{ width: "100%", height: "100%", objectFit: "cover" }} /></AbsoluteFill>;
+  if (s.set) return <Set3D s={s.set} />;
   if (s.map) return <MapLayer map={s.map} terrain dim={s.type === "map" ? 0 : s.type === "photo" || s.type === "portrait" ? 0.55 : 0.35} />;
   return <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, #2d6f85 0%, #0f2a3a 100%)" }} />;
 };
@@ -164,13 +176,13 @@ export const ShortScene: React.FC<{ s: Scene }> = ({ s }) => {
 };
 
 // Bìa Short (1080×1920): bản đồ vệ tinh + chữ hook khổng lồ + nhân vật. Đây cũng là khung hình đầu của video.
-export type ShortThumbProps = { style: "short"; map?: Scene["map"]; bg?: string; text: string; highlight?: string; size?: number; textTop?: number; cast?: Scene["cast"]; props?: Scene["props"] };
-export const ShortThumb: React.FC<ShortThumbProps> = ({ map, bg, text, highlight, size = 150, textTop = 260, cast, props }) => {
+export type ShortThumbProps = { style: "short"; set?: Scene["set"]; map?: Scene["map"]; bg?: string; text: string; highlight?: string; size?: number; textTop?: number; cast?: Scene["cast"]; props?: Scene["props"] };
+export const ShortThumb: React.FC<ShortThumbProps> = ({ set, map, bg, text, highlight, size = 150, textTop = 260, cast, props }) => {
   const i = highlight ? text.toLowerCase().indexOf(highlight.toLowerCase()) : -1;
   const parts = i < 0 ? [text, "", ""] : [text.slice(0, i), text.slice(i, i + highlight!.length), text.slice(i + highlight!.length)];
   return (
     <AbsoluteFill style={{ background: "#0f2a3a" }}>
-      {bg ? <Img src={staticFile(bg)} style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : map ? <MapLayer map={map} terrain /> : null}
+      {set ? <Set3D s={set} /> : bg ? <Img src={staticFile(bg)} style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : map ? <MapLayer map={map} terrain /> : null}
       <DoodleCast items={cast} props={props} still />
       <div style={{ position: "absolute", left: 50, right: 50, top: textTop, textAlign: "center", fontFamily: fonts.round, fontWeight: 700, fontSize: size, lineHeight: 1.02, color: "#fff", ...stroke(Math.round(size / 6)), textShadow: "0 14px 0 rgba(0,0,0,.35)", whiteSpace: "pre-wrap" }}>
         {parts[0]}{parts[1] && <span style={{ color: fill(YEL) }}>{parts[1]}</span>}{parts[2]}

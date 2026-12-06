@@ -50,7 +50,7 @@ export type Actor = {
 
 // Đạo cụ đứng riêng (phong cách "net-ve-tay"): x, y = tâm, % khung hình
 export type Prop = {
-  kind: "calendar" | "ship" | "sub" | "house" | "ballot" | "document" | "crown" | "flag" | "waves" | "crowd" | "text" | "x" | "arrow" | "ring" | "pig";
+  kind: "calendar" | "ship" | "sub" | "house" | "ballot" | "document" | "crown" | "flag" | "waves" | "crowd" | "text" | "x" | "arrow" | "ring" | "pig" | "basin";
   x?: number; y?: number; scale?: number; at?: number; flip?: boolean;
   to?: { x: number; y: number }; dur?: number; run?: boolean; // di chuyển tới (x,y) trong dur giây
   text?: string; text2?: string; flag?: string[]; vertical?: boolean; count?: number; cols?: number; size?: number; color?: string;
@@ -67,6 +67,8 @@ export type Scene = {
   topic?: string;                 // net-ve-tay: thanh chủ đề trên cùng ("#8 THE SAAR"); tự kế thừa từ cảnh trước, "" để tắt
   bg?: string;                    // net-ve-tay: ảnh nền minh hoạ (public/assets/...)
   items?: string[];
+  set?: import("./short/Set3D").SetSpec; // short: cảnh 3D phối cảnh (hall, ward, room, street, canyon, rails, hill, sea, castle)
+  capMode?: "word" | "chunk";          // short: phụ đề từng chữ một (tự chép từ storyboard.captions)
   images?: { src: string; name?: string; credit?: string; color?: boolean }[]; // short: 2 ảnh cạnh nhau
   noCaptions?: boolean;           // short: tắt phụ đề cảnh này
   colors?: Record<string, string>; // short: màu tên người nói trong cảnh "chat"

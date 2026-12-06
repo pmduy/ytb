@@ -248,6 +248,12 @@ const PropView: React.FC<{ p: Prop; still?: boolean }> = ({ p, still }) => {
       <path d="M-180 40 Q-40 -80 120 -20" fill="none" stroke="#e0301e" strokeWidth={30} strokeLinecap="round" />
       <path d="M90 -70 L190 10 L70 50 Z" fill="#e0301e" stroke={INK} strokeWidth={9} strokeLinejoin="round" /></g>);
     case "ring": return box(300, 300, <circle cx={0} cy={0} r={130} fill="none" stroke="#e0301e" strokeWidth={18} />);
+    case "basin": { const bub = still ? 0 : frame / 6; return box(300, 220, <g>
+      <path d="M-120 -20 Q-110 80 0 86 Q110 80 120 -20 Z" fill="#f4f4f0" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+      <ellipse cx={0} cy={-20} rx={120} ry={26} fill="#9fd6e8" stroke={INK} strokeWidth={7} />
+      {[0, 1, 2, 3].map((i) => <circle key={i} cx={-60 + i * 40} cy={-30 - ((bub + i * 9) % 30)} r={8 + (i % 2) * 4} fill="#fff" stroke="#7fb8cc" strokeWidth={3} opacity={0.9} />)}
+      {p.text && <text x={0} y={60} textAnchor="middle" style={{ fontFamily: fonts.round, fontWeight: 700, fontSize: 30, fill: INK }}>{p.text}</text>}
+    </g>); }
     case "pig": {
       const run = moving || p.run, t = still ? 0 : frame / 2.2, lg = run ? Math.sin(t) * 16 : 0, hop = run ? -Math.abs(Math.sin(t)) * 14 : 0;
       const dir = p.flip ? -1 : 1;
